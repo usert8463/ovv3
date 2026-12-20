@@ -1,0 +1,16 @@
+{
+  "name": "OVL-MD-V3",
+  "description": "Bot WhatsApp multi-instances OVL-MD V3",
+  "keywords": ["whatsapp", "bot", "baileys", "multi-device"],
+  "stack": "container",
+  "env": {
+    "SESSION_ID": { "description": "SESSION_ID générée sur le site de sessions (Ovl-MD_xxx_SESSION-ID)", "required": true },
+    "NUMERO_OWNER": { "description": "Ton numéro avec l'indicatif, sans + (ex. 22670000000)", "required": true },
+    "PREFIXE": { "description": "Préfixe des commandes", "value": ".", "required": false },
+    "MODE": { "description": "public ou private", "value": "public", "required": false },
+    "BOT_LANGUE": { "description": "Langue du bot : fr ou en", "value": "fr", "required": false },
+    "NOM_OWNER": { "description": "Ton nom", "value": "Ainz", "required": false },
+    "NOM_BOT": { "description": "Nom du bot", "value": "OVL-MD BOT", "required": false },
+    "DATABASE": { "description": "URL Postgres (recommandé en production ; sinon SQLite local, perdu à chaque redéploiement)", "required": false }
+  }
+}

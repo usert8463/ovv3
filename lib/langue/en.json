@@ -1,0 +1,1330 @@
+{
+  "presence": {
+    "desc": "Enables or configures your WhatsApp presence",
+    "la_presence_est_maintenant": "Presence is now disabled.",
+    "la_presence_est_deja": "Presence is already set to {v1}",
+    "la_presence_est_maintenant_2": "Presence is now set to {v1}",
+    "utilisation_presence_1_confi": "Usage:\npresence 1: Set presence to 'online'\npresence 2: Set presence to 'recording'\npresence 3: Set presence to 'typing'\npresence off: Disable presence"
+  },
+  "commun": {
+    "seuls_les_utilisateurs_preni": "Only premium users can use this command",
+    "une_erreur_s_est": "An error occurred while running the command.",
+    "vous_n_avez_pas": "You are not allowed to run this command.",
+    "erreur_lors_de_la": "Error while creating the sticker: {message}",
+    "repondez_a_une_image": "Reply to an image or video.",
+    "veuillez_repondre_a_une": "Please reply to a valid image or video.",
+    "repondez_a_un_sticker": "Reply to a sticker.",
+    "powered_by_ovl_md": "```Powered By OVL-MD-V3```",
+    "veuillez_fournir_du_texte": "Please provide some text",
+    "ce_type_de_message": "This kind of view-once message is not supported.",
+    "une_erreur_est_survenue": "An error occurred while processing the message.",
+    "erreur": "❌ Error: {message}",
+    "inconnu": "Unknown",
+    "ovl_god_level": "OVL-GOD-LEVEL",
+    "cette_commande_ne_fonctionne": "This command only works in groups",
+    "auteur": "│👤 Author: *{nom_Auteur_Message}*\n",
+    "message": "│💬 Message: *{messageTexte}*\n│\n",
+    "seuls_les_administrateurs_pe": "Only administrators can use this command",
+    "cette_commande_ne_fonctionne_2": "This command only works in groups.",
+    "veuillez_fournir_une_questio": "Please provide a question followed by the options, separated by commas. Example: poll question;option1,option2,option3",
+    "le_sondage_doit_contenir": "The poll must contain at least two options.",
+    "seuls_les_administrateurs_pe_2": "Only administrators can use this command.",
+    "une_erreur_est_survenue_2": "An error occurred while creating the poll.",
+    "commande_utilisable_uniqueme": "Command usable in groups only.",
+    "je_dois_etre_administrateur": "I must be an administrator to do this.",
+    "membre_introuvable_dans_ce": "Member not found in this group.",
+    "vous_n_avez_pas_2": "You do not have permission to use this command.",
+    "desactivez_le_goodbye_messag": "Disable the goodbye message (goodbye off) before continuing.",
+    "membre_s_ont_ete": "✅ {length} member(s) were removed.",
+    "commande_utilisable_uniqueme_2": "❌ Command usable in groups only.",
+    "seul_le_superadmin_le": "❌ Only the superadmin, the group creator, the bot creator or a dev can use this command.",
+    "je_n_ai_pas": "I do not have the required rights to run this command",
+    "je_n_ai_pas_2": "I do not have the required rights to run this command.",
+    "active": "enabled",
+    "desactive": "disabled",
+    "cette_commande_fonctionne_un": "❌ This command only works in groups.",
+    "seuls_les_administrateurs_pe_3": "❌ Only administrators can use this command.",
+    "une_erreur_s_est_2": "❌ An error occurred while running the command.",
+    "veuillez_entrer_un_prompt": "Please enter a prompt to generate an answer.",
+    "une_erreur_est_survenue_3": "An error occurred while calling the API.",
+    "veuillez_mentionner_un_messa": "Please quote a view-once message.",
+    "partie_annulee_par": "🛑 Game cancelled by @{v1}",
+    "veuillez_vous_diriger_dans": "Please go to the inbox of the person you want to block.",
+    "une_erreur_s_est_3": "An error occurred.",
+    "une_erreur_est_survenue_4": "An error occurred.",
+    "cette_commande_fonctionne_un_2": "This command only works in groups.",
+    "impossible_de_recuperer_l": "Unable to retrieve the group ID.",
+    "seuls_les_utilisateurs_premi": "Only premium users can use this command.",
+    "pas_autorise": "Not allowed.",
+    "vous_n_avez_pas_3": "❌ You do not have permission to run this command.",
+    "erreur_lors_de_l": "❌ Error while saving.",
+    "erreur_lors_de_la_2": "❌ Error while deleting.",
+    "aucune_image_trouvee": "No image found.",
+    "branche_distante_introuvable": "❌ Remote branch not found.",
+    "le_bot_est_deja": "✅ The bot is already up to date.",
+    "veuillez_specifier_un_titre": "Please specify a title or a YouTube link.",
+    "powered_by_ovl_md_2": "```Powered by OVL-MD-V3```",
+    "erreur_2": "Error: {message}",
+    "lien_tiktok_requis": "TikTok link required.",
+    "erreur_interne": "❌ An error occurred while running the command.",
+    "reserve_hote": "⛔ Command reserved for the owner of the main instance.",
+    "reserve_proprietaire": "⛔ Command reserved for the bot owner."
+  },
+  "getprivacy": {
+    "desc": "Get your privacy settings",
+    "mes_parametres_de_confidenti": "*♺ My privacy settings*\n\n*ᝄ Name:* {pushName}\n*ᝄ Online:* {online}\n*ᝄ Profile:* {profile}\n*ᝄ Last seen:* {last}\n*ᝄ Read receipts:* {readreceipts}\n*ᝄ Status:* {status}\n*ᝄ Group add:* {groupadd}\n*ᝄ Call add:* {calladd}",
+    "erreur_lors_de_la": "Error while retrieving the privacy settings."
+  },
+  "setbio": {
+    "desc": "Change your profile status",
+    "entrez_la_bio_exemple": "enter the bio\nExample: setbio Hi! I'm using WhatsApp.",
+    "statut_de_profil_mis": "Profile status updated.",
+    "erreur_lors_de_la": "Error while updating the status."
+  },
+  "lastseen": {
+    "desc": "Change the last seen privacy"
+  },
+  "online": {
+    "desc": "Change the online privacy"
+  },
+  "mypp": {
+    "desc": "Change the profile picture privacy"
+  },
+  "mystatus": {
+    "desc": "Change the status privacy"
+  },
+  "read": {
+    "desc": "Change the read receipts privacy"
+  },
+  "groupadd": {
+    "desc": "Change who can add you to groups"
+  },
+  "url": {
+    "desc": "Uploads a file (image, video, audio) to Catbox and returns the link",
+    "veuillez_mentionner_un_fichi": "Please quote a file (image, video, audio or document).",
+    "type_de_fichier_non": "Unsupported file type. Please quote an image, video or audio.",
+    "erreur_lors_de_la": "Error while creating the Catbox link."
+  },
+  "sticker": {
+    "desc": "Creates a sticker from an image, video or GIF",
+    "repondez_a_une_image": "Reply to an image, video or GIF to create a sticker.",
+    "veuillez_repondre_a_une": "Please reply to a valid image, video or GIF."
+  },
+  "crop": {
+    "desc": "Creates a cropped sticker from an image or video"
+  },
+  "circle": {
+    "desc": "Creates a circular sticker from an image or video"
+  },
+  "round": {
+    "desc": "Creates a sticker with rounded corners from an image or video"
+  },
+  "take": {
+    "desc": "Changes the name of a sticker",
+    "erreur_lors_du_renommage": "Error while renaming the sticker: {message}"
+  },
+  "toimage": {
+    "desc": "Converts a sticker to an image",
+    "erreur_lors_de_la": "Error while converting to an image: {message}"
+  },
+  "write": {
+    "desc": "Adds text to an image, video or sticker",
+    "veuillez_repondre_a_un": "Please reply to a file and provide some text.",
+    "type_de_fichier_non": "Unsupported file type. Please quote an image, video or sticker.",
+    "une_erreur_est_survenue": "An error occurred while adding the text: {message}"
+  },
+  "remini": {
+    "desc": "Improves image quality",
+    "veuillez_repondre_a_une": "Please reply to an image to improve its quality.",
+    "impossible_de_telecharger_l": "Unable to download the image. Try again.",
+    "une_erreur_est_survenue": "An error occurred while processing the image with both services.",
+    "une_erreur_est_survenue_2": "An error occurred while processing the image."
+  },
+  "emix": {
+    "desc": "Mixes two emojis to create a sticker",
+    "example_emix": "Example: {prefixe}emix 😅;🤔",
+    "aucun_resultat_trouve_pour": "No result found for these emojis.",
+    "une_erreur_est_survenue": "An error occurred while searching for the image."
+  },
+  "tts": {
+    "desc": "Converts text to speech and returns the audio.",
+    "entrez_un_texte_a": "Enter a text to read.",
+    "une_erreur_est_survenue": "An error occurred during the audio conversion. Please try again later."
+  },
+  "attp": {
+    "desc": "Turns text into an animated sticker",
+    "une_erreur_est_survenue": "❌ An error occurred while generating the animated sticker."
+  },
+  "ttp": {
+    "desc": "Turns text into a sticker",
+    "une_erreur_est_survenue": "❌ An error occurred while generating the sticker."
+  },
+  "stickertovideo": {
+    "desc": "Converts a sticker to an MP4 video",
+    "une_erreur_est_survenue": "❌ An error occurred during the conversion."
+  },
+  "quotely": {
+    "desc": "Turns a quoted message into a stylised sticker.",
+    "veuillez_repondre_a_un": "Please reply to a text message.",
+    "une_erreur_est_survenue": "An error occurred while generating the sticker."
+  },
+  "tovv": {
+    "desc": "Sends a view-once message in the chat",
+    "veuillez_mentionner_un_messa": "Please quote a message that is not view-once.",
+    "ce_message_est_un": "This message is already a view-once message."
+  },
+  "toaudio": {
+    "desc": "Converts a video to audio",
+    "repondez_a_une_video": "❌ Reply to a *video*.",
+    "erreur_de_conversion": "❌ Conversion error: {message}"
+  },
+  "tovideo": {
+    "desc": "Converts an audio to an animated video",
+    "repondez_a_un_audio": "❌ Reply to an *audio*.",
+    "erreur_de_conversion_en": "❌ Error while converting to video: {message}"
+  },
+  "fusion": {
+    "desc": "Merges an audio and a video",
+    "audio_ou_video_manquant": "❌ Audio or video missing.",
+    "erreur_lors_de_la": "❌ Error during the merge.",
+    "audio_deja_enregistre_envoye": "⚠️ Audio already saved. Send a video or type *fusion result*.",
+    "audio_ajoute_tapez_fusion": "✅ Audio added. Type *fusion result* to get the video.",
+    "audio_enregistre_repondez_ma": "✅ Audio saved. Now reply to a video.",
+    "video_deja_enregistree_envoy": "⚠️ Video already saved. Send an audio or type *fusion result*.",
+    "video_ajoutee_tapez_fusion": "✅ Video added. Type *fusion result* to get the result.",
+    "video_enregistree_repondez_m": "✅ Video saved. Now reply to an audio.",
+    "repondez_a_un_audio": "❌ Reply to an *audio* or a *video*."
+  },
+  "tonotevideo": {
+    "desc": "Converts a video to a WhatsApp video note",
+    "repondez_a_une_video": "❌ Reply to a video."
+  },
+  "fliptext": {
+    "desc": "Reverses the given text.",
+    "veuillez_fournir_un_texte": "Please provide a text to reverse!"
+  },
+  "readmore": {
+    "desc": "Adds a 'read more' effect to the text.",
+    "veuillez_fournir_un_texte": "Please provide a text"
+  },
+  "ship": {
+    "desc": "Compatibility test between two people",
+    "mentionne_deux_personnes": "Mention two people",
+    "ship_compatibilite": "💘 *Ship*\n\n@{v1} & @{v2}, {comment}\n💖 Compatibility: *{randomPercentage}%*"
+  },
+  "couplepp": {
+    "desc": "Sends animated couple pictures.",
+    "pour_madame": "❤️ *For her 💁🏻‍♀️*",
+    "pour_monsieur": "❤️ *For him 💁🏻‍♂️*",
+    "impossible_de_recuperer_les": "❗ Unable to retrieve the images. Try again later."
+  },
+  "fancy": {
+    "desc": "Applies a fancy style to the text",
+    "utilisation_fancy_id_texte": "Usage:\n{prefixe}fancy <ID> <text> — Apply a style to the text\n{prefixe2}fancy list [name] — List the available styles (optional: filter by name)\n\nExample: {prefixe3}fancy 3 Hello World\nList example: {prefixe4}fancy list ovl\n\n",
+    "arguments_invalides_utilisat": "❌ Invalid arguments.\nUsage: {prefixe}fancy <ID> <text>\nTo see the list of styles: {prefixe2}fancy list",
+    "style_introuvable_pour_l": "_Style not found for ID: {id}_",
+    "une_erreur_s_est": "_An error occurred :(_"
+  },
+  "blague": {
+    "desc": "Returns a joke",
+    "blague_du_jour": "*Joke of the day:* {joke}",
+    "blague_du_jour_reponse": "*Joke of the day:* {setup}\n\n*Answer:* {delivery}",
+    "desole_je_n_ai": "Sorry, I couldn't find a joke to tell you.",
+    "une_erreur_s_est": "An error occurred while fetching the joke."
+  },
+  "citation": {
+    "desc": "Returns a quote",
+    "citation_du_jour_auteur": "*Quote of the day:*\n\"{citation}\"\n\n*Author:* {auteur}\n*Character:* {personnage}\n*Season:* {saison}\n*Episode:* {episode}",
+    "desole_je_n_ai": "Sorry, I couldn't find a quote to give you.",
+    "une_erreur_s_est": "An error occurred while fetching the quote."
+  },
+  "rank": {
+    "desc": "Shows a user's rank based on messages sent and manages the global level-up toggle.",
+    "vous_n_avez_pas": "You don't have a rank yet. Start interacting to get one!",
+    "max": "Max",
+    "ovl_rank_nom_classement": "╭───🏆 *OVL-RANK* 🏆───╮\n┃ 🏷️ *Name:* {v1}\n┃ 🥇 *Ranking:* {rankPosition}/{totalUsers}\n┃ 🔰 *Level:* {level}\n┃ 🏅 *Title:* {v5} \n┃ 📊 *EXP:* {exp}/{v7}\n┃ ✉️ *Messages:* {messages}\n╰──────────────────╯"
+  },
+  "toprank": {
+    "desc": "See the top users",
+    "aucune_donnee_disponible_pou": "No data available yet.",
+    "messages": "   💬 Messages: {messages}\n",
+    "niveau": "   🎯 Level: {level} ({v2})\n\n",
+    "continuez_a_discuter_pour": "✨ _Keep chatting to climb the ranking!_"
+  },
+  "profile": {
+    "desc": "Shows a user's name, number and bio"
+  },
+  "fake": {
+    "desc": "Sends a fake message as if another user had sent it",
+    "usage_fake_user_fake": "❌ Usage: fake @user fake_message / bot_message"
+  },
+  "fx_audio": {
+    "reponds_a_un_message": "Reply to an audio message*",
+    "erreur_ffmpeg": "FFmpeg error: {message}",
+    "une_erreur_est_survenue": "An error occurred during processing."
+  },
+  "tagall": {
+    "desc": "Command to tag all the members of a group"
+  },
+  "tagadmin": {
+    "desc": "Command to tag all the administrators of a group",
+    "aucun_administrateur_trouve_": "No administrator found in this group."
+  },
+  "tag": {
+    "desc": "Share a message with all the members of a group",
+    "veuillez_inclure_ou_mentionn": "Please include or quote a message to share.",
+    "cette_commande_est_reservee": "This command is reserved for group administrators"
+  },
+  "poll": {
+    "desc": "Creates a poll in the group (multiple votes allowed)."
+  },
+  "poll2": {
+    "desc": "Creates a poll in the group (single vote allowed)."
+  },
+  "kick": {
+    "desc": "Removes a member from the group.",
+    "impossible_d_exclure_un": "Unable to remove a group administrator.",
+    "vous_ne_pouvez_pas": "You cannot remove a developer.",
+    "a_ete_exclu": "@{v1} was removed.",
+    "une_erreur_est_survenue": "An error occurred during the removal."
+  },
+  "kickall": {
+    "desc": "Removes all non-administrator members from the group.",
+    "seul_le_createur_du": "Only the group creator or the bot owner can use this command.",
+    "aucun_membre_non_administrat": "No non-administrator member to remove.",
+    "kickall_va_commencer_dans": "⚠️ Kickall will start in 5 seconds.\nSend 'stop' to cancel.",
+    "kickall_annule": "⛔ Kickall cancelled!"
+  },
+  "kickall2": {
+    "desc": "Removes all non-administrator members at once.",
+    "je_dois_etre_administrateur": "❌ I must be an administrator to do this.",
+    "desactivez_d_abord_le": "❗ Disable the goodbye message first (goodbye off).",
+    "aucun_membre_non_administrat": "✅ No non-administrator member to remove.",
+    "echec_de_l_exclusion": "❌ Mass removal failed. Some members may not have been removed."
+  },
+  "ckick": {
+    "desc": "Removes all non-administrator members whose JID starts with a given country code.",
+    "veuillez_specifier_l_indicat": "Please specify the country code.",
+    "aucun_membre_non_admin": "No non-admin member with the code {indicatif}.",
+    "membre_s_avec_l": "✅ {length} member(s) with the code {indicatif} were removed."
+  },
+  "promote": {
+    "desc": "Promote a member to administrator.",
+    "veuillez_mentionner_un_membr": "Please mention a member to promote.",
+    "ce_membre_est_deja": "this member is already a group administrator.",
+    "a_ete_promu_administrateur": "@{v1} was promoted to administrator.",
+    "une_erreur_est_survenue": "An error occurred during the promotion."
+  },
+  "demote": {
+    "desc": "Remove the administrator role from a member.",
+    "veuillez_mentionner_un_membr": "Please mention a member to demote.",
+    "ce_membre_n_est": "this member is not a group administrator.",
+    "vous_ne_pouvez_pas": "You cannot demote a developer.",
+    "a_ete_retrograde": "@{v1} was demoted.",
+    "une_erreur_est_survenue": "An error occurred during the demotion."
+  },
+  "gcreate": {
+    "desc": "Creates a group with only you as a member.",
+    "vous_n_avez_pas": "❌ You do not have permission to create a group.",
+    "veuillez_fournir_un_nom": "⚠️ Please provide a name for the group. Example: *gcreate MyGroup*",
+    "groupe_cree_avec_succes": "🎉 Group *\"{name}\"* created successfully!",
+    "une_erreur_est_survenue": "❌ An error occurred while creating the group."
+  },
+  "gdesc": {
+    "desc": "Changes a group's description",
+    "entrez_la_nouvelle_descripti": "Enter the new description."
+  },
+  "gname": {
+    "desc": "Changes a group's name",
+    "entrez_un_nouveau_nom": "Enter a new name"
+  },
+  "close": {
+    "desc": "Only admins can send messages",
+    "mode_defini_seuls_les": "Mode set: only admins can send messages."
+  },
+  "open": {
+    "desc": "Everyone can send messages",
+    "mode_defini_tout_le": "Mode set: everyone can send messages."
+  },
+  "lock": {
+    "desc": "Everyone can edit the group settings",
+    "mode_defini_tout_le": "Mode set: everyone can edit the group settings."
+  },
+  "unlock": {
+    "desc": "Only admins can edit the group settings",
+    "mode_defini_seuls_les": "Mode set: only admins can edit the group settings."
+  },
+  "leave": {
+    "desc": "Command to leave a group",
+    "vous_n_avez_pas": "You do not have the required permissions to leave this group.",
+    "sayonara": "Sayonara"
+  },
+  "link": {
+    "desc": "Gets a group's invitation link",
+    "lien_d_invitation_https": "Invitation link: https://chat.whatsapp.com/{code}"
+  },
+  "revoke": {
+    "desc": "Resets a group's invitation link",
+    "le_lien_d_invitation": "The invitation link has been reset."
+  },
+  "ginfo": {
+    "desc": "Shows the group information",
+    "id_nom_description": "ID: {id}\nName: {subject}\nDescription: {desc}"
+  },
+  "join": {
+    "desc": "Join a group through an invitation link",
+    "vous_n_avez_pas": "You do not have the required permissions to join a group.",
+    "veuillez_fournir_le_lien": "Please provide the group invitation link.",
+    "vous_avez_rejoint_le": "You joined the group successfully."
+  },
+  "acceptall": {
+    "desc": "Accepts all the requests one by one."
+  },
+  "rejectall": {
+    "desc": "Rejects all the requests one by one."
+  },
+  "getpp": {
+    "desc": "Shows a group's profile picture"
+  },
+  "updatepp": {
+    "desc": "Command to change a group's profile picture",
+    "vous_n_avez_pas": "You do not have the required permissions to change the group picture.",
+    "mentionnez_une_image": "Quote an image.",
+    "la_photo_de_profil": "✅ The group profile picture was updated successfully.",
+    "une_erreur_est_survenue": "❌ An error occurred while changing the group picture."
+  },
+  "removepp": {
+    "desc": "Command to remove a group's profile picture",
+    "vous_n_avez_pas": "You do not have the required permissions to remove the group picture.",
+    "la_photo_de_profil": "✅ The group profile picture was removed successfully.",
+    "une_erreur_est_survenue": "❌ An error occurred while removing the group picture."
+  },
+  "warn": {
+    "desc": "Warns a group member or manages warnings.",
+    "utilisation_de_la_commande": "⚠️ *How to use the warn command*\n\n• `warn @user` or warn while replying to one of their messages: Add a warning.\n• `warn reset @user` or warn reset while replying to one of their messages: Reset the warnings.\n• `warn limit <number>`: Set the warning limit.",
+    "vous_n_avez_pas": "You do not have permission.",
+    "veuillez_entrer_une_limite": "Please enter a valid limit.",
+    "limite_d_avertissements_defi": "✅ Warning limit set to {newLimit}.",
+    "les_avertissements_de_ont": "✅ The warnings of @{v1} have been reset.",
+    "impossible_d_avertir_un": "Unable to warn an administrator.",
+    "impossible_d_avertir_un_2": "Unable to warn a developer.",
+    "avertissement_utilisateur_wa": "⚠️ **Warning** ⚠️\n\n👤 User: @{v1}\n📌 Warned by: @{v2}\n📅 Date: {dateWarn}\n📊 Total warns: {count}/{limit}",
+    "a_ete_exclu_pour": "🚫 @{v1} was removed for reaching the warning limit.",
+    "erreur_lors_de_l": "Error during the removal."
+  },
+  "vcf": {
+    "desc": "Saves the contacts of all the group members into a VCF file",
+    "cette_commande_doit_etre": "This command must be used in a group.",
+    "vous_n_avez_pas": "You do not have the required permissions to use this command.",
+    "echec_de_la_recuperation": "Failed to retrieve the group metadata or the participant list.",
+    "tous_les_contacts_des": "*ALL THE SAVED MEMBER CONTACTS*\nGroup: *{groupName}*\nContacts: *{length}*",
+    "une_erreur_est_survenue": "An error occurred while processing the vcf command."
+  },
+  "antilink": {
+    "desc": "Enables or configures antilink for groups",
+    "l_antilink_est_deja": "Antilink is already {sousCommande}",
+    "l_antilink_avec_succes": "Antilink {v1} successfully!",
+    "veuillez_activer_l_antilink": "Please enable antilink first using `antilink on`",
+    "l_action_antilink_est": "The antilink action is already set to {sousCommande}",
+    "l_action_de_l": "Antilink action set to {sousCommande} successfully!",
+    "utilisation_antilink_on_off": "Usage:\nantilink on/off: Enable or disable antilink\nantilink supp/warn/kick: Set the antilink action"
+  },
+  "antitag": {
+    "desc": "Enables or configures antitag for groups",
+    "l_antitag_est_deja": "Antitag is already {sousCommande}",
+    "l_antitag_avec_succes": "Antitag {v1} successfully!",
+    "veuillez_activer_l_antitag": "Please enable antitag first using `antitag on`",
+    "l_action_antitag_est": "The antitag action is already set to {sousCommande}",
+    "l_action_de_l": "Antitag action set to {sousCommande} successfully!",
+    "utilisation_antitag_on_off": "Usage:\nantitag on/off: Enable or disable antitag\nantitag supp/warn/kick: Set the antitag action"
+  },
+  "antispam": {
+    "desc": "Enables or configures antispam for groups",
+    "l_antispam_est_deja": "Antispam is already {sousCommande}.",
+    "l_antispam_a_ete": "Antispam was {v1} successfully!",
+    "veuillez_activer_l_antispam": "❌ Please enable antispam first with `antispam on`.",
+    "l_action_antispam_est": "⚠️ The antispam action is already set to {sousCommande}.",
+    "l_action_antispam_est_2": "✅ The antispam action is now set to {sousCommande}.",
+    "utilisation_antispam_on_off": "Usage:\nantispam on/off: Enable or disable antispam.\nantispam supp/warn/kick: Set the antispam action."
+  },
+  "antibot": {
+    "desc": "Enables or configures antibot for groups",
+    "l_antibot_est_deja": "Antibot is already {sousCommande}.",
+    "l_antibot_a_ete": "Antibot was {v1} successfully!",
+    "veuillez_activer_l_antibot": "❌ Please enable antibot first with `antibot on`.",
+    "l_action_antibot_est": "⚠️ The antibot action is already set to {sousCommande}.",
+    "l_action_antibot_est_2": "✅ The antibot action is now set to {sousCommande}.",
+    "utilisation_antibot_on_off": "Usage:\nantibot on/off: Enable or disable antibot.\nantibot supp/warn/kick: Set the antibot action."
+  },
+  "antimentiongc": {
+    "desc": "Enables or configures antimention for groups",
+    "l_antimention_est_deja": "Antimention is already {sousCommande}.",
+    "l_antimention_a_ete": "Antimention was {v1} successfully.",
+    "veuillez_d_abord_activer": "Please enable antimention first with `antimention on`.",
+    "l_action_antimention_est": "The antimention action is already set to {sousCommande}.",
+    "action_antimention_definie_s": "Antimention action set to {sousCommande} successfully.",
+    "utilisation_antimention_on_o": "Usage:\n- antimention on/off: Enable or disable antimention\n- antimention supp/warn/kick: Set the action to apply"
+  },
+  "groupe": {
+    "bienvenue": "welcome",
+    "d_adieu": "goodbye",
+    "de_bienvenue": "welcome",
+    "utilisation_de_la_commande": "🛠️ *How to use the {type} command*:\n\n1️⃣ *{type2} on/off* – Enables or disables the {v3} messages.\n2️⃣ *{type3} get* – Shows the custom {v5} message.\n3️⃣ *{type4} Your message...* – Sets a custom message.\n4️⃣ *{type5} default* – Resets the {v8} message.\n\n📌 Available variables:\n@user → Mention the member\n#groupe → Group name\n#membre → Number of members\n#desc → Group description\n#url=link → Uses a media (image, video)\n#pp → Uses the member's profile picture\n#gpp → Uses the group's profile picture\n#audio=url → Uses an audio",
+    "le_message_est_deja": "ℹ️ The {v1} message is already {v2}.",
+    "message_avec_succes": "✅ {v1} message {v2} successfully.",
+    "aucun_message_personnalise_c": "⚠️ No custom {v1} message configured.",
+    "aucun_message_n_est": "ℹ️ No {v1} message is currently set.",
+    "message_reinitialise_aux_par": "✅ {v1} message reset to the default settings.",
+    "le_message_ne_peut": "❌ The message cannot be empty.",
+    "nouveau_message_enregistre_a": "✅ New {v1} message saved successfully!",
+    "une_erreur_s_est": "❌ An error occurred.",
+    "est_deja": "ℹ️ {nom_cmd} is already {sousCommande}.",
+    "avec_succes": "✅ {nom_cmd} {v2} successfully.",
+    "utilisation_on_off": "🛠️ Usage:\n> {nom_cmd} on/off – {v2}"
+  },
+  "gpt": {
+    "desc": "Uses the gpt API to generate answers."
+  },
+  "dalle": {
+    "desc": "Generates images with DALLE-E.",
+    "veuillez_entrer_une_descript": "Please enter a description to generate an image.",
+    "erreur_lors_de_la": "Error while generating the image. Try again later."
+  },
+  "blackbox": {
+    "desc": "Uses the blackbox API to generate answers."
+  },
+  "copilot": {
+    "desc": "Uses the Copilot API to generate answers."
+  },
+  "gemini": {
+    "desc": "Uses the Gemini-Pro API to generate answers."
+  },
+  "llama": {
+    "desc": "Uses the Llama API to generate answers."
+  },
+  "claude": {
+    "desc": "Uses the Claude API to generate answers."
+  },
+  "logo": {
+    "vous_devez_fournir_un": "You must provide a text.",
+    "veuillez_fournir_du_texte": "Please provide a text without semicolon (;) for this command.",
+    "veuillez_fournir_exactement_": "Please provide exactly two texts separated by a semicolon (;), for example: Ovl;Md.",
+    "une_erreur_est_survenue": "An error occurred while generating the logo: {message}"
+  },
+  "test": {
+    "desc": "Tests the bot connectivity",
+    "bienvenue_sur_ovl_md": "🌐 Welcome to *OVL-MD-V3*, your multi-device WhatsApp bot.\n🔍 Type *{PREFIXE}allmenu* to see all the available commands.\n> ©2025 OVL-MD-V3 By *AINZ*"
+  },
+  "description": {
+    "desc": "Command menu: all, by category, or details of one command.",
+    "toutes_les_commandes_disponi": "📚 *All available commands:*\n\n",
+    "alias_classe": "🔹 *{nom_cmd}* — _{desc}_\nAliases: [{v3}]\nClass: {classe}\n\n",
+    "categories_disponibles": "📂 *Available categories:*\n\n",
+    "categorie_introuvable_utilis": "❌ Category *\"{classeDemandee}\"* not found.\nUse *desc cat* to see the available categories.",
+    "commandes_de_la_categorie": "📁 *Commands of the category \"{classeDemandee}\"* ({length}):\n\n",
+    "alias": "🧩 *{nom_cmd}* — _{desc}_\nAliases: [{v3}]\n\n",
+    "commande_ou_alias_introuvabl": "❌ Command or alias *\"{recherche}\"* not found.",
+    "menu_d_aide_des": "📖 *Command help menu:*\n\n📌 *desc all* → All the commands\n📌 *desc cat=[category]* → Commands of a single category\n📌 *desc [command]* → Details of a specific command\n\nExamples:\n• desc all\n• desc cat=groupe\n• desc tagall",
+    "une_erreur_s_est": "❌ An error occurred in the description menu."
+  },
+  "theme": {
+    "desc": "Manage the available themes",
+    "utilisation_de_la_commande": "🎨 *How to use the theme command:*\n\n• *{PREFIXE}theme list*: Shows the list of available themes\n• *{PREFIXE2}theme <number>*: Applies a theme by its number\n• *{PREFIXE3}theme <url>*: Uses one or more custom images (separated by ; )\n\n📌 *Examples:*\n- {exemple}\n- {exempleUrl}",
+    "liste_des_themes_disponibles": "*🎨 List of available themes:*\n",
+    "url_invalide": "❌ Invalid URL: {u}",
+    "theme_s_personnalise_s": "✅ {length} custom theme(s) set.",
+    "numero_invalide_utilise_them": "❌ Invalid number.\n📌 Use *{PREFIXE}theme list* to see the available numbers.",
+    "theme_selectionne_avec_succe": "✅ Theme *{nom}* selected successfully!",
+    "une_erreur_est_survenue": "❌ An error occurred while processing the command."
+  },
+  "menu": {
+    "desc": "Shows the bot menu",
+    "prefixe_owner_commandes_upti": "╭──⟪ {NOM_BOT} ⟫──╮\n├ ߷ Prefix        : {PREFIXE}\n├ ߷ Owner         : {NOM_OWNER}\n├ ߷ Commands      : {length}\n├ ߷ Uptime        : {v5}\n├ ߷ Date          : {dateStr}\n├ ߷ Time          : {heureStr}\n├ ߷ Platform      : {platform}\n├ ߷ Developer     : AINZ\n├ ߷ Version       : {version}\n╰──────────────────╯\n\n",
+    "categories": "╭───⟪ Categories ⟫───╮\n",
+    "tape_menu_numero_ou": "\n💡 Type *{PREFIXE}menu <number>* or *{PREFIXE2}menu <name>* to see the commands of a category.\n💡 Type *{PREFIXE3}allmenu* to see the list of all the available commands.\n📌 Examples:\n• *{PREFIXE4}menu 1*\n• *{PREFIXE5}menu outils*\n\n> ©2025 OVL-MD-V3 By *AINZ*",
+    "toutes_les_commandes": "╭──⟪ All the commands ⟫──╮\n",
+    "categorie_introuvable": "Category not found: {v1}",
+    "tape_menu_pour_revenir": "╰──────────────────╯\n\nType *{PREFIXE}menu* to go back to the main menu.",
+    "une_erreur_est_survenue": "An error occurred while generating the menu."
+  },
+  "allmenu": {
+    "desc": "Shows all the bot commands",
+    "prefixe_owner_commandes_upti": "╭──⟪ {NOM_BOT} ⟫──╮\n├ ߷ Prefix     : {PREFIXE}\n├ ߷ Owner      : {NOM_OWNER}\n├ ߷ Commands   : {length}\n├ ߷ Uptime     : {v5}\n├ ߷ Date       : {dateStr}\n├ ߷ Time       : {heureStr}\n├ ߷ Platform   : {platform}\n├ ߷ Developer  : AINZ\n├ ߷ Version    : {version}\n╰──────────────────╯\n\n",
+    "2025_ovl_md_v2": "> ©2025 OVL-MD-V3 By *AINZ*",
+    "une_erreur_est_survenue": "An error occurred while displaying the full menu."
+  },
+  "vv": {
+    "desc": "Shows a view-once message in the chat",
+    "ce_message_n_est": "This message is not a view-once message."
+  },
+  "vv2": {
+    "desc": "Shows a view-once message in your inbox"
+  },
+  "ping": {
+    "desc": "Measures the bot latency.",
+    "ovl_md_v2_ping": "*OVL-MD-V3 Ping...*",
+    "pong_latence_ms": "*🏓 Pong! Latency: {latency}ms*"
+  },
+  "uptime": {
+    "desc": "Shows the bot uptime.",
+    "temps_de_fonctionnement": "⏳ Uptime: {uptime}"
+  },
+  "translate": {
+    "desc": "Translates a text into the specified language.",
+    "utilisation_translate_langue": "Usage: {prefixe}translate <language> <text> or reply to a message with: {prefixe2}translate <language>",
+    "traduction": "🌐Translation ({lang}):\n{text}",
+    "erreur_lors_de_la": "Translation error. Check the language and the text provided."
+  },
+  "capture": {
+    "desc": "Takes a screenshot of a website.",
+    "entrez_un_lien": "Enter a link",
+    "voici_la_capture_d": "Here is the screenshot of: {url}",
+    "une_erreur_est_survenue": "An error occurred while capturing the site. Please try again later."
+  },
+  "system_status": {
+    "desc": "Shows real-time system information",
+    "etat_du_systeme_vitesse": "🖥️ *SYSTEM STATUS*\n\n⚡ *Server speed*: {serverSpeed} %\n🖧 *Load average*: {v2}\n⏳ *Uptime*: {v3}\n💻 *Platform*: {platform}\n🔧 *Architecture*: {arch}\n🖧 *Processor*: {length} Core(s) ({cpuUsage})\n💾 *Total memory*: {totalMemory} GB\n🆓 *Free memory*: {freeMemory} GB\n🌐 *Hostname*: {hostname}\n🎉 *Version*: OVL-MD {version}"
+  },
+  "tempmail": {
+    "desc": "Creates a temporary email.",
+    "une_erreur_s_est": "An error occurred while creating the temporary email."
+  },
+  "tempinbox": {
+    "desc": "Retrieves the messages of a temporary email.",
+    "pour_recuperer_les_messages": "To retrieve the messages of your temporary email, provide the token that was issued.",
+    "aucun_message_trouve_pour": "No message found for this token.",
+    "une_erreur_est_survenue": "An error occurred while retrieving the temporary email messages."
+  },
+  "obfuscate": {
+    "desc": "Obfuscates JavaScript code",
+    "veuillez_fournir_le_code": "Please provide the JavaScript code to obfuscate.",
+    "obfucation_en_cours": "🔄Obfuscation in progress...",
+    "une_erreur_est_survenue": "An error occurred while obfuscating the code."
+  },
+  "qr": {
+    "desc": "Generates a QR code to get a session_id.",
+    "une_erreur_est_survenue": "❌ An error occurred while generating the QR code.",
+    "scannez_ce_qr_code": "✅ Scan this QR code in *WhatsApp > Linked devices > Link a device*."
+  },
+  "pair": {
+    "desc": "Generates a pair_code to get a session_id",
+    "veuillez_entrer_un_numero": "❌ Please enter a phone number. Example:\n\n`pair 226XXXXXXXX`",
+    "entrez_ce_code_dans": "✅ Enter this code in *WhatsApp > Linked devices > Link a device > Link with phone number*.",
+    "une_erreur_est_survenue": "❌ An error occurred while generating the code."
+  },
+  "gitclone": {
+    "desc": "Clones a Git repo",
+    "veuillez_fournir_l_url": "Please provide the URL of the Git repository to clone.",
+    "url_de_depot_git": "Invalid Git repository URL.",
+    "clonage_du_depot_en": "🔄Cloning the repository...",
+    "erreur_lors_du_clonage": "Error while cloning the repository: {message}",
+    "erreur_lors_de_la": "Error while creating the zip: {message}",
+    "une_erreur_est_survenue": "An error occurred while cloning the repository."
+  },
+  "owner": {
+    "desc": "The bot owner's number"
+  },
+  "developpeur": {
+    "desc": "The bot creator's number"
+  },
+  "support": {
+    "desc": "Link to the bot support groups",
+    "ovl_md_support_voici": "📩 *OVL-MD SUPPORT*\nHere are the links to join the support groups:\n\n{v1}",
+    "les_liens_d_invitation": "📩 The invitation links were sent in a private message."
+  },
+  "repo": {
+    "desc": "Shows the bot repository information and link"
+  },
+  "myecon": {
+    "desc": "Shows your wallet and bank",
+    "impossible_de_trouver_l": "❌ Unable to find the user.",
+    "aucune_information_trouvee_p": "⚠️ No information found for this user.",
+    "ovl_econ_y_pseudo": "╭────🎒 *OVL-ECON--Y* 🎒────╮\n┃ 👤 *Nickname:* {pseudo}\n┃ 🆔 *ID:* {identifiantStable}\n┃ 💼 *Wallet:* {wallet} 💸\n┃ 🏦 *Bank:* {banque} 🪙\n┃ 📈 *Bank capacity:* {capacite} 🧱\n╰─────────────────────╯",
+    "une_erreur_est_survenue": "❌ An error occurred while retrieving the economy information."
+  },
+  "transfer": {
+    "desc": "Transfer money from your bank to another user's bank",
+    "usage_transfer_utilisateur_m": "Usage: transfer @user amount",
+    "merci_de_mentionner_un": "Please mention a valid user (@number).",
+    "vous_ne_pouvez_pas": "You cannot transfer money to yourself.",
+    "le_montant_doit_etre": "The amount must be a positive whole number.",
+    "profil_de_l_expediteur": "Sender profile not found.",
+    "profil_du_destinataire_intro": "Recipient profile not found.",
+    "fonds_insuffisants_dans_votr": "Insufficient funds in your bank.",
+    "ce_transfert_depasserait_la": "This transfer would exceed the recipient's capacity ({capacite_banque} 🪙).",
+    "une_erreur_est_survenue": "An error occurred. Try again later."
+  },
+  "resetaccount": {
+    "desc": "Resets a user's economy account",
+    "vous_n_avez_pas": "You are not allowed to run this command.",
+    "veuillez_mentionner_un_utili": "Please mention a user or reply to their message.\nEx: resetaccount @user",
+    "utilisateur_introuvable_dans": "User not found in the database.",
+    "le_compte_economie_de": "✅ The user's economy account has been reset:\n╭── 💼 *ECONOMY RESET* ──╮\n┃ 👤 User: {v1}\n┃ 🆔 ID: {identifiantStable}\n┃ 💰 Wallet: {portefeuille} 🪙\n┃ 🏦 Bank: {banque} 🪙\n┃ 📦 Capacity: {capacite_banque}\n╰──────────────────────╯"
+  },
+  "capacite": {
+    "desc": "Increase the bank capacity",
+    "niveau_capacite": "\n🔹 Level {niveau} → 💰 {montant} 🪙 → 📈 Capacity: {capacite} 🪙",
+    "fonds_insuffisants_il_faut": "💸 Insufficient funds. You need *{montant} 🪙* in your wallet.",
+    "capacite_amelioree_au_niveau": "✅ *Capacity upgraded to level {niveau}*\n📦 *New capacity:* {capacite} 🪙\n💰 *Cost:* {montant} 🪙"
+  },
+  "depot": {
+    "desc": "Move funds from the wallet to the bank",
+    "veuillez_entrer_un_montant": "Please enter a valid amount to deposit.\nEx: depot 1000",
+    "fonds_insuffisants_dans_le": "Insufficient funds in the wallet.",
+    "ce_depot_depasserait_la": "This deposit would exceed your bank capacity ({capacite_banque} 🪙).",
+    "depot_effectue_avec_succes": "🏦 *Deposit successful!*\n💰 *Amount deposited:* {montant} 🪙\n📦 *Current bank:* {v2} / {capacite_banque} 🪙"
+  },
+  "retrait": {
+    "desc": "Move funds from the bank to the wallet",
+    "veuillez_entrer_un_montant": "Please enter a valid amount to withdraw.\nEx: retrait 1000",
+    "fonds_insuffisants_dans_la": "Insufficient funds in the bank.",
+    "retrait_effectue_avec_succes": "💼 *Withdrawal successful!*\n💰 *Amount requested:* {montant} 🪙\n📉 *Fee (1%):* {frais} 🪙\n💵 *Amount received:* {montantFinal} 🪙\n👛 *Current wallet:* {v4} 🪙"
+  },
+  "vol": {
+    "desc": "Try to steal from another user",
+    "mentionne_un_utilisateur_val": "Mention a valid user or reply to their message.\nEx: *vol @user* or *vol* in reply to a message.",
+    "tu_ne_peux_pas": "You can't rob yourself, lazy thief 😒.",
+    "impossible_de_trouver_les": "Unable to find the users' profiles.",
+    "tu_dois_avoir_au": "💸 You must have at least 1000 🪙 to attempt a theft (in case you get caught).",
+    "ta_victime_est_trop": "🤷🏽‍♂️ Your victim is too poor... Find a better target.",
+    "ta_victime_s_est": "😬 Your victim got away! Be more intimidating next time.",
+    "vol_reussi_tu_as": "🤑 Theft successful! You stole *{montantVole} 🪙* from your victim.",
+    "oups_tu_t_es": "🚓 Oops! You got caught by the police. Fine: *{amende} 🪙*.",
+    "une_erreur_est_survenue": "An error occurred. Try again."
+  },
+  "pari": {
+    "desc": "Bet money by guessing a direction",
+    "tu_dois_miser_au": "You must bet at least 50 🪙.",
+    "choisis_une_direction_valide": "🧭 Choose a valid direction: *haut, bas, gauche or droite* (up, down, left, right).\nExample: `pari 200 gauche`",
+    "fonds_insuffisants_dans_ton": "💸 Insufficient funds in your wallet.",
+    "bravo_la_direction_etait": "🎉 *Well done!* The direction was *{directionAleatoireFr}*.\n✅ You win *{gain} 🪙*!",
+    "rate_la_direction_correcte": "😓 *Missed!* The correct direction was *{directionAleatoireFr}*.\n❌ You lose *{montant} 🪙*."
+  },
+  "slot": {
+    "desc": "Play the slot machine",
+    "tu_as_besoin_d": "💰 You need at least 100 🪙 to play.",
+    "resultat_jackpot_tu_gagnes": "🎰 *Result*\n{afficher}\n\n🎉 *Jackpot! You win {v2} 🪙*",
+    "resultat_tu_perds": "🎰 *Result*\n{afficher}\n\n📉 *You lose {perte} 🪙...*"
+  },
+  "bonus": {
+    "desc": "Claim a bonus every 2 hours",
+    "tu_dois_attendre_encore": "⏳ You still have to wait ",
+    "min": "{minutes} min ",
+    "sec": "{secondes} sec",
+    "avant_de_reclamer_ton": "{v1} before claiming your next bonus.",
+    "tu_as_recu_1000": "🎉 You received *1000 coins*! Come back in 2h for another bonus."
+  },
+  "don": {
+    "desc": "Lets a Premium user give coins to another user",
+    "cette_commande_est_reservee": "This command is reserved for Premium users.",
+    "mentionne_un_utilisateur_ou": "Mention a user *or* reply to their message to give them a donation.",
+    "montant_invalide": "Invalid amount.",
+    "tu_ne_peux_pas": "You cannot give more than *{limite} coins*.",
+    "l_utilisateur_mentionne_n": "The mentioned user is not registered in the system.",
+    "tu_as_donne_pieces": "✅ You gave *{montant} coins* to @{v2} 💸"
+  },
+  "tictactoe": {
+    "desc": "Tic-Tac-Toe game",
+    "veuillez_mentionner_ou_repon": "🙋‍♂️ Please *mention* or *reply* to the player's message to start a game.",
+    "vous_ne_pouvez_pas": "🚫 You cannot play against yourself!",
+    "tic_tac_toe_defi": "🎮 *Tic-Tac-Toe Challenge!*\n\n🔸 @{joueur1Nom} challenges @{joueur2Nom}!\n\n✍️ To accept, reply *oui* within 60 seconds.",
+    "c_est_au_tour": "\n\n🎯 It's @{v1}'s turn to play!",
+    "position_invalide_choisis_un": "❗ *Invalid position!* Choose a free square (1 to 9).",
+    "entree_invalide_reponds_avec": "❌ *Invalid input!* Reply with a number from 1 to 9.",
+    "victoire_a_gagne_la": "🏆 *Victory!*\n\n🎉 @{v1} won the game!\n{v2}",
+    "match_nul_aucun_gagnant": "🤝 *Draw!*\n\nNo winner this time!\n{v1}",
+    "invitation_refusee_par_le": "❌ Invitation declined by the player.",
+    "a_mis_trop_de": "⏱️ @{joueur2Nom} took too long. Game cancelled."
+  },
+  "anime_quizz": {
+    "desc": "Starts an anime quiz.",
+    "quiz_annule": "🛑 Quiz cancelled.",
+    "choix_invalide_reponds_par": "❗ Invalid choice. Answer with 1, 2 or 3.",
+    "temps_ecoule_relance_la": "⏱️ Time's up. Run the command again to restart.",
+    "impossible_de_recuperer_les": "❌ Unable to retrieve the questions.",
+    "quiz_annule_par_le": "🛑 Quiz cancelled by the creator @{v1}",
+    "bonne_reponse_c_etait": "✅ Correct answer @{v1}! It was *{correctAnswerText}*",
+    "temps_ecoule_la_bonne": "⌛ Time's up! The correct answer was *{correctAnswerText}*",
+    "personne_n_a_marque": "😢 Nobody scored a point. End of the quiz."
+  },
+  "dmots": {
+    "desc": "Play the Scrambled Word game with several players",
+    "impossible_de_recuperer_les": "❌ Unable to retrieve the words.",
+    "jeu_du_mot_melange": "🎮 *Scrambled Word Game - MULTIPLAYER* 🎮\n\nType 'join' to take part!\n🆕 Type 'start' to begin immediately (creator)\n❌ Type 'stop' to cancel (creator)\n⏳ Max registration time: 60s\n🎯 Last survivor wins!",
+    "temps_restant_s_tapez": "⏳ Time left: {v1}s! Type *join* to take part or *start* to begin.",
+    "a_rejoint_la_partie": "✅ @{v1} joined the game! ({size} player{v3})",
+    "il_faut_au_moins": "❌ At least 2 players are needed to start. (Currently: {size})",
+    "pas_assez_de_joueurs": "❌ Not enough players (minimum 2). Game cancelled.",
+    "debut_de_la_partie": "🚀 *Game start*\n👥 Players ({size}): {v2}\n⏱️ 20 seconds per word\nGood luck everyone 🍀",
+    "tour_joueur_en_lice": "📢 *Round {tour}* - {length} player{v3} still in!",
+    "plus_de_mots_disponibles": "❌ No more words available for this round. End of the game!",
+    "tour_de_mot_melange": "🎯 @{v1}'s turn\n🔀 Scrambled word: *{motMelange}*\n💡 Hint: {length} letters, starts with *{v4}*\n⏱️ 20 seconds to answer!",
+    "partie_arretee_par": "🛑 Game stopped by @{v1}",
+    "excellent_le_mot_etait": "✅ Excellent @{v1}! The word was *{mot}*",
+    "dommage_vous_avez_dit": "❌ Too bad @{v1}! You said \"{txt}\" but it was *{mot}*",
+    "temps_ecoule_est_elimine": "⏰ Time's up! @{v1} is eliminated... The word was *{mot}*",
+    "aucun_joueur_n_a": "💥 No player found it in round {tour}. End of the game!",
+    "fin_du_tour_survivants": "📊 *End of round {v1}*\n✅ Survivors: {v2}\n⬆️ Round {tour} - Higher difficulty!",
+    "classement_final": "📊 *Final ranking:*\n",
+    "point_s": "{medaille} @{v2}: {score} point(s)\n",
+    "merci_d_avoir_joue": "\n🎮 Thanks for playing! Type *dmots* to play again."
+  },
+  "wcg": {
+    "desc": "Word Chain Game - Survive by finding words!",
+    "word_chain_game_trouvez": "╔════════════════╗\n  🎮 WORD CHAIN GAME\n╚════════════════╝\n\n📝 Find valid words\n🎯 Last survivor wins\n💬 'join' to join\n🚀 'start' to launch\n🛑 'stop' to cancel\n\n⏳ Registration: 60s",
+    "plus_que_s_pour": "⏰ Only {v1}s left to join!",
+    "a_rejoint_la_partie": "✅ @{v1} joined the game!\n👥 Total: {size} player{v3}",
+    "minimum_2_joueurs_requis": "❌ Minimum 2 players required\n📊 Currently: {size}",
+    "pas_assez_de_joueurs": "❌ Not enough players",
+    "debut_du_jeu_joueurs": "╔═════════════╗\n    🚀 GAME START\n╚═════════════╝\n\n👥 Players ({size}):\n{v2}\n\n🎯 Good luck everyone!",
+    "tour_survivant_s_par": "\n━━━━━━━━━━━━━━━\n   🎯 ROUND {tour}\n━━━━━━━━━━━━━━━━\n👥 {length} survivor{v3}\n⏱️ {secondes}s per word",
+    "tour_longueur_lettres_second": "┌────── TURN ─────┐\n│ @{v1}\n│ Length: {longueurDemandee} letters\n└───────────────┘\n⏰ {secondes} seconds!",
+    "envoyez_un_message_texte": "⚠️ @{v1}, please send a TEXT MESSAGE!\n⏰ {tentativesRestantes} attempt{v3} left",
+    "elimine_raison_aucun_message": "❌ Eliminated: @{v1}\nReason: No text message sent",
+    "partie_interrompue": "🛑 Game interrupted",
+    "elimine_raison_longueur_inco": "❌ Eliminated: @{v1}\nReason: Wrong length ({length} < {longueurDemandee})",
+    "elimine_raison_mot_deja": "❌ Eliminated: @{v1}\nReason: Word already used",
+    "exploit_a_trouve_un": "\n🏆🏆🏆 FEAT! 🏆🏆🏆\n\n@{v1} found a 25-letter word!\nWord: *{v2}*\n\n🎉 ABSOLUTE VICTORY!",
+    "valide": "✅ *{v1}* accepted!",
+    "elimine_raison_mot_inexistan": "❌ Eliminated: @{v1}\nReason: Non-existent word",
+    "temps_ecoule_elimine": "⏰ Time's up: @{v1}\nEliminated!",
+    "aucun_survivant_au_tour": "\n💥 No survivor in round {tour}\nEnd of the game!",
+    "survivants_passage_au_tour": "\n✅ Survivors:\n{v1}\n\n⏭️ Moving on to round {tour}...",
+    "classement_final": "━━━━━━━━━━━━━━━━━━━\n📊 FINAL RANKING\n━━━━━━━━━━━━━━━━━━━\n\n",
+    "point": "{medaille} @{v2}: {score} point{v4}\n",
+    "tapez_wcg_pour_rejouer": "\n🎮 Type 'wcg' to play again!"
+  },
+  "delete": {
+    "desc": "Delete a message.",
+    "veuillez_repondre_a_un": "Please reply to a message to delete it.",
+    "vous_ne_pouvez_pas": "You cannot delete a developer's message.",
+    "vous_devez_etre_administrate": "You must be an administrator to delete a message in the group.",
+    "seuls_les_utilisateurs_premi": "Only premium users can use this command in private.",
+    "impossible_de_trouver_l": "Unable to find the ID of the message to delete.",
+    "erreur": "Error: {message}"
+  },
+  "clear": {
+    "desc": "Deletes all the messages in this chat",
+    "vous_n_avez_pas": "🔒 You are not allowed to run this command.",
+    "tous_les_messages_ont": "🧹 All the messages were deleted successfully.",
+    "erreur_lors_de_la": "❌ Error while deleting the messages."
+  },
+  "block": {
+    "desc": "Block a user by their JID",
+    "utilisateur_bloque_avec_succ": "✅ User blocked successfully.",
+    "impossible_de_bloquer_l": "Unable to block the user."
+  },
+  "deblock": {
+    "desc": "Unblock a user by their JID",
+    "utilisateur_debloque_avec_su": "✅ User unblocked successfully.",
+    "impossible_de_debloquer_l": "Unable to unblock the user."
+  },
+  "ban": {
+    "desc": "Ban a user from the bot commands",
+    "mentionnez_un_utilisateur_va": "Mention a valid user to ban.",
+    "vous_ne_pouvez_pas": "You cannot ban a developer.",
+    "cet_utilisateur_est_deja": "This user is already banned!",
+    "utilisateur_banni_avec_succe": "User @{v1} banned successfully."
+  },
+  "levelup": {
+    "desc": "Enable or disable the level-up message",
+    "veuillez_preciser_on_ou": "Please specify 'on' or 'off'.",
+    "argument_invalide_utilisez_o": "Invalid argument, use 'on' or 'off'.",
+    "le_message_de_level": "The level-up message is now {v1}."
+  },
+  "anticall": {
+    "desc": "Enables or disables the automatic call blocking.",
+    "etat_actuel_de_anticall": "Current anticall state: {status}\nUsage: anticall on/off",
+    "merci_d_utiliser_anticall": "Please use: anticall on or anticall off",
+    "anticall_est_maintenant": "anticall is now {v1}.",
+    "anticall_est_deja": "anticall is already {v1}.",
+    "refuse": "❌ Calls are not allowed on this number!"
+  },
+  "lecture_msg": {
+    "desc": "Enables or disables automatic message reading.",
+    "etat_actuel_de_lecture": "Current lecture_msg state: {status}\nUsage: lecture_msg on/off",
+    "merci_d_utiliser_lecture": "Please use: lecture_msg on or lecture_msg off",
+    "lecture_msg_est_maintenant": "lecture_msg is now {v1}.",
+    "lecture_msg_est_deja": "lecture_msg is already {v1}."
+  },
+  "react_msg": {
+    "desc": "Enables or disables automatic reactions to messages.",
+    "etat_actuel_de_react": "Current react_msg state: {status}\nUsage: react_msg on/off",
+    "merci_d_utiliser_react": "Please use: react_msg on or react_msg off",
+    "react_msg_est_maintenant": "react_msg is now {v1}.",
+    "react_msg_est_deja": "react_msg is already {v1}."
+  },
+  "deban": {
+    "desc": "Unban a user from the bot commands",
+    "mentionnez_un_utilisateur_va": "Mention a valid user to unban.",
+    "cet_utilisateur_n_est": "This user is not banned.",
+    "utilisateur_debanni_avec_suc": "User @{v1} unbanned successfully."
+  },
+  "bangroup": {
+    "desc": "Ban a group from the bot commands",
+    "ce_groupe_est_deja": "This group is already banned!",
+    "groupe_banni_avec_succes": "Group banned successfully."
+  },
+  "debangroup": {
+    "desc": "Unban a group from the bot commands",
+    "ce_groupe_n_est": "This group is not banned.",
+    "groupe_debanni_avec_succes": "Group unbanned successfully."
+  },
+  "onlyadmins": {
+    "desc": "Enable or disable only-admins mode in a group",
+    "cette_commande_ne_fonctionne": "❌ This command only works in a group.",
+    "vous_n_avez_pas": "⛔ You are not allowed to run this command.",
+    "utilisation_onlyadmins_add_p": "❓ Usage: `onlyadmins add` to enable, `onlyadmins del` to disable.",
+    "le_mode_only_admin": "⚠️ Only-admin mode is **already enabled** for this group.",
+    "mode_only_admin_active": "✅ Only-admin mode **enabled** for this group.",
+    "ce_groupe_n_etait": "⚠️ This group **was not in only-admin mode**.",
+    "mode_only_admin_desactive": "❌ Only-admin mode **disabled** for this group.",
+    "une_erreur_s_est": "❌ An error occurred. Please try again."
+  },
+  "setsudo": {
+    "desc": "Adds a user to the premium users list.",
+    "veuillez_mentionner_un_utili": "Please mention a valid user to add as premium.",
+    "l_utilisateur_est_deja": "User @{v1} is already a premium user.",
+    "utilisateur_ajoute_avec_succ": "User @{v1} was added as a premium user successfully.",
+    "une_erreur_est_survenue": "An error occurred while adding the premium user."
+  },
+  "sudolist": {
+    "desc": "Shows the list of premium users.",
+    "vous_n_avez_pas": "You do not have permission to run this command.",
+    "aucun_utilisateur_premium_n": "No premium user is currently registered.",
+    "liste_des_utilisateurs_premi": "✨ *Premium users list* ✨\n\n*Total*: {length}\n\n{userList}",
+    "une_erreur_est_survenue": "An error occurred while displaying the premium users list."
+  },
+  "delsudo": {
+    "desc": "Removes a user from the premium users list.",
+    "veuillez_mentionner_un_utili": "Please mention a user",
+    "l_utilisateur_n_est": "User @{v1} is not a premium user.",
+    "utilisateur_supprime_avec_su": "User @{v1} was removed from the premium list successfully.",
+    "une_erreur_est_survenue": "An error occurred while removing the user from the premium list."
+  },
+  "tgs": {
+    "desc": "Imports Telegram stickers into WhatsApp",
+    "vous_n_avez_pas": "❌ You are not allowed to run this command.",
+    "merci_de_fournir_un": "Please provide a valid Telegram sticker link.",
+    "lien_incorrect": "❌ Invalid link.",
+    "aucun_sticker_trouve_dans": "No sticker found in this set.",
+    "animes": "animated",
+    "statiques": "static",
+    "nom_du_pack_type": "✅ Pack name: {name}\nType: {v2}\nTotal: {length} stickers\n",
+    "tous_les_stickers_ont": "✅ All the stickers were sent.",
+    "une_erreur_s_est": "❌ An error occurred while downloading the stickers."
+  },
+  "fetch_sc": {
+    "desc": "Extracts the data of a web page, including HTML, CSS, JavaScript and media",
+    "veuillez_fournir_un_lien": "Please provide a valid link. The bot will extract the HTML, CSS, JavaScript and media of the web page.",
+    "veuillez_fournir_une_url": "Please provide a valid URL starting with http:// or https://",
+    "contenu_html": "**HTML content**:\n\n{html}",
+    "contenu_du_fichier_css": "**CSS file content**:\n\n{cssContent}",
+    "aucun_fichier_css_externe": "No external CSS file found.",
+    "contenu_du_fichier_javascrip": "**JavaScript file content**:\n\n{jsContent}",
+    "aucun_fichier_javascript_ext": "No external JavaScript file found.",
+    "fichiers_medias_trouves": "**Media files found**:\n{v1}",
+    "aucun_fichier_media_images": "No media file (images, videos, audios) found.",
+    "une_erreur_est_survenue": "An error occurred while extracting the web page content."
+  },
+  "antidelete": {
+    "desc": "Configures or disables Antidelete",
+    "cette_commande_est_reservee": "🔒 This command is reserved for premium users.",
+    "l_antidelete_est_deja": "❌ Antidelete is already disabled.",
+    "antidelete_desactive_avec_su": "✅ Antidelete disabled successfully.",
+    "usage_invalide_utilisez_anti": "❌ Invalid usage.\nUse: antidelete <number> [pv|org]\nExample: antidelete 3 org",
+    "utilisation_de_la_commande": "📌 *How to use the antidelete command:*\n\n🔹 antidelete off: Disable antidelete\n\n🔹 antidelete 1: Enable on private messages (pm)\n🔹 antidelete 2: Enable on group messages (gc)\n🔹 antidelete 3: Enable on statuses (status)\n🔹 antidelete 4: Enable on all types (all)\n🔹 antidelete 5: Enable on pm + gc\n🔹 antidelete 6: Enable on pm + status\n🔹 antidelete 7: Enable on gc + status\n\n➕ You can add `pv` or `org` after the number to choose where the deleted message is sent back.\n   Example: `antidelete 3 org`\n\n✳️ By default, if nothing is specified, `pv` (inbox) is used.",
+    "mode_invalide_utilisez_soit": "❌ Invalid mode. Use either 'pv' or 'org' after the number.",
+    "pv": "-pv",
+    "l_antidelete_est_deja_2": "⚠️ Antidelete is already set to '{finalSetting}'.",
+    "antidelete_configure_sur": "✅ Antidelete set to: *{finalSetting}*",
+    "une_erreur_s_est": "❌ An error occurred while configuring antidelete.",
+    "groupe": "Group: {nom}",
+    "statut": "Status",
+    "chat": "Private chat with @{user}",
+    "entete": "✨ OVL-MD ANTI-DELETE MSG ✨\n\n👤 Sent by: @{sender}\n🗑️ Deleted by: @{deleter}\n🕒 Time: {heure} GMT\n📍 Origin: {provenance}",
+    "vide": "(empty message)"
+  },
+  "jid": {
+    "desc": "Gives the JID of a person or a group"
+  },
+  "restart": {
+    "desc": "Restarts the bot",
+    "redemarrage_du_bot_en": "♻️ Restarting the bot..."
+  },
+  "connect": {
+    "desc": "Connects an account to the bot through a session_id",
+    "vous_n_avez_pas": "🚫 You are not allowed to run this command.",
+    "exemple_connect_session_id": "❗ Example: .connect SESSION_ID",
+    "la_session_est_invalide": "❌ The session is invalid or could not be saved.",
+    "tentative_de_connexion_enreg": "✅ Connection attempt recorded for the session: {session_id}"
+  },
+  "connect_session": {
+    "desc": "Shows the list of connected numbers",
+    "aucune_session_secondaire_ac": "📭 No active secondary session at the moment.",
+    "sessions_secondaires_connect": "📡 *Connected secondary sessions ({length})*:\n\n{texte}"
+  },
+  "disconnect": {
+    "desc": "Removes a session connected through a session_id",
+    "usage_disconnect_numero_sans": "Usage: .disconnect number (without the + and no spaces)",
+    "aucune_session_trouvee_pour": "No session found for the number: {numero}",
+    "session_pour_le_numero": "✅ Session for the number {numero} removed successfully."
+  },
+  "setmention": {
+    "desc": "Configure the global bot-mention message",
+    "seuls_les_utilisateurs_premi": "❌ Only premium users can use this command.",
+    "utilisation_de_la_commande": "🛠️ How to use the *setmention* command:\n\n1️⃣ For an image, video, audio or text with a specified type:\n> *setmention type=audio url=https://example.com/file.opus*\n> *setmention type=video url=https://example.com/video.mp4 text=Your_message_here*\n> *setmention type=texte text=Your_message_here*\n> *setmention type=image url=https://example.com/image.jpg text=Your_message_here*\n\n📌 Valid types are: audio, video, texte, image.",
+    "vous_devez_preciser_le": "❌ You must specify the type with 'type=audio', 'type=video', 'type=texte' or 'type=image'.",
+    "mention_de_type_enregistree": "✅ Mention of type '{type}' saved successfully.",
+    "une_erreur_s_est": "An error occurred during the configuration."
+  },
+  "delmention": {
+    "desc": "Disable the mention system",
+    "mention_desactive": "✅ mention disabled."
+  },
+  "getmention": {
+    "desc": "Show the current mention configuration",
+    "antimention_desactive_ou_non": "ℹ️ Mention disabled or not configured.",
+    "antimention_active_mais_aucu": "ℹ️ Mention enabled but no content defined.",
+    "le_type_de_media": "The media type is unknown or unsupported.",
+    "impossible_d_afficher_la": "Unable to display the configuration."
+  },
+  "addstickcmd": {
+    "desc": "Link a command to a sticker (reply to a sticker)",
+    "tu_dois_donner_un": "You must give the command a name.\nExample: `addstickcmd test`",
+    "tu_dois_repondre_a": "You must reply to a *sticker* to save it.",
+    "le_sticker_a_ete": "✅ The sticker was linked to the command *{name}*",
+    "erreur_lors_de_l": "Error while saving."
+  },
+  "delstickcmd": {
+    "desc": "Delete a sticker command",
+    "exemple_delstickcmd_test": "Example: `delstickcmd test`"
+  },
+  "getstickcmd": {
+    "desc": "List of sticker commands",
+    "aucune_commande_sticker_trou": "No sticker command found.",
+    "liste_des_commandes_stickers": "*📌 Sticker commands list:*\n\n"
+  },
+  "setpublic_cmd": {
+    "desc": "Adds a public command usable by everyone when the bot is in private mode",
+    "utilisation_setpublic_cmd_no": "❌ Usage: setpublic_cmd cmd_name",
+    "commande_publique_enregistre": "✅ Public command '{nom_cmd}' saved."
+  },
+  "delpublic_cmd": {
+    "desc": "Removes a command from the public commands.",
+    "utilisation_delpublic_cmd_no": "❌ Usage: delpublic_cmd cmd_name"
+  },
+  "listpublic_cmd": {
+    "desc": "Lists the public commands usable when the bot is in private mode",
+    "aucune_commande_publique_enr": "❌ No public command saved.",
+    "commandes_publiques_enregist": "📖 *Saved public commands:*\n\n{msg}"
+  },
+  "setprivate_cmd": {
+    "desc": "Adds a private command usable by premium users when the bot is in public mode",
+    "utilisation_setprivate_cmd_n": "❌ Usage: setprivate_cmd cmd_name",
+    "commande_privee_enregistree": "🔐 Private command '{nom_cmd}' saved."
+  },
+  "delprivate_cmd": {
+    "desc": "Removes a command from the private commands",
+    "utilisation_delprivate_cmd_n": "❌ Usage: delprivate_cmd cmd_name"
+  },
+  "listprivate_cmd": {
+    "desc": "Lists the private commands usable by premium users when the bot is in public mode",
+    "aucune_commande_privee_enreg": "❌ No private command saved.",
+    "commandes_privees_enregistre": "🔒 *Saved private commands:*\n\n{msg}"
+  },
+  "chatbot": {
+    "desc": "Enables or disables the chatbot here or globally.",
+    "pas_autorise": "❌ Not allowed.",
+    "le_chatbot_est_deja": "🔁 The chatbot is *already enabled here*.",
+    "le_chatbot_est_maintenant": "✅ The chatbot is now enabled *in this chat*.",
+    "le_chatbot_est_maintenant_2": "⛔️ The chatbot is now disabled *everywhere*.",
+    "gestion_du_chatbot_chatbot": "🤖 *Chatbot management*\n\n`chatbot on` - Enable here only\n`chatbot off` - Disable *everywhere*\n`chatbot pm` - Enable in *all private chats*\n`chatbot gc` - Enable in *all groups*\n`chatbot all` - Enable *everywhere*"
+  },
+  "pglist": {
+    "desc": "Shows the list of available plugins with their installation status.",
+    "une_erreur_est_survenue": "❌ An error occurred while loading the plugins."
+  },
+  "pgremove": {
+    "desc": "Removes an installed plugin by name or type `remove all` for all of them.",
+    "utilise_remove_nom_plugin": "❌ Use `remove plugin_name` or `remove all`.",
+    "tous_les_plugins_ont": "🗑️ All the plugins were removed.",
+    "plugin_non_trouve_dans": "❌ Plugin not found in the database.",
+    "plugin_supprime": "🗑️ Plugin *{input}* removed."
+  },
+  "pginstall": {
+    "desc": "Installs a plugin.",
+    "donne_un_lien_direct": "❌ Give a direct link to a plugin or type `pginstall all` to install everything.",
+    "plugin_deja_installe_ignore": "⚠️ Plugin *{name}* already installed. Skipped.",
+    "installation_des_dependances": "⚙️ Installing npm dependencies: {v1}",
+    "plugin_installe_avec_succes": "✅ Plugin *{name}* installed successfully.",
+    "erreur_installation": "❌ Installation error for *{name}*: {message}",
+    "tous_les_plugins_sont": "✅ All the plugins are already installed.",
+    "installation_terminee_pour_t": "✅ Installation finished for all the available plugins.",
+    "erreur_de_recuperation_des": "❌ Error while fetching the plugins: {message}"
+  },
+  "reaction": {
+    "mentionne_quelqu_un_ou": "Mention someone or reply to their message to use .{commandName}",
+    "une_erreur_est_survenue": "An error occurred while fetching the animation."
+  },
+  "img": {
+    "desc": "Image search",
+    "exemple_img_luffy": "Example: img luffy",
+    "powered_by_ovl_md": "```Powered By OVL-MD-v3```",
+    "impossible_d_envoyer_les": "❌ Unable to send the images.",
+    "erreur_lors_de_la": "Error during the search."
+  },
+  "google": {
+    "desc": "Google search.",
+    "entrez_un_terme_a": "❗ Enter a term to search on Google.",
+    "aucun_resultat_trouve_pour": "❗ No result found for this search.",
+    "titre_description_lien": "{v1}.\n *📌Title:* {title}\n*📃Description:* {snippet}\n*🌐Link:* {link}\n\n",
+    "une_erreur_est_survenue": "❗ An error occurred during the Google search. Please try again."
+  },
+  "wiki": {
+    "desc": "Wikipedia search.",
+    "entrez_un_terme_a": "❗ Enter a term to search on Wikipedia.",
+    "une_erreur_est_survenue": "❗ An error occurred during the Wikipedia search. Please try again."
+  },
+  "github": {
+    "desc": "Gets the information of a GitHub user",
+    "veuillez_fournir_un_nom": "❗ Please provide a GitHub username to search for.",
+    "non_specifie": "Not specified",
+    "aucune_bio": "No bio",
+    "non_specifiee": "Not specified",
+    "nom_d_utilisateur_nom": "*👤 Username:* {login}\n*📛 Display name:* {v2}\n*📝 Bio:* {v3}\n*🏢 Company:* {v4}\n*📍 Location:* {v5}\n*🔗 Link:* {html_url}\n*👥 Followers:* {followers}\n*👤 Following:* {following}\n*📦 Public repos:* {public_repos}\n*🕰️ Created on:* {v10}",
+    "impossible_de_recuperer_les": "❗ Unable to retrieve the GitHub data.\n{message}"
+  },
+  "imdb": {
+    "desc": "Searches information about a movie or a series on IMDB",
+    "veuillez_fournir_un_nom": "❗ Please provide the name of a movie or series to search for.",
+    "impossible_de_trouver_ce": "❗ Unable to find this movie or series.",
+    "une_erreur_s_est": "❗ An error occurred while searching for the movie.\n{message}"
+  },
+  "stickersearch": {
+    "desc": "Searches and sends animated stickers based on a keyword.",
+    "veuillez_fournir_un_terme": "Please provide a search term for the sticker!",
+    "aucun_sticker_trouve_pour": "No sticker found for this search.",
+    "une_erreur_s_est": "An error occurred while fetching the stickers."
+  },
+  "meteo": {
+    "desc": "Shows the weather of a city.",
+    "veuillez_fournir_un_nom": "❗ Please provide a city name.",
+    "impossible_de_trouver_cette": "❗ Unable to find this city. Check the spelling and try again!"
+  },
+  "anime": {
+    "desc": "Finds a random anime with a summary and a MyAnimeList link.",
+    "anime_aleatoire_titre_episod": "✨ *RANDOM ANIME* ✨\n\n📺 *Title*: {title}\n🎬 *Episodes*: {episodes}\n📡 *Status*: {trt_status}\n🔗 *URL*: {url}\n📝 *Synopsis*: {trts}\n",
+    "une_erreur_est_survenue": "An error occurred while fetching the anime information."
+  },
+  "lyrics": {
+    "desc": "Searches the lyrics of a song",
+    "veuillez_fournir_un_nom": "❌ Please provide a song name.",
+    "paroles_introuvables_pour_ce": "❌ Lyrics not found for this song.",
+    "ovl_md_lyrics_titre": "╭──〔 *🎵 OVL-MD-LYRICS* 〕──⬣\n⬡ 🎧 *Title*: {title}\n⬡ 👤 *Artist*: {artists}\n⬡ 💿 *Album*: {v3}\n⬡ ⏱️ *Duration*: {v4}\n╰───────────────────⬣\n\n🎼 *Lyrics:*\n\n{lyrics}",
+    "une_erreur_s_est": "❌ An error occurred while fetching the lyrics."
+  },
+  "shazam": {
+    "desc": "Identify a song from an audio/video",
+    "repondez_a_un_audio": "Reply to an audio or a short video",
+    "impossible_d_identifier_la": "Unable to identify the music.",
+    "ovl_shazam_titre_artiste": "╭━━〔 🎧 *OVL • SHAZAM* 〕━━╮\n\n🎵 *Title*: {title}\n👤 *Artist*: {artist}\n💿 *Album*: {album}\n🎼 *Genre*: {genre}\n📅 *Release*: {release}\n\n🌐 *YouTube*:\n{ytUrl}\n\n╰━━━━━━━━━━━━━━━━━━╯",
+    "echec_de_la_reconnaissance": "Recognition failed."
+  },
+  "save": {
+    "desc": "Downloads a WhatsApp status",
+    "merci_de_repondre_a": "Please reply to a WhatsApp status.",
+    "ce_type_de_statut": "This kind of status is not supported."
+  },
+  "sendme": {
+    "desc": "Sends back a status mentioned by the user",
+    "reponds_a_un_statut": "❌ Reply to a WhatsApp status to send it here.",
+    "ce_type_de_statut": "❌ This kind of status is not supported.",
+    "une_erreur_est_survenue": "❌ An error occurred during processing."
+  },
+  "lecture_status": {
+    "desc": "Enables or disables automatic status reading",
+    "la_lecture_du_statut": "Status reading is now disabled.",
+    "la_lecture_du_statut_2": "Status reading is now enabled.",
+    "utilisation_lecture_status_o": "Usage:\nlecture_status on: Enable status reading\nlecture_status off: Disable status reading"
+  },
+  "dl_status": {
+    "desc": "Enables or disables automatic status download",
+    "le_telechargement_du_statut": "Status download is now disabled.",
+    "le_telechargement_du_statut_2": "Status download is now enabled.",
+    "utilisation_dl_status_on": "Usage:\ndl_status on: Enable status download\ndl_status off: Disable status download"
+  },
+  "likestatus": {
+    "desc": "Enables or disables automatic likes on statuses",
+    "seuls_les_utilisateurs_premi": "❌ Only *premium* users can use this command.",
+    "desactive": "Disabled",
+    "parametres_des_likes_auto": "🔧 *Automatic status likes settings:*\n\n• *{PREFIXE}likestatus <emoji>*: Enable with <emoji>\n• *{PREFIXE2}likestatus off*: Disable automatic likes\n\n📌 *Example:* {PREFIXE3}likestatus 🤣\n📊 Current state: *{v4}*",
+    "les_likes_automatiques_ont": "👍 Automatic likes have been *disabled*.",
+    "les_likes_automatiques_sont": "✅ Automatic likes are now enabled with the emoji {sousCommande}",
+    "une_erreur_s_est": "❌ An error occurred during the configuration."
+  },
+  "setvar": {
+    "desc": "Sets or changes an environment variable. Usage: setvar KEY = value",
+    "usage": "Correct usage: setvar KEY = value\nExample: setvar MODE = private",
+    "ok": "✅ Variable updated: {key} = {value}",
+    "erreur": "An error occurred while updating the variable.",
+    "non_modifiable": "This variable cannot be changed on a secondary instance.",
+    "valeur_invalide": "Invalid value for {key}.",
+    "protegee": "The variable {key} is protected or its name is invalid."
+  },
+  "delvar": {
+    "desc": "Deletes an environment variable. Usage: delvar KEY",
+    "usage": "Correct usage: delvar KEY\nExample: delvar MODE",
+    "ok": "✅ Variable deleted: {key}",
+    "erreur": "An error occurred while deleting the variable."
+  },
+  "getvar": {
+    "desc": "Shows the value of a variable or all variables. Usage: getvar KEY or getvar all",
+    "usage": "Usage: getvar KEY or getvar all",
+    "aucune": "No variable defined.",
+    "liste": "Variable list:\n{liste}",
+    "inexistante": "The variable {key} does not exist.",
+    "erreur": "An error occurred while reading the variable."
+  },
+  "checkupdate": {
+    "desc": "Checks the available bot updates.",
+    "pas_git": "Update unavailable: this deployment is not a Git repository (redeploy to update).",
+    "branche": "❌ Remote branch not found.",
+    "a_jour": "✅ The bot is already up to date.",
+    "dispo": "✨🚀 *UPDATE AVAILABLE!* 🚀✨\n📣 *Changes:*\n{changelog}\n🔧 To apply the update, run:\n➡️ *{prefixe}update*",
+    "erreur": "❌ Error while checking for updates."
+  },
+  "update": {
+    "desc": "Updates the bot automatically.",
+    "telechargement": "⏳ Downloading the latest changes...",
+    "ok": "✅ Update successful. Restarting...",
+    "erreur": "❌ Update failed."
+  },
+  "song": {
+    "desc": "Downloads a song from YouTube using a search term",
+    "audio_titre_duree_vues": "*AUDIO* 𝙊𝙑𝙇-𝙈𝘿\n\n🎼 *Title*: {title}\n🕐 *Duration*: {duration}\n👁️ *Views*: {views}\n🔗 *Link*: {url}\n\n🔊 *Powered by OVL-MD-V3*",
+    "erreur_lors_du_telechargemen": "❌ Error while downloading the song."
+  },
+  "video": {
+    "desc": "Downloads a video from YouTube using a search term",
+    "video_titre_duree_vues": "*VIDEO* 𝙊𝙑𝙇-𝙈𝘿\n\n🎼 *Title*: {title}\n🕐 *Duration*: {duration}\n👁️ *Views*: {views}\n🔗 *Link*: {url}\n\n🎬 *Powered by OVL-MD-V3*",
+    "erreur_lors_du_telechargemen": "❌ Error while downloading the video."
+  },
+  "yta": {
+    "desc": "Downloads the audio of a YouTube video using a link",
+    "exemple_yta_https_youtube": "Example: *yta https://youtube.com/watch?v=xyz*",
+    "impossible_de_telecharger_l": "Unable to download the audio."
+  },
+  "ytv": {
+    "desc": "Downloads a YouTube video using a link",
+    "exemple_ytv_https_youtube": "Example: *ytv https://youtube.com/watch?v=xyz*",
+    "impossible_de_telecharger_la": "Unable to download the video."
+  },
+  "fbdl": {
+    "desc": "Download or directly send a video from Facebook",
+    "veuillez_fournir_un_lien": "Please provide a video link, for example: fbdl https://www.facebook.com/video-link"
+  },
+  "tiktok": {
+    "desc": "Download a TikTok video without watermark",
+    "video_non_disponible": "Video not available."
+  },
+  "tiktokaudio": {
+    "desc": "Download the TikTok audio as MP3",
+    "audio_non_disponible": "Audio not available."
+  },
+  "tiktokimage": {
+    "desc": "Download the TikTok images (slides)"
+  },
+  "igdl": {
+    "desc": "Download or directly send a video from Instagram",
+    "veuillez_fournir_un_lien": "Please provide an Instagram video link, for example: igdl https://www.instagram.com/reel/..."
+  },
+  "twitterdl": {
+    "desc": "Download or directly send a video from Twitter",
+    "veuillez_fournir_un_lien": "Please provide a Twitter video link, for example: twitterdl https://twitter.com/..."
+  },
+  "app": {
+    "desc": "Download an application from Aptoide",
+    "entrer_le_nom_de": "*Enter the name of the application to search for*",
+    "application_non_existante_ve": "*Application not found, please enter another name*",
+    "erreur_dans_la_taille": "*Error in the file size*",
+    "le_fichier_depasse_300": "The file exceeds 300 MB, unable to download it.",
+    "erreur_lors_du_traitement": "*Error while processing the apk command*"
+  },
+  "anti": {
+    "link": {
+      "supp": "{user}, links are not allowed here.",
+      "kick": "{user} was removed for sending a link.",
+      "warn": "{user}, warning {count}/{max} for sending a link.",
+      "warnkick": "{user} was removed after {max} warnings."
+    },
+    "bot": {
+      "supp": "{user}, bots are not allowed here.",
+      "kick": "{user} was removed: bot detected.",
+      "warn": "{user}, warning {count}/{max}: bots are forbidden.",
+      "warnkick": "{user} was removed after {max} warnings."
+    },
+    "mention": {
+      "supp": "{user}, mentioning the whole group is forbidden.",
+      "kick": "{user} was removed for mentioning the whole group.",
+      "warn": "{user}, warning {count}/{max} for abusive mentions.",
+      "warnkick": "{user} was removed after {max} warnings."
+    },
+    "tag": {
+      "supp": "{user}, mass tagging is forbidden in this group.",
+      "kick": "{user} was removed for tagging more than 30 members.",
+      "warn": "{user}, warning {count}/{max} for mass tagging.",
+      "warnkick": "{user} was removed after {max} warnings."
+    },
+    "spam": {
+      "supp": "{user}, spam is not allowed here.",
+      "kick": "{user} was removed for spamming.",
+      "warn": "{user}, warning {count}/{max} for spamming.",
+      "warnkick": "{user} was removed after {max} warnings."
+    }
+  },
+  "mention": {
+    "vide": "No content configured for the bot mention.",
+    "aucun_audio": "No audio configured.",
+    "aucune_image": "No image configured.",
+    "aucune_video": "No video configured.",
+    "aucun_texte": "No text configured.",
+    "type_inconnu": "Unknown mention type."
+  },
+  "dev": {
+    "commande_vide": "Empty shell command.",
+    "erreur_exec": "❌ Execution error:",
+    "erreur": "⚠️ Error:",
+    "sans_sortie": "(no output)",
+    "code_vide": "Empty JavaScript code.",
+    "erreur_js": "❌ JavaScript error:"
+  },
+  "rang": {
+    "levelup": "🎉 Congratulations {user}! You reached level {niveau}!"
+  },
+  "evenements": {
+    "aucune_description": "No description",
+    "welcome_defaut": "🎉 Welcome @user\n👥 Group: #groupe\n🔆 Members: #membre\n📃 Description: {desc}\n#pp",
+    "goodbye_defaut": "👋 Goodbye @user\n#pp",
+    "quelquun": "Someone",
+    "promotion_refusee": "🚫 *Promotion denied!*\n{actor} is not allowed to promote {user}.",
+    "retrogradation_refusee": "🚫 *Demotion denied!*\n{actor} is not allowed to demote {user}.",
+    "promu": "🆙 {user} was promoted by {actor}.",
+    "retrograde": "⬇️ {user} was demoted by {actor}."
+  },
+  "connexion": {
+    "demarrage": "🤖 *OVL-MD V3 connected!*\n\n📌 Instance: {instance}\n🔧 Prefix: {prefixe}\n🌐 Mode: {mode}\n📦 Commands: {commandes}\n🧩 Version: {version}",
+    "principale": "main"
+  },
+  "lang": {
+    "desc": "Changes the bot language for this instance. Usage: lang fr|en",
+    "usage": "🌐 Current language: *{courante}*\nAvailable languages: {dispo}\nUsage: lang <code>",
+    "inconnue": "Unknown language. Available: {dispo}",
+    "ok": "✅ Language set: *{lang}*"
+  },
+  "instances": {
+    "desc": "Lists the instances (WhatsApp accounts) hosted by this bot.",
+    "entete": "🤖 *Hosted instances* ({n}/{max} secondary)\n⏱️ Memory: {mem} MB\n",
+    "ligne": "{icone} {nom} — {etat} — {duree}"
+  }
+}

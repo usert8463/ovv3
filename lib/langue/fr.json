@@ -1,0 +1,1330 @@
+{
+  "presence": {
+    "desc": "Active ou configure la présence sur WhatsApp",
+    "la_presence_est_maintenant": "La présence est maintenant désactivée.",
+    "la_presence_est_deja": "La présence est déjà configurée sur {v1}",
+    "la_presence_est_maintenant_2": "La présence est maintenant définie sur {v1}",
+    "utilisation_presence_1_confi": "Utilisation :\npresence 1: Configurer la présence sur 'enligne'\npresence 2: Configurer la présence sur 'enregistre'\npresence 3: Configurer la présence sur 'ecrit'\npresence off: Désactiver la présence"
+  },
+  "commun": {
+    "seuls_les_utilisateurs_preni": "Seuls les utilisateurs prenium peuvent utiliser cette commande",
+    "une_erreur_s_est": "Une erreur s'est produite lors de l'exécution de la commande.",
+    "vous_n_avez_pas": "Vous n'avez pas le droit d'exécuter cette commande.",
+    "erreur_lors_de_la": "Erreur lors de la création du sticker : {message}",
+    "repondez_a_une_image": "Répondez à une image ou vidéo.",
+    "veuillez_repondre_a_une": "Veuillez répondre à une image ou vidéo valide.",
+    "repondez_a_un_sticker": "Répondez à un sticker.",
+    "powered_by_ovl_md": "```Powered By OVL-MD-V3```",
+    "veuillez_fournir_du_texte": "Veuillez fournir du texte",
+    "ce_type_de_message": "Ce type de message en vue unique n'est pas pris en charge.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors du traitement du message.",
+    "erreur": "❌ Erreur : {message}",
+    "inconnu": "Inconnu",
+    "ovl_god_level": "OVL-GOD-LEVEL",
+    "cette_commande_ne_fonctionne": "Cette commande ne fonctionne que dans les groupes",
+    "auteur": "│👤 Auteur : *{nom_Auteur_Message}*\n",
+    "message": "│💬 Message : *{messageTexte}*\n│\n",
+    "seuls_les_administrateurs_pe": "Seuls les administrateurs peuvent utiliser cette commande",
+    "cette_commande_ne_fonctionne_2": "Cette commande ne fonctionne que dans les groupes.",
+    "veuillez_fournir_une_questio": "Veuillez fournir une question suivie des options, séparées par des virgules. Exemple : poll question;option1,option2,option3",
+    "le_sondage_doit_contenir": "Le sondage doit contenir au moins deux options.",
+    "seuls_les_administrateurs_pe_2": "Seuls les administrateurs peuvent utiliser cette commande.",
+    "une_erreur_est_survenue_2": "Une erreur est survenue lors de la création du sondage.",
+    "commande_utilisable_uniqueme": "Commande utilisable uniquement dans les groupes.",
+    "je_dois_etre_administrateur": "Je dois être administrateur pour effectuer cette action.",
+    "membre_introuvable_dans_ce": "Membre introuvable dans ce groupe.",
+    "vous_n_avez_pas_2": "Vous n'avez pas la permission d'utiliser cette commande.",
+    "desactivez_le_goodbye_messag": "Désactivez le goodbye message (goodbye off) avant de continuer.",
+    "membre_s_ont_ete": "✅ {length} membre(s) ont été exclus.",
+    "commande_utilisable_uniqueme_2": "❌ Commande utilisable uniquement dans les groupes.",
+    "seul_le_superadmin_le": "❌ Seul le superadmin, le créateur du groupe, le créateur du bot ou un dev peut utiliser cette commande.",
+    "je_n_ai_pas": "je n'ai pas les droits requis pour exécuter cette commande",
+    "je_n_ai_pas_2": "Je n'ai pas les droits requis pour exécuter cette commande.",
+    "active": "activé",
+    "desactive": "désactivé",
+    "cette_commande_fonctionne_un": "❌ Cette commande fonctionne uniquement dans les groupes.",
+    "seuls_les_administrateurs_pe_3": "❌ Seuls les administrateurs peuvent utiliser cette commande.",
+    "une_erreur_s_est_2": "❌ Une erreur s'est produite lors de l'exécution de la commande.",
+    "veuillez_entrer_un_prompt": "Veuillez entrer un prompt pour générer une réponse.",
+    "une_erreur_est_survenue_3": "Une erreur est survenue lors de l'appel à l'API.",
+    "veuillez_mentionner_un_messa": "Veuillez mentionner un message en vue unique.",
+    "partie_annulee_par": "🛑 Partie annulée par @{v1}",
+    "veuillez_vous_diriger_dans": "Veuillez vous diriger dans l'inbox de la personne à bloquer.",
+    "une_erreur_s_est_3": "Une erreur s'est produite.",
+    "une_erreur_est_survenue_4": "Une erreur est survenue.",
+    "cette_commande_fonctionne_un_2": "Cette commande fonctionne uniquement dans les groupes.",
+    "impossible_de_recuperer_l": "Impossible de récupérer l'identifiant du groupe.",
+    "seuls_les_utilisateurs_premi": "Seuls les utilisateurs premium peuvent utiliser cette commande.",
+    "pas_autorise": "Pas autorisé.",
+    "vous_n_avez_pas_3": "❌ Vous n'avez pas la permission d'exécuter cette commande.",
+    "erreur_lors_de_l": "❌ Erreur lors de l'enregistrement.",
+    "erreur_lors_de_la_2": "❌ Erreur lors de la suppression.",
+    "aucune_image_trouvee": "Aucune image trouvée.",
+    "branche_distante_introuvable": "❌ Branche distante introuvable.",
+    "le_bot_est_deja": "✅ Le bot est déjà à jour.",
+    "veuillez_specifier_un_titre": "Veuillez spécifier un titre ou un lien YouTube.",
+    "powered_by_ovl_md_2": "```Powered by OVL-MD-V3```",
+    "erreur_2": "Erreur: {message}",
+    "lien_tiktok_requis": "Lien TikTok requis.",
+    "erreur_interne": "❌ Une erreur est survenue pendant l'exécution de la commande.",
+    "reserve_hote": "⛔ Commande réservée au propriétaire de l'instance principale.",
+    "reserve_proprietaire": "⛔ Commande réservée au propriétaire du bot."
+  },
+  "getprivacy": {
+    "desc": "Obtenir vos paramètres de confidentialité",
+    "mes_parametres_de_confidenti": "*♺ Mes paramètres de confidentialité*\n\n*ᝄ Nom :* {pushName}\n*ᝄ En ligne :* {online}\n*ᝄ Profil :* {profile}\n*ᝄ Dernière vue :* {last}\n*ᝄ Confirmation lecture :* {readreceipts}\n*ᝄ Statut :* {status}\n*ᝄ Ajout groupe :* {groupadd}\n*ᝄ Ajout appel :* {calladd}",
+    "erreur_lors_de_la": "Erreur lors de la récupération des paramètres de confidentialité."
+  },
+  "setbio": {
+    "desc": "Modifier votre statut de profil",
+    "entrez_la_bio_exemple": "entrez la bio\nExemple : setbio Salut!  j'utilise WhatsApp.",
+    "statut_de_profil_mis": "Statut de profil mis à jour.",
+    "erreur_lors_de_la": "Erreur lors de la mise à jour du statut."
+  },
+  "lastseen": {
+    "desc": "Modifier la confidentialité de la dernière vue"
+  },
+  "online": {
+    "desc": "Modifier la confidentialité en ligne"
+  },
+  "mypp": {
+    "desc": "Modifier la confidentialité de la photo de profil"
+  },
+  "mystatus": {
+    "desc": "Modifier la confidentialité du statut"
+  },
+  "read": {
+    "desc": "Modifier la confidentialité des confirmations de lecture"
+  },
+  "groupadd": {
+    "desc": "Modifier la confidentialité d'ajout en groupe"
+  },
+  "url": {
+    "desc": "Upload un fichier (image, vidéo, audio) sur Catbox et renvoie le lien",
+    "veuillez_mentionner_un_fichi": "Veuillez mentionner un fichier (image, vidéo, audio ou document).",
+    "type_de_fichier_non": "Type de fichier non supporté. Veuillez mentionner une image, vidéo ou audio.",
+    "erreur_lors_de_la": "Erreur lors de la création du lien Catbox."
+  },
+  "sticker": {
+    "desc": "Crée un sticker à partir d'une image, vidéo ou GIF",
+    "repondez_a_une_image": "Répondez à une image, vidéo ou GIF pour créer un sticker.",
+    "veuillez_repondre_a_une": "Veuillez répondre à une image, vidéo ou GIF valide."
+  },
+  "crop": {
+    "desc": "Crée un sticker croppé à partir d'une image ou vidéo"
+  },
+  "circle": {
+    "desc": "Crée un sticker circulaire à partir d'une image ou vidéo"
+  },
+  "round": {
+    "desc": "Crée un sticker avec des coins arrondis à partir d'une image ou vidéo"
+  },
+  "take": {
+    "desc": "Modifie le nom d'un sticker",
+    "erreur_lors_du_renommage": "Erreur lors du renommage du sticker : {message}"
+  },
+  "toimage": {
+    "desc": "Convertit un sticker en image",
+    "erreur_lors_de_la": "Erreur lors de la conversion en image : {message}"
+  },
+  "write": {
+    "desc": "Ajoute du texte à une image, vidéo ou sticker",
+    "veuillez_repondre_a_un": "Veuillez répondre à un fichier et fournir du texte.",
+    "type_de_fichier_non": "Type de fichier non supporté. Veuillez mentionner une image, vidéo ou sticker.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'ajout du texte : {message}"
+  },
+  "remini": {
+    "desc": "Amélioration de la qualité des images",
+    "veuillez_repondre_a_une": "Veuillez répondre à une image pour améliorer sa qualité.",
+    "impossible_de_telecharger_l": "Impossible de télécharger l'image. Réessayez.",
+    "une_erreur_est_survenue": "Une erreur est survenue pendant le traitement de l'image avec les deux services.",
+    "une_erreur_est_survenue_2": "Une erreur est survenue pendant le traitement de l'image."
+  },
+  "emix": {
+    "desc": "Mixes deux emojis pour créer un sticker",
+    "example_emix": "Example: {prefixe}emix 😅;🤔",
+    "aucun_resultat_trouve_pour": "Aucun résultat trouvé pour ces emojis.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la recherche de l'image."
+  },
+  "tts": {
+    "desc": "Convertit un texte en parole et renvoie l'audio.",
+    "entrez_un_texte_a": "Entrez un texte à lire.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la conversion en audio. Veuillez réessayer plus tard."
+  },
+  "attp": {
+    "desc": "Transforme du texte en sticker animé",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la génération du sticker animé."
+  },
+  "ttp": {
+    "desc": "Transforme du texte en sticker",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la génération du sticker."
+  },
+  "stickertovideo": {
+    "desc": "Convertit un sticker en vidéo MP4",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue pendant la conversion."
+  },
+  "quotely": {
+    "desc": "Transforme un message cité en sticker stylisé.",
+    "veuillez_repondre_a_un": "Veuillez répondre à un message texte.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la génération du sticker."
+  },
+  "tovv": {
+    "desc": "envoie un message en vue unique dans la discussion",
+    "veuillez_mentionner_un_messa": "Veuillez mentionner un message qui n'est pas en vue unique.",
+    "ce_message_est_un": "Ce message est un message en vue unique."
+  },
+  "toaudio": {
+    "desc": "Convertit une vidéo en audio",
+    "repondez_a_une_video": "❌ Répondez à une *vidéo*.",
+    "erreur_de_conversion": "❌ Erreur de conversion : {message}"
+  },
+  "tovideo": {
+    "desc": "Convertit un audio en vidéo animée",
+    "repondez_a_un_audio": "❌ Répondez à un *audio*.",
+    "erreur_de_conversion_en": "❌ Erreur de conversion en vidéo : {message}"
+  },
+  "fusion": {
+    "desc": "Fusionne un audio et une vidéo",
+    "audio_ou_video_manquant": "❌ Audio ou vidéo manquant.",
+    "erreur_lors_de_la": "❌ Erreur lors de la fusion.",
+    "audio_deja_enregistre_envoye": "⚠️ Audio déjà enregistré. Envoyez une vidéo ou tapez *fusion result*.",
+    "audio_ajoute_tapez_fusion": "✅ Audio ajouté. Tapez *fusion result* pour obtenir la vidéo.",
+    "audio_enregistre_repondez_ma": "✅ Audio enregistré. Répondez maintenant à une vidéo.",
+    "video_deja_enregistree_envoy": "⚠️ Vidéo déjà enregistrée. Envoyez un audio ou tapez *fusion result*.",
+    "video_ajoutee_tapez_fusion": "✅ Vidéo ajoutée. Tapez *fusion result* pour obtenir le résultat.",
+    "video_enregistree_repondez_m": "✅ Vidéo enregistrée. Répondez maintenant à un audio.",
+    "repondez_a_un_audio": "❌ Répondez à un *audio* ou une *vidéo*."
+  },
+  "tonotevideo": {
+    "desc": "Convertit une vidéo en note vidéo WhatsApp",
+    "repondez_a_une_video": "❌ Répondez à une vidéo."
+  },
+  "fliptext": {
+    "desc": "Inverse le texte fourni.",
+    "veuillez_fournir_un_texte": "Veuillez fournir un texte à inverser !"
+  },
+  "readmore": {
+    "desc": "Ajoute un effet 'voir plus' au texte.",
+    "veuillez_fournir_un_texte": "Veuillez fournir un texte"
+  },
+  "ship": {
+    "desc": "Test de compatibilité entre deux personnes",
+    "mentionne_deux_personnes": "Mentionne deux personnes",
+    "ship_compatibilite": "💘 *Ship*\n\n@{v1} & @{v2}, {comment}\n💖 Compatibilité : *{randomPercentage}%*"
+  },
+  "couplepp": {
+    "desc": "Envoie des photos de couple animées.",
+    "pour_madame": "❤️ *Pour Madame 💁🏻‍♀️*",
+    "pour_monsieur": "❤️ *Pour Monsieur 💁🏻‍♂️*",
+    "impossible_de_recuperer_les": "❗ Impossible de récupérer les images. Réessaie plus tard."
+  },
+  "fancy": {
+    "desc": "Applique un style fancy au texte",
+    "utilisation_fancy_id_texte": "Utilisation :\n{prefixe}fancy <ID> <texte> — Appliquer un style au texte\n{prefixe2}fancy list [nom] — Lister les styles disponibles (optionnel : filtrer par nom)\n\nExemple : {prefixe3}fancy 3 Hello World\nExemple pour la liste : {prefixe4}fancy list ovl\n\n",
+    "arguments_invalides_utilisat": "❌ Arguments invalides.\nUtilisation : {prefixe}fancy <ID> <texte>\nPour voir la liste des styles : {prefixe2}fancy list",
+    "style_introuvable_pour_l": "_Style introuvable pour l'ID : {id}_",
+    "une_erreur_s_est": "_Une erreur s'est produite :(_"
+  },
+  "blague": {
+    "desc": "Renvoie une blague",
+    "blague_du_jour": "*Blague du jour :* {joke}",
+    "blague_du_jour_reponse": "*Blague du jour :* {setup}\n\n*Réponse :* {delivery}",
+    "desole_je_n_ai": "Désolé, je n'ai pas trouvé de blague à vous raconter.",
+    "une_erreur_s_est": "Une erreur s'est produite lors de la récupération de la blague."
+  },
+  "citation": {
+    "desc": "Renvoie une citation",
+    "citation_du_jour_auteur": "*Citation du jour :*\n\"{citation}\"\n\n*Auteur :* {auteur}\n*Personnage :* {personnage}\n*Saison :* {saison}\n*Épisode :* {episode}",
+    "desole_je_n_ai": "Désolé, je n'ai pas trouvé de citation à vous donner.",
+    "une_erreur_s_est": "Une erreur s'est produite lors de la récupération de la citation."
+  },
+  "rank": {
+    "desc": "Affiche le rang d'un utilisateur selon ses messages envoyés et gère l'activation/désactivation globale du level up.",
+    "vous_n_avez_pas": "Vous n'avez pas encore de rang. Commencez à interagir pour en obtenir un !",
+    "max": "Max",
+    "ovl_rank_nom_classement": "╭───🏆 *OVL-RANK* 🏆───╮\n┃ 🏷️ *Nom :* {v1}\n┃ 🥇 *Classement :* {rankPosition}/{totalUsers}\n┃ 🔰 *Niveau :* {level}\n┃ 🏅 *Titre :* {v5} \n┃ 📊 *EXP :* {exp}/{v7}\n┃ ✉️ *Messages :* {messages}\n╰──────────────────╯"
+  },
+  "toprank": {
+    "desc": "Voir les meilleurs utilisateurs",
+    "aucune_donnee_disponible_pou": "Aucune donnée disponible pour le moment.",
+    "messages": "   💬 Messages : {messages}\n",
+    "niveau": "   🎯 Niveau : {level} ({v2})\n\n",
+    "continuez_a_discuter_pour": "✨ _Continuez à discuter pour monter dans le classement !_"
+  },
+  "profile": {
+    "desc": "Affiche le nom, le numéro et la bio d'un utilisateur"
+  },
+  "fake": {
+    "desc": "Envoie un message fake comme si un autre utilisateur l'avait envoyé",
+    "usage_fake_user_fake": "❌ Usage: fake @user fake_message / bot_message"
+  },
+  "fx_audio": {
+    "reponds_a_un_message": "Réponds à un message audio*",
+    "erreur_ffmpeg": "Erreur FFmpeg : {message}",
+    "une_erreur_est_survenue": "Une erreur est survenue lors du traitement."
+  },
+  "tagall": {
+    "desc": "Commande pour taguer tous les membres d'un groupe"
+  },
+  "tagadmin": {
+    "desc": "Commande pour taguer tous les administrateurs d'un groupe",
+    "aucun_administrateur_trouve_": "Aucun administrateur trouvé dans ce groupe."
+  },
+  "tag": {
+    "desc": "partager un message à tous les membres d'un groupe",
+    "veuillez_inclure_ou_mentionn": "Veuillez inclure ou mentionner un message à partager.",
+    "cette_commande_est_reservee": "Cette commande est réservée aux administrateurs du groupe"
+  },
+  "poll": {
+    "desc": "Crée un sondage dans le groupe(plusieurs votés autorisé)."
+  },
+  "poll2": {
+    "desc": "Crée un sondage dans le groupe(un seul vote autorisé)."
+  },
+  "kick": {
+    "desc": "Supprime un membre du groupe.",
+    "impossible_d_exclure_un": "Impossible d'exclure un administrateur du groupe.",
+    "vous_ne_pouvez_pas": "Vous ne pouvez pas exclure un développeur.",
+    "a_ete_exclu": "@{v1} a été exclu.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'exclusion."
+  },
+  "kickall": {
+    "desc": "Supprime tous les membres non administrateurs du groupe.",
+    "seul_le_createur_du": "Seul le créateur du groupe ou le propriétaire du bot peut utiliser cette commande.",
+    "aucun_membre_non_administrat": "Aucun membre non administrateur à exclure.",
+    "kickall_va_commencer_dans": "⚠️ Kickall va commencer dans 5 secondes.\nEnvoyez 'stop' pour annuler.",
+    "kickall_annule": "⛔ Kickall annulé !"
+  },
+  "kickall2": {
+    "desc": "Exclut tous les membres non administrateurs d’un coup.",
+    "je_dois_etre_administrateur": "❌ Je dois être administrateur pour effectuer cette action.",
+    "desactivez_d_abord_le": "❗ Désactivez d’abord le message de départ (goodbye off).",
+    "aucun_membre_non_administrat": "✅ Aucun membre non administrateur à exclure.",
+    "echec_de_l_exclusion": "❌ Échec de l’exclusion en masse. Certains membres n’ont peut-être pas été retirés."
+  },
+  "ckick": {
+    "desc": "Supprime tous les membres non administrateurs dont le JID commence par un indicatif spécifique.",
+    "veuillez_specifier_l_indicat": "Veuillez spécifier l'indicatif.",
+    "aucun_membre_non_admin": "Aucun membre non admin avec l'indicatif {indicatif}.",
+    "membre_s_avec_l": "✅ {length} membre(s) avec l'indicatif {indicatif} ont été exclus."
+  },
+  "promote": {
+    "desc": "Promouvoir un membre comme administrateur.",
+    "veuillez_mentionner_un_membr": "Veuillez mentionner un membre à promouvoir.",
+    "ce_membre_est_deja": "ce membre est déjà un administrateur du groupe.",
+    "a_ete_promu_administrateur": "@{v1} a été promu administrateur.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la promotion."
+  },
+  "demote": {
+    "desc": "Retirer le rôle d'administrateur à un membre.",
+    "veuillez_mentionner_un_membr": "Veuillez mentionner un membre à rétrograder.",
+    "ce_membre_n_est": "ce membre n'est pas un administrateur du groupe.",
+    "vous_ne_pouvez_pas": "Vous ne pouvez pas rétrograder un développeur.",
+    "a_ete_retrograde": "@{v1} a été rétrogradé.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la rétrogradation."
+  },
+  "gcreate": {
+    "desc": "Crée un groupe avec juste toi comme membre.",
+    "vous_n_avez_pas": "❌ Vous n'avez pas les permissions pour créer un groupe.",
+    "veuillez_fournir_un_nom": "⚠️ Veuillez fournir un nom pour le groupe. Exemple : *gcreate MonGroupe*",
+    "groupe_cree_avec_succes": "🎉 Groupe *\"{name}\"* créé avec succès !",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la création du groupe."
+  },
+  "gdesc": {
+    "desc": "Permet de changer la description d'un groupe",
+    "entrez_la_nouvelle_descripti": "Entrez la nouvelle description."
+  },
+  "gname": {
+    "desc": "Permet de changer le nom d'un groupe",
+    "entrez_un_nouveau_nom": "Entrez un nouveau nom"
+  },
+  "close": {
+    "desc": "Seuls les admins peuvent envoyer des messages",
+    "mode_defini_seuls_les": "Mode défini : seuls les admins peuvent envoyer des messages."
+  },
+  "open": {
+    "desc": "Tout le monde peut envoyer des messages",
+    "mode_defini_tout_le": "Mode défini : tout le monde peut envoyer des messages."
+  },
+  "lock": {
+    "desc": "Tout le monde peut modifier les paramètres du groupe",
+    "mode_defini_tout_le": "Mode défini : tout le monde peut modifier les paramètres du groupe."
+  },
+  "unlock": {
+    "desc": "Seuls les admins peuvent modifier les paramètres du groupe",
+    "mode_defini_seuls_les": "Mode défini : seuls les admins peuvent modifier les paramètres du groupe."
+  },
+  "leave": {
+    "desc": "Commande pour quitter un groupe",
+    "vous_n_avez_pas": "Vous n'avez pas les permissions requises pour quitter ce groupe.",
+    "sayonara": "Sayonara"
+  },
+  "link": {
+    "desc": "Permet d'obtenir le lien d'invitation d'un groupe",
+    "lien_d_invitation_https": "Lien d'invitation: https://chat.whatsapp.com/{code}"
+  },
+  "revoke": {
+    "desc": "Réinitialise le lien d'invitation d'un groupe",
+    "le_lien_d_invitation": "Le lien d'invitation a été Réinitialisé."
+  },
+  "ginfo": {
+    "desc": "Affiche les informations du groupe",
+    "id_nom_description": "ID: {id}\nNom: {subject}\nDescription: {desc}"
+  },
+  "join": {
+    "desc": "Permet de rejoindre un groupe via un lien d'invitation",
+    "vous_n_avez_pas": "Vous n'avez pas les permissions requises pour rejoindre un groupe.",
+    "veuillez_fournir_le_lien": "Veuillez fournir le lien d'invitation du groupe.",
+    "vous_avez_rejoint_le": "Vous avez rejoint le groupe avec succès."
+  },
+  "acceptall": {
+    "desc": "Accepte toutes les demandes une par une."
+  },
+  "rejectall": {
+    "desc": "Rejette toutes les demandes une par une."
+  },
+  "getpp": {
+    "desc": "Affiche la pp d'un groupe"
+  },
+  "updatepp": {
+    "desc": "Commande pour changer la photo de profil d'un groupe",
+    "vous_n_avez_pas": "Vous n'avez pas les permissions requises pour modifier la photo du groupe.",
+    "mentionnez_une_image": "Mentionnez une image.",
+    "la_photo_de_profil": "✅ La photo de profil du groupe a été mise à jour avec succès.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la modification de la photo du groupe."
+  },
+  "removepp": {
+    "desc": "Commande pour supprimer la photo de profil d'un groupe",
+    "vous_n_avez_pas": "Vous n'avez pas les permissions requises pour supprimer la photo du groupe.",
+    "la_photo_de_profil": "✅ La photo de profil du groupe a été supprimée avec succès.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la suppression de la photo du groupe."
+  },
+  "warn": {
+    "desc": "Avertit un membre du groupe ou gère les avertissements.",
+    "utilisation_de_la_commande": "⚠️ *Utilisation de la commande warn*\n\n• `warn @utilisateur` ou warn en répondant à un de ses messages : Ajouter un avertissement.\n• `warn reset @utilisateur` ou warn reset en répondant à un de ses messages : Réinitialiser les avertissements.\n• `warn limit <nombre>` : Définir la limite d'avertissements.",
+    "vous_n_avez_pas": "Vous n'avez pas la permission.",
+    "veuillez_entrer_une_limite": "Veuillez entrer une limite valide.",
+    "limite_d_avertissements_defi": "✅ Limite d'avertissements définie à {newLimit}.",
+    "les_avertissements_de_ont": "✅ Les avertissements de @{v1} ont été réinitialisés.",
+    "impossible_d_avertir_un": "Impossible d'avertir un administrateur.",
+    "impossible_d_avertir_un_2": "Impossible d'avertir un développeur.",
+    "avertissement_utilisateur_wa": "⚠️ **Avertissement** ⚠️\n\n👤 Utilisateur : @{v1}\n📌 Warn par : @{v2}\n📅 Date : {dateWarn}\n📊 Total warns : {count}/{limit}",
+    "a_ete_exclu_pour": "🚫 @{v1} a été exclu pour avoir atteint la limite d'avertissements.",
+    "erreur_lors_de_l": "Erreur lors de l'exclusion."
+  },
+  "vcf": {
+    "desc": "Enregistre les contacts de tous les membres du groupe dans un fichier VCF",
+    "cette_commande_doit_etre": "Cette commande doit être utilisée dans un groupe.",
+    "vous_n_avez_pas": "Vous n'avez pas les permissions requises pour utiliser cette commande.",
+    "echec_de_la_recuperation": "Échec de la récupération des métadonnées du groupe ou de la liste des participants.",
+    "tous_les_contacts_des": "*TOUS LES CONTACTS DES MEMBRES ENREGISTRÉS*\nGroupe : *{groupName}*\nContacts : *{length}*",
+    "une_erreur_est_survenue": "Une erreur est survenue lors du traitement de la commande vcf."
+  },
+  "antilink": {
+    "desc": "Active ou configure l'antilink pour les groupes",
+    "l_antilink_est_deja": "L'Antilink est déjà {sousCommande}",
+    "l_antilink_avec_succes": "L'Antilink {v1} avec succès !",
+    "veuillez_activer_l_antilink": "Veuillez activer l'antilink d'abord en utilisant `antilink on`",
+    "l_action_antilink_est": "L'action antilink est déjà définie sur {sousCommande}",
+    "l_action_de_l": "L'Action de l'antilink définie sur {sousCommande} avec succès !",
+    "utilisation_antilink_on_off": "Utilisation :\nantilink on/off: Activer ou désactiver l'antilink\nantilink supp/warn/kick: Configurer l'action antilink"
+  },
+  "antitag": {
+    "desc": "Active ou configure l'antitag pour les groupes",
+    "l_antitag_est_deja": "L'Antitag est déjà {sousCommande}",
+    "l_antitag_avec_succes": "L'Antitag {v1} avec succès !",
+    "veuillez_activer_l_antitag": "Veuillez activer l'antitag d'abord en utilisant `antitag on`",
+    "l_action_antitag_est": "L'action antitag est déjà définie sur {sousCommande}",
+    "l_action_de_l": "L'Action de l'antitag définie sur {sousCommande} avec succès !",
+    "utilisation_antitag_on_off": "Utilisation :\nantitag on/off: Activer ou désactiver l'antitag\nantitag supp/warn/kick: Configurer l'action antitag"
+  },
+  "antispam": {
+    "desc": "Active ou configure l'antispam pour les groupes",
+    "l_antispam_est_deja": "L'Antispam est déjà {sousCommande}.",
+    "l_antispam_a_ete": "L'Antispam a été {v1} avec succès !",
+    "veuillez_activer_l_antispam": "❌ Veuillez activer l'antispam d'abord avec `antispam on`.",
+    "l_action_antispam_est": "⚠️ L'action antispam est déjà définie sur {sousCommande}.",
+    "l_action_antispam_est_2": "✅ L'action antispam est maintenant définie sur {sousCommande}.",
+    "utilisation_antispam_on_off": "Utilisation :\nantispam on/off : Activer ou désactiver l'antispam.\nantispam supp/warn/kick : Configurer l'action antispam."
+  },
+  "antibot": {
+    "desc": "Active ou configure l'antibot pour les groupes",
+    "l_antibot_est_deja": "L'Antibot est déjà {sousCommande}.",
+    "l_antibot_a_ete": "L'Antibot a été {v1} avec succès !",
+    "veuillez_activer_l_antibot": "❌ Veuillez activer l'antibot d'abord avec `antibot on`.",
+    "l_action_antibot_est": "⚠️ L'action antibot est déjà définie sur {sousCommande}.",
+    "l_action_antibot_est_2": "✅ L'action antibot est maintenant définie sur {sousCommande}.",
+    "utilisation_antibot_on_off": "Utilisation :\nantibot on/off : Activer ou désactiver l'antibot.\nantibot supp/warn/kick : Configurer l'action antibot."
+  },
+  "antimentiongc": {
+    "desc": "Active ou configure l'antimention pour les groupes",
+    "l_antimention_est_deja": "L'antimention est déjà {sousCommande}.",
+    "l_antimention_a_ete": "L'antimention a été {v1} avec succès.",
+    "veuillez_d_abord_activer": "Veuillez d'abord activer l'antimention avec `antimention on`.",
+    "l_action_antimention_est": "L'action antimention est déjà définie sur {sousCommande}.",
+    "action_antimention_definie_s": "Action antimention définie sur {sousCommande} avec succès.",
+    "utilisation_antimention_on_o": "Utilisation :\n- antimention on/off : Activer ou désactiver l'antimention\n- antimention supp/warn/kick : Définir l'action à appliquer"
+  },
+  "groupe": {
+    "bienvenue": "bienvenue",
+    "d_adieu": "d’adieu",
+    "de_bienvenue": "de bienvenue",
+    "utilisation_de_la_commande": "🛠️ *Utilisation de la commande {type}* :\n\n1️⃣ *{type2} on/off* – Active ou désactive les messages de {v3}.\n2️⃣ *{type3} get* – Affiche le message {v5} personnalisé.\n3️⃣ *{type4} Votre message...* – Définir un message personnalisé.\n4️⃣ *{type5} défaut* – Réinitialise le message {v8}.\n\n📌 Variables disponibles :\n@user → Mention du membre\n#groupe → Nom du groupe\n#membre → Nombre de membres\n#desc → Description du groupe\n#url=lien → Utilise un média (image, vidéo)\n#pp → Utilise la photo de profil du membre\n#gpp → Utilise la photo de profil du groupe\n#audio=url → Utilise un audio",
+    "le_message_est_deja": "ℹ️ Le message {v1} est déjà {v2}.",
+    "message_avec_succes": "✅ Message {v1} {v2} avec succès.",
+    "aucun_message_personnalise_c": "⚠️ Aucun message {v1} personnalisé configuré.",
+    "aucun_message_n_est": "ℹ️ Aucun message {v1} n’est actuellement défini.",
+    "message_reinitialise_aux_par": "✅ Message {v1} réinitialisé aux paramètres par défaut.",
+    "le_message_ne_peut": "❌ Le message ne peut pas être vide.",
+    "nouveau_message_enregistre_a": "✅ Nouveau message {v1} enregistré avec succès !",
+    "une_erreur_s_est": "❌ Une erreur s’est produite.",
+    "est_deja": "ℹ️ {nom_cmd} est déjà {sousCommande}.",
+    "avec_succes": "✅ {nom_cmd} {v2} avec succès.",
+    "utilisation_on_off": "🛠️ Utilisation :\n> {nom_cmd} on/off – {v2}"
+  },
+  "gpt": {
+    "desc": "Utilise l'API gpt pour générer des réponses."
+  },
+  "dalle": {
+    "desc": "Génère des images avec DALLE-E.",
+    "veuillez_entrer_une_descript": "Veuillez entrer une description pour générer une image.",
+    "erreur_lors_de_la": "Erreur lors de la génération de l'image. Réessayez plus tard."
+  },
+  "blackbox": {
+    "desc": "Utilise l'API blackbox pour générer des réponses."
+  },
+  "copilot": {
+    "desc": "Utilise l'API Copilot pour générer des réponses."
+  },
+  "gemini": {
+    "desc": "Utilise l'API Gemini-Pro pour générer des réponses."
+  },
+  "llama": {
+    "desc": "Utilise l'API Llama pour générer des réponses."
+  },
+  "claude": {
+    "desc": "Utilise l'API Claude pour générer des réponses."
+  },
+  "logo": {
+    "vous_devez_fournir_un": "Vous devez fournir un texte.",
+    "veuillez_fournir_du_texte": "Veuillez fournir du texte sans point-virgule (;) pour cette commande.",
+    "veuillez_fournir_exactement_": "Veuillez fournir exactement deux textes séparés par un point-virgule (;), par exemple : Ovl;Md.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la génération du logo : {message}"
+  },
+  "test": {
+    "desc": "Tester la connectivité du bot",
+    "bienvenue_sur_ovl_md": "🌐 Bienvenue sur *OVL-MD-V3*, votre bot WhatsApp multi-device.\n🔍 Tapez *{PREFIXE}allmenu* pour voir toutes les commandes disponibles.\n> ©2025 OVL-MD-V3 By *AINZ*"
+  },
+  "description": {
+    "desc": "Menu des commandes : toutes, par catégorie ou détail d’une commande.",
+    "toutes_les_commandes_disponi": "📚 *Toutes les commandes disponibles :*\n\n",
+    "alias_classe": "🔹 *{nom_cmd}* — _{desc}_\nAlias : [{v3}]\nClasse : {classe}\n\n",
+    "categories_disponibles": "📂 *Catégories disponibles :*\n\n",
+    "categorie_introuvable_utilis": "❌ Catégorie *\"{classeDemandee}\"* introuvable.\nUtilise *desc cat* pour voir les catégories disponibles.",
+    "commandes_de_la_categorie": "📁 *Commandes de la catégorie \"{classeDemandee}\"* ({length}) :\n\n",
+    "alias": "🧩 *{nom_cmd}* — _{desc}_\nAlias : [{v3}]\n\n",
+    "commande_ou_alias_introuvabl": "❌ Commande ou alias *\"{recherche}\"* introuvable.",
+    "menu_d_aide_des": "📖 *Menu d'aide des commandes :*\n\n📌 *desc all* → Toutes les commandes\n📌 *desc cat=[catégorie]* → Commandes d’une seule catégorie\n📌 *desc [commande]* → Détail d'une commande spécifique\n\nExemples :\n• desc all\n• desc cat=groupe\n• desc tagall",
+    "une_erreur_s_est": "❌ Une erreur s’est produite dans le menu description."
+  },
+  "theme": {
+    "desc": "Gérer les thèmes disponibles",
+    "utilisation_de_la_commande": "🎨 *Utilisation de la commande thème :*\n\n• *{PREFIXE}theme list* : Affiche la liste des thèmes disponibles\n• *{PREFIXE2}theme <numéro>* : Applique un thème par son numéro\n• *{PREFIXE3}theme <url>* : Utilise une ou plusieurs images personnalisées (séparées par ; )\n\n📌 *Exemples :*\n- {exemple}\n- {exempleUrl}",
+    "liste_des_themes_disponibles": "*🎨 Liste des thèmes disponibles :*\n",
+    "url_invalide": "❌ URL invalide : {u}",
+    "theme_s_personnalise_s": "✅ {length} thème(s) personnalisé(s) défini(s).",
+    "numero_invalide_utilise_them": "❌ Numéro invalide.\n📌 Utilise *{PREFIXE}theme list* pour voir les numéros disponibles.",
+    "theme_selectionne_avec_succe": "✅ Thème *{nom}* sélectionné avec succès !",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors du traitement de la commande."
+  },
+  "menu": {
+    "desc": "Affiche le menu du bot",
+    "prefixe_owner_commandes_upti": "╭──⟪ {NOM_BOT} ⟫──╮\n├ ߷ Préfixe       : {PREFIXE}\n├ ߷ Owner         : {NOM_OWNER}\n├ ߷ Commandes     : {length}\n├ ߷ Uptime        : {v5}\n├ ߷ Date          : {dateStr}\n├ ߷ Heure         : {heureStr}\n├ ߷ Plateforme    : {platform}\n├ ߷ Développeur   : AINZ\n├ ߷ Version       : {version}\n╰──────────────────╯\n\n",
+    "categories": "╭───⟪ Catégories ⟫───╮\n",
+    "tape_menu_numero_ou": "\n💡 Tape *{PREFIXE}menu <numéro>* ou *{PREFIXE2}menu <nom>* pour voir les commandes d'une catégorie.\n💡 Tape *{PREFIXE3}allmenu* pour voir la liste de toutes les commandes disponibles.\n📌 Exemples :\n• *{PREFIXE4}menu 1*\n• *{PREFIXE5}menu outils*\n\n> ©2025 OVL-MD-V3 By *AINZ*",
+    "toutes_les_commandes": "╭──⟪ Toutes les commandes ⟫──╮\n",
+    "categorie_introuvable": "Catégorie introuvable : {v1}",
+    "tape_menu_pour_revenir": "╰──────────────────╯\n\nTape *{PREFIXE}menu* pour revenir au menu principal.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la génération du menu."
+  },
+  "allmenu": {
+    "desc": "Affiche toutes les commandes du bot",
+    "prefixe_owner_commandes_upti": "╭──⟪ {NOM_BOT} ⟫──╮\n├ ߷ Préfixe       : {PREFIXE}\n├ ߷ Owner         : {NOM_OWNER}\n├ ߷ Commandes  : {length}\n├ ߷ Uptime        : {v5}\n├ ߷ Date    : {dateStr}\n├ ߷ Heure   : {heureStr}\n├ ߷ Plateforme  : {platform}\n├ ߷ Développeur : AINZ\n├ ߷ Version        : {version}\n╰──────────────────╯\n\n",
+    "2025_ovl_md_v2": "> ©2025 OVL-MD-V3 By *AINZ*",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'affichage du menu complet."
+  },
+  "vv": {
+    "desc": "Affiche un message envoyé en vue unique dans la discussion",
+    "ce_message_n_est": "Ce message n'est pas un message en vue unique."
+  },
+  "vv2": {
+    "desc": "Affiche un message envoyé en vue unique en inbox"
+  },
+  "ping": {
+    "desc": "Mesure la latence du bot.",
+    "ovl_md_v2_ping": "*OVL-MD-V3 Ping...*",
+    "pong_latence_ms": "*🏓 Pong ! Latence : {latency}ms*"
+  },
+  "uptime": {
+    "desc": "Affiche le temps de fonctionnement du bot.",
+    "temps_de_fonctionnement": "⏳ Temps de fonctionnement : {uptime}"
+  },
+  "translate": {
+    "desc": "Traduit un texte dans la langue spécifiée.",
+    "utilisation_translate_langue": "Utilisation : {prefixe}translate <langue> <texte> ou répondre à un message avec : {prefixe2}translate <langue>",
+    "traduction": "🌐Traduction ({lang}) :\n{text}",
+    "erreur_lors_de_la": "Erreur lors de la traduction. Vérifiez la langue et le texte fournis."
+  },
+  "capture": {
+    "desc": "Prend une capture d'écran d'un site web.",
+    "entrez_un_lien": "Entrez un lien",
+    "voici_la_capture_d": "Voici la capture d'écran de: {url}",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la capture du site. Veuillez réessayer plus tard."
+  },
+  "system_status": {
+    "desc": "Affiche les informations du système en temps réel",
+    "etat_du_systeme_vitesse": "🖥️ *ÉTAT DU SYSTÈME*\n\n⚡ *Vitesse du serveur*: {serverSpeed} %\n🖧 *Charge Moyenne*: {v2}\n⏳ *Uptime*: {v3}\n💻 *Plateforme*: {platform}\n🔧 *Architecture*: {arch}\n🖧 *Processeur*: {length} Cœur(s) ({cpuUsage})\n💾 *Mémoire Totale*: {totalMemory} GB\n🆓 *Mémoire Libre*: {freeMemory} GB\n🌐 *Nom de l'Hôte*: {hostname}\n🎉 *Version*: OVL-MD {version}"
+  },
+  "tempmail": {
+    "desc": "Crée un email temporaire.",
+    "une_erreur_s_est": "Une erreur s'est produite lors de la création de l'email temporaire."
+  },
+  "tempinbox": {
+    "desc": "Récupère les messages d'un email temporaire.",
+    "pour_recuperer_les_messages": "Pour récupérer les messages de votre email temporaire, fournissez le token qui a été émis.",
+    "aucun_message_trouve_pour": "Aucun message trouvé pour ce token.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la récupération des messages de l'email temporaire."
+  },
+  "obfuscate": {
+    "desc": "Obfusque du code JavaScript",
+    "veuillez_fournir_le_code": "Veuillez fournir le code JavaScript à obfusquer.",
+    "obfucation_en_cours": "🔄obfucation en cours...",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'obfuscation du code."
+  },
+  "qr": {
+    "desc": "Génère un QR code pour obtenir une session_id.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la génération du QR code.",
+    "scannez_ce_qr_code": "✅ Scannez ce QR code dans *WhatsApp > Appareils connectés > Connecter un appareil*."
+  },
+  "pair": {
+    "desc": "Génère un pair_code pour obtenir une session_id",
+    "veuillez_entrer_un_numero": "❌ Veuillez entrer un numéro de téléphone. Exemple :\n\n`pair 226XXXXXXXX`",
+    "entrez_ce_code_dans": "✅ Entrez ce code dans *WhatsApp > Appareils connectés > Connecter un appareil > Appairer avec un code*.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la génération du code."
+  },
+  "gitclone": {
+    "desc": "clone un repo Git",
+    "veuillez_fournir_l_url": "Veuillez fournir l'URL du dépôt Git à cloner.",
+    "url_de_depot_git": "URL de dépôt Git invalide.",
+    "clonage_du_depot_en": "🔄Clonage du dépôt en cours...",
+    "erreur_lors_du_clonage": "Erreur lors du clonage du dépôt : {message}",
+    "erreur_lors_de_la": "Erreur lors de la compression en zip : {message}",
+    "une_erreur_est_survenue": "Une erreur est survenue lors du clonage du dépôt."
+  },
+  "owner": {
+    "desc": "Numero du propriétaire du bot"
+  },
+  "developpeur": {
+    "desc": "Numero du créateur du bot"
+  },
+  "support": {
+    "desc": "Lien vers les groupes de support du bot",
+    "ovl_md_support_voici": "📩 *OVL-MD SUPPORT*\nVoici les liens pour rejoindre les groupes de support:\n\n{v1}",
+    "les_liens_d_invitation": "📩 Les liens d'invitation ont été envoyés en message privé."
+  },
+  "repo": {
+    "desc": "Affiche les informations et le lien du repository du bot"
+  },
+  "myecon": {
+    "desc": "Afficher votre portefeuille et banque",
+    "impossible_de_trouver_l": "❌ Impossible de trouver l'utilisateur.",
+    "aucune_information_trouvee_p": "⚠️ Aucune information trouvée pour cet utilisateur.",
+    "ovl_econ_y_pseudo": "╭────🎒 *OVL-ECON--Y* 🎒────╮\n┃ 👤 *Pseudo :* {pseudo}\n┃ 🆔 *Identifiant :* {identifiantStable}\n┃ 💼 *Portefeuille :* {wallet} 💸\n┃ 🏦 *Banque :* {banque} 🪙\n┃ 📈 *Capacité Banque :* {capacite} 🧱\n╰─────────────────────╯",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors de la récupération des informations économiques."
+  },
+  "transfer": {
+    "desc": "Transférer de l'argent de votre banque vers la banque d'un autre utilisateur",
+    "usage_transfer_utilisateur_m": "Usage : transfer @utilisateur montant",
+    "merci_de_mentionner_un": "Merci de mentionner un utilisateur valide (@numéro).",
+    "vous_ne_pouvez_pas": "Vous ne pouvez pas vous transférer de l'argent à vous-même.",
+    "le_montant_doit_etre": "Le montant doit être un nombre entier positif.",
+    "profil_de_l_expediteur": "Profil de l'expéditeur introuvable.",
+    "profil_du_destinataire_intro": "Profil du destinataire introuvable.",
+    "fonds_insuffisants_dans_votr": "Fonds insuffisants dans votre banque.",
+    "ce_transfert_depasserait_la": "Ce transfert dépasserait la capacité du destinataire ({capacite_banque} 🪙).",
+    "une_erreur_est_survenue": "Une erreur est survenue. Réessayez plus tard."
+  },
+  "resetaccount": {
+    "desc": "Réinitialise le compte économie d'un utilisateur",
+    "vous_n_avez_pas": "Vous n'avez pas l'autorisation d'exécuter cette commande.",
+    "veuillez_mentionner_un_utili": "Veuillez mentionner un utilisateur ou répondre à son message.\nEx: resetaccount @user",
+    "utilisateur_introuvable_dans": "Utilisateur introuvable dans la base de données.",
+    "le_compte_economie_de": "✅ Le compte économie de l'utilisateur a bien été réinitialisé :\n╭── 💼 *RESET ECONOMIE* ──╮\n┃ 👤 Utilisateur : {v1}\n┃ 🆔 ID : {identifiantStable}\n┃ 💰 Portefeuille : {portefeuille} 🪙\n┃ 🏦 Banque : {banque} 🪙\n┃ 📦 Capacité : {capacite_banque}\n╰──────────────────────╯"
+  },
+  "capacite": {
+    "desc": "Augmenter la capacite de la banque",
+    "niveau_capacite": "\n🔹 Niveau {niveau} → 💰 {montant} 🪙 → 📈 Capacité : {capacite} 🪙",
+    "fonds_insuffisants_il_faut": "💸 Fonds insuffisants. Il faut *{montant} 🪙* dans le portefeuille.",
+    "capacite_amelioree_au_niveau": "✅ *Capacité améliorée au niveau {niveau}*\n📦 *Nouvelle capacité :* {capacite} 🪙\n💰 *Coût :* {montant} 🪙"
+  },
+  "depot": {
+    "desc": "Transférer des fonds du portefeuille vers la banque",
+    "veuillez_entrer_un_montant": "Veuillez entrer un montant valide à déposer.\nEx: depot 1000",
+    "fonds_insuffisants_dans_le": "Fonds insuffisants dans le portefeuille.",
+    "ce_depot_depasserait_la": "Ce dépôt dépasserait la capacité de votre banque ({capacite_banque} 🪙).",
+    "depot_effectue_avec_succes": "🏦 *Dépôt effectué avec succès !*\n💰 *Montant déposé :* {montant} 🪙\n📦 *Banque actuelle :* {v2} / {capacite_banque} 🪙"
+  },
+  "retrait": {
+    "desc": "Transférer des fonds de la banque vers le portefeuille",
+    "veuillez_entrer_un_montant": "Veuillez entrer un montant valide à retirer.\nEx: retrait 1000",
+    "fonds_insuffisants_dans_la": "Fonds insuffisants dans la banque.",
+    "retrait_effectue_avec_succes": "💼 *Retrait effectué avec succès !*\n💰 *Montant demandé :* {montant} 🪙\n📉 *Frais (1%) :* {frais} 🪙\n💵 *Montant reçu :* {montantFinal} 🪙\n👛 *Portefeuille actuel :* {v4} 🪙"
+  },
+  "vol": {
+    "desc": "Tenter de voler un autre utilisateur",
+    "mentionne_un_utilisateur_val": "Mentionne un utilisateur valide ou réponds à son message.\nEx : *vol @user* ou *vol* en réponse à un message.",
+    "tu_ne_peux_pas": "Tu ne peux pas te voler toi-même, voleur paresseux 😒.",
+    "impossible_de_trouver_les": "Impossible de trouver les profils des utilisateurs.",
+    "tu_dois_avoir_au": "💸 Tu dois avoir au moins 1000 🪙 pour tenter un vol (au cas où tu te fais attraper).",
+    "ta_victime_est_trop": "🤷🏽‍♂️ Ta victime est trop pauvre... Trouve-toi une meilleure cible.",
+    "ta_victime_s_est": "😬 Ta victime s'est échappée ! Sois plus intimidant la prochaine fois.",
+    "vol_reussi_tu_as": "🤑 Vol réussi ! Tu as volé *{montantVole} 🪙* à ta victime.",
+    "oups_tu_t_es": "🚓 Oups ! Tu t'es fait attraper par la police. Amende : *{amende} 🪙*.",
+    "une_erreur_est_survenue": "Une erreur est survenue. Essaie encore."
+  },
+  "pari": {
+    "desc": "Parier de l'argent en devinant une direction",
+    "tu_dois_miser_au": "Tu dois miser au moins 50 🪙.",
+    "choisis_une_direction_valide": "🧭 Choisis une direction valide : *haut, bas, gauche ou droite*.\nExemple : `pari 200 gauche`",
+    "fonds_insuffisants_dans_ton": "💸 Fonds insuffisants dans ton portefeuille.",
+    "bravo_la_direction_etait": "🎉 *Bravo !* La direction était *{directionAleatoireFr}*.\n✅ Tu gagnes *{gain} 🪙* !",
+    "rate_la_direction_correcte": "😓 *Raté !* La direction correcte était *{directionAleatoireFr}*.\n❌ Tu perds *{montant} 🪙*."
+  },
+  "slot": {
+    "desc": "Jouer à la machine à sous",
+    "tu_as_besoin_d": "💰 Tu as besoin d'au moins 100 🪙 pour jouer.",
+    "resultat_jackpot_tu_gagnes": "🎰 *Résultat*\n{afficher}\n\n🎉 *Jackpot ! Tu gagnes {v2} 🪙*",
+    "resultat_tu_perds": "🎰 *Résultat*\n{afficher}\n\n📉 *Tu perds {perte} 🪙...*"
+  },
+  "bonus": {
+    "desc": "Réclame un bonus toutes les 2 heures",
+    "tu_dois_attendre_encore": "⏳ Tu dois attendre encore ",
+    "min": "{minutes} min ",
+    "sec": "{secondes} sec",
+    "avant_de_reclamer_ton": "{v1} avant de réclamer ton prochain bonus.",
+    "tu_as_recu_1000": "🎉 Tu as reçu *1000 pièces* ! Reviens dans 2h pour un autre bonus."
+  },
+  "don": {
+    "desc": "Permet à un Premium de donner des pièces à un autre utilisateur",
+    "cette_commande_est_reservee": "Cette commande est réservée aux utilisateurs Premium.",
+    "mentionne_un_utilisateur_ou": "Mentionne un utilisateur *ou* réponds à son message pour lui faire un don.",
+    "montant_invalide": "Montant invalide.",
+    "tu_ne_peux_pas": "Tu ne peux pas donner plus de *{limite} pièces*.",
+    "l_utilisateur_mentionne_n": "L'utilisateur mentionné n'est pas enregistré dans le système.",
+    "tu_as_donne_pieces": "✅ Tu as donné *{montant} pièces* à @{v2} 💸"
+  },
+  "tictactoe": {
+    "desc": "Jeu du Tic-Tac-Toe",
+    "veuillez_mentionner_ou_repon": "🙋‍♂️ Veuillez *mentionner* ou *répondre* au message du joueur pour lancer une partie.",
+    "vous_ne_pouvez_pas": "🚫 Vous ne pouvez pas jouer contre vous-même !",
+    "tic_tac_toe_defi": "🎮 *Tic-Tac-Toe Défi !*\n\n🔸 @{joueur1Nom} défie @{joueur2Nom} !\n\n✍️ Pour accepter, réponds *oui* dans les 60 secondes.",
+    "c_est_au_tour": "\n\n🎯 C'est au tour de @{v1} de jouer !",
+    "position_invalide_choisis_un": "❗ *Position invalide !* Choisis une case encore libre (1 à 9).",
+    "entree_invalide_reponds_avec": "❌ *Entrée invalide !* Réponds avec un chiffre entre 1 et 9.",
+    "victoire_a_gagne_la": "🏆 *Victoire !*\n\n🎉 @{v1} a gagné la partie !\n{v2}",
+    "match_nul_aucun_gagnant": "🤝 *Match Nul !*\n\nAucun gagnant cette fois-ci !\n{v1}",
+    "invitation_refusee_par_le": "❌ Invitation refusée par le joueur.",
+    "a_mis_trop_de": "⏱️ @{joueur2Nom} a mis trop de temps. Partie annulée."
+  },
+  "anime_quizz": {
+    "desc": "Lance un quiz anime.",
+    "quiz_annule": "🛑 Quiz annulé.",
+    "choix_invalide_reponds_par": "❗ Choix invalide. Réponds par 1, 2 ou 3.",
+    "temps_ecoule_relance_la": "⏱️ Temps écoulé. Relance la commande pour recommencer.",
+    "impossible_de_recuperer_les": "❌ Impossible de récupérer les questions.",
+    "quiz_annule_par_le": "🛑 Quiz annulé par le créateur @{v1}",
+    "bonne_reponse_c_etait": "✅ Bonne réponse @{v1} ! C'était *{correctAnswerText}*",
+    "temps_ecoule_la_bonne": "⌛ Temps écoulé ! La bonne réponse était *{correctAnswerText}*",
+    "personne_n_a_marque": "😢 Personne n'a marqué de point. Fin du quiz."
+  },
+  "dmots": {
+    "desc": "Jouez à plusieurs au jeu du Mot Mélangé",
+    "impossible_de_recuperer_les": "❌ Impossible de récupérer les mots.",
+    "jeu_du_mot_melange": "🎮 *Jeu du Mot Mélangé - MULTIJOUEURS* 🎮\n\nTapez 'join' pour participer !\n🆕 Tapez 'start' pour commencer immédiatement (créateur)\n❌ Tapez 'stop' pour annuler (créateur)\n⏳ Temps max d'inscription : 60s\n🎯 Dernier survivant gagne !",
+    "temps_restant_s_tapez": "⏳ Temps restant : {v1}s ! Tapez *join* pour participer ou *start* pour commencer.",
+    "a_rejoint_la_partie": "✅ @{v1} a rejoint la partie ! ({size} joueur{v3})",
+    "il_faut_au_moins": "❌ Il faut au moins 2 joueurs pour démarrer. (Actuellement : {size})",
+    "pas_assez_de_joueurs": "❌ Pas assez de joueurs (minimum 2). Partie annulée.",
+    "debut_de_la_partie": "🚀 *Début de la Partie*\n👥 Joueurs ({size}) : {v2}\n⏱️ 20 secondes par mot\nBonne chance à tous 🍀",
+    "tour_joueur_en_lice": "📢 *Tour {tour}* - {length} joueur{v3} en lice !",
+    "plus_de_mots_disponibles": "❌ Plus de mots disponibles pour ce tour. Fin de partie !",
+    "tour_de_mot_melange": "🎯 Tour de @{v1}\n🔀 Mot mélangé : *{motMelange}*\n💡 Indice : {length} lettres, commence par *{v4}*\n⏱️ 20 secondes pour répondre !",
+    "partie_arretee_par": "🛑 Partie arrêtée par @{v1}",
+    "excellent_le_mot_etait": "✅ Excellent @{v1} ! Le mot était *{mot}*",
+    "dommage_vous_avez_dit": "❌ Dommage @{v1} ! Vous avez dit \"{txt}\" mais c'était *{mot}*",
+    "temps_ecoule_est_elimine": "⏰ Temps écoulé ! @{v1} est éliminé... Le mot était *{mot}*",
+    "aucun_joueur_n_a": "💥 Aucun joueur n'a trouvé au tour {tour}. Fin de la partie !",
+    "fin_du_tour_survivants": "📊 *Fin du tour {v1}*\n✅ Survivants : {v2}\n⬆️ Tour {tour} - Difficulté accrue !",
+    "classement_final": "📊 *Classement Final :*\n",
+    "point_s": "{medaille} @{v2} : {score} point(s)\n",
+    "merci_d_avoir_joue": "\n🎮 Merci d'avoir joué ! Tapez *dmots* pour rejouer."
+  },
+  "wcg": {
+    "desc": "Word Chain Game - Survivez en trouvant des mots !",
+    "word_chain_game_trouvez": "╔════════════════╗\n  🎮 WORD CHAIN GAME\n╚════════════════╝\n\n📝 Trouvez des mots valides\n🎯 Dernier survivant gagne\n💬 'join' pour rejoindre\n🚀 'start' pour lancer\n🛑 'stop' pour annuler\n\n⏳ Inscription : 60s",
+    "plus_que_s_pour": "⏰ Plus que {v1}s pour rejoindre !",
+    "a_rejoint_la_partie": "✅ @{v1} a rejoint la partie !\n👥 Total : {size} joueur{v3}",
+    "minimum_2_joueurs_requis": "❌ Minimum 2 joueurs requis\n📊 Actuellement : {size}",
+    "pas_assez_de_joueurs": "❌ Pas assez de joueurs",
+    "debut_du_jeu_joueurs": "╔═════════════╗\n    🚀 DÉBUT DU JEU\n╚═════════════╝\n\n👥 Joueurs ({size}) :\n{v2}\n\n🎯 Bonne chance à tous !",
+    "tour_survivant_s_par": "\n━━━━━━━━━━━━━━━\n   🎯 TOUR {tour}\n━━━━━━━━━━━━━━━━\n👥 {length} survivant{v3}\n⏱️ {secondes}s par mot",
+    "tour_longueur_lettres_second": "┌────── TOUR ─────┐\n│ @{v1}\n│ Longueur : {longueurDemandee} lettres\n└───────────────┘\n⏰ {secondes} secondes !",
+    "envoyez_un_message_texte": "⚠️ @{v1}, envoyez un MESSAGE TEXTE svp !\n⏰ {tentativesRestantes} tentative{v3} restante{v4}",
+    "elimine_raison_aucun_message": "❌ Éliminé : @{v1}\nRaison : Aucun message texte envoyé",
+    "partie_interrompue": "🛑 Partie interrompue",
+    "elimine_raison_longueur_inco": "❌ Éliminé : @{v1}\nRaison : Longueur incorrecte ({length} < {longueurDemandee})",
+    "elimine_raison_mot_deja": "❌ Éliminé : @{v1}\nRaison : Mot déjà utilisé",
+    "exploit_a_trouve_un": "\n🏆🏆🏆 EXPLOIT ! 🏆🏆🏆\n\n@{v1} a trouvé un mot de 25 lettres !\nMot : *{v2}*\n\n🎉 VICTOIRE ABSOLUE !",
+    "valide": "✅ *{v1}* validé !",
+    "elimine_raison_mot_inexistan": "❌ Éliminé : @{v1}\nRaison : Mot inexistant",
+    "temps_ecoule_elimine": "⏰ Temps écoulé : @{v1}\nÉliminé !",
+    "aucun_survivant_au_tour": "\n💥 Aucun survivant au tour {tour}\nFin de partie !",
+    "survivants_passage_au_tour": "\n✅ Survivants :\n{v1}\n\n⏭️ Passage au tour {tour}...",
+    "classement_final": "━━━━━━━━━━━━━━━━━━━\n📊 CLASSEMENT FINAL\n━━━━━━━━━━━━━━━━━━━\n\n",
+    "point": "{medaille} @{v2} : {score} point{v4}\n",
+    "tapez_wcg_pour_rejouer": "\n🎮 Tapez 'wcg' pour rejouer !"
+  },
+  "delete": {
+    "desc": "Supprimer un message.",
+    "veuillez_repondre_a_un": "Veuillez répondre à un message pour le supprimer.",
+    "vous_ne_pouvez_pas": "Vous ne pouvez pas supprimer le message d'un développeur.",
+    "vous_devez_etre_administrate": "Vous devez être administrateur pour supprimer un message dans le groupe.",
+    "seuls_les_utilisateurs_premi": "Seuls les utilisateurs premium peuvent utiliser cette commande en privé.",
+    "impossible_de_trouver_l": "Impossible de trouver l'ID du message à supprimer.",
+    "erreur": "Erreur : {message}"
+  },
+  "clear": {
+    "desc": "Supprime tous les messages dans cette discussion",
+    "vous_n_avez_pas": "🔒 Vous n'avez pas le droit d'exécuter cette commande.",
+    "tous_les_messages_ont": "🧹 Tous les messages ont été supprimés avec succès.",
+    "erreur_lors_de_la": "❌ Erreur lors de la suppression des messages."
+  },
+  "block": {
+    "desc": "Bloquer un utilisateur par son JID",
+    "utilisateur_bloque_avec_succ": "✅ Utilisateur bloqué avec succès.",
+    "impossible_de_bloquer_l": "Impossible de bloquer l'utilisateur."
+  },
+  "deblock": {
+    "desc": "Débloquer un utilisateur par son JID",
+    "utilisateur_debloque_avec_su": "✅ Utilisateur débloqué avec succès.",
+    "impossible_de_debloquer_l": "Impossible de débloquer l'utilisateur."
+  },
+  "ban": {
+    "desc": "Bannir un utilisateur des commandes du bot",
+    "mentionnez_un_utilisateur_va": "Mentionnez un utilisateur valide à bannir.",
+    "vous_ne_pouvez_pas": "Vous ne pouvez pas bannir un développeur.",
+    "cet_utilisateur_est_deja": "Cet utilisateur est déjà banni !",
+    "utilisateur_banni_avec_succe": "Utilisateur @{v1} banni avec succès."
+  },
+  "levelup": {
+    "desc": "Activer ou désactiver le message de level up",
+    "veuillez_preciser_on_ou": "Veuillez préciser 'on' ou 'off'.",
+    "argument_invalide_utilisez_o": "Argument invalide, utilisez 'on' ou 'off'.",
+    "le_message_de_level": "Le message de level up est maintenant {v1}."
+  },
+  "anticall": {
+    "desc": "Active ou désactive le blocage automatique des appels.",
+    "etat_actuel_de_anticall": "Etat actuel de anticall : {status}\nUsage : anticall on/off",
+    "merci_d_utiliser_anticall": "Merci d'utiliser : anticall on ou anticall off",
+    "anticall_est_maintenant": "anticall est maintenant {v1}.",
+    "anticall_est_deja": "anticall est déjà {v1}.",
+    "refuse": "❌ Les appels ne sont pas autorisés sur ce numéro !"
+  },
+  "lecture_msg": {
+    "desc": "Active ou désactive la lecture automatique des messages.",
+    "etat_actuel_de_lecture": "Etat actuel de lecture_msg : {status}\nUsage : lecture_msg on/off",
+    "merci_d_utiliser_lecture": "Merci d'utiliser : lecture_msg on ou lecture_msg off",
+    "lecture_msg_est_maintenant": "lecture_msg est maintenant {v1}.",
+    "lecture_msg_est_deja": "lecture_msg est déjà {v1}."
+  },
+  "react_msg": {
+    "desc": "Active ou désactive la réaction automatique aux messages.",
+    "etat_actuel_de_react": "Etat actuel de react_msg : {status}\nUsage : react_msg on/off",
+    "merci_d_utiliser_react": "Merci d'utiliser : react_msg on ou react_msg off",
+    "react_msg_est_maintenant": "react_msg est maintenant {v1}.",
+    "react_msg_est_deja": "react_msg est déjà {v1}."
+  },
+  "deban": {
+    "desc": "Débannir un utilisateur des commandes du bot",
+    "mentionnez_un_utilisateur_va": "Mentionnez un utilisateur valide à débannir.",
+    "cet_utilisateur_n_est": "Cet utilisateur n'est pas banni.",
+    "utilisateur_debanni_avec_suc": "Utilisateur @{v1} débanni avec succès."
+  },
+  "bangroup": {
+    "desc": "Bannir un groupe des commandes du bot",
+    "ce_groupe_est_deja": "Ce groupe est déjà banni !",
+    "groupe_banni_avec_succes": "Groupe banni avec succès."
+  },
+  "debangroup": {
+    "desc": "Débannir un groupe des commandes du bot",
+    "ce_groupe_n_est": "Ce groupe n'est pas banni.",
+    "groupe_debanni_avec_succes": "Groupe débanni avec succès."
+  },
+  "onlyadmins": {
+    "desc": "Activer ou désactiver le mode only-admins dans un groupe",
+    "cette_commande_ne_fonctionne": "❌ Cette commande ne fonctionne que dans un groupe.",
+    "vous_n_avez_pas": "⛔ Vous n'avez pas l'autorisation d'exécuter cette commande.",
+    "utilisation_onlyadmins_add_p": "❓ Utilisation : `onlyadmins add` pour activer, `onlyadmins del` pour désactiver.",
+    "le_mode_only_admin": "⚠️ Le mode only-admin est **déjà activé** pour ce groupe.",
+    "mode_only_admin_active": "✅ Mode only-admin **activé** pour ce groupe.",
+    "ce_groupe_n_etait": "⚠️ Ce groupe **n'était pas en mode only-admin**.",
+    "mode_only_admin_desactive": "❌ Mode only-admin **désactivé** pour ce groupe.",
+    "une_erreur_s_est": "❌ Une erreur s'est produite. Veuillez réessayer."
+  },
+  "setsudo": {
+    "desc": "Ajoute un utilisateur dans la liste des utilisateurs premium.",
+    "veuillez_mentionner_un_utili": "Veuillez mentionner un utilisateur valide pour l'ajouter en premium.",
+    "l_utilisateur_est_deja": "L'utilisateur @{v1} est déjà un utilisateur premium.",
+    "utilisateur_ajoute_avec_succ": "Utilisateur @{v1} ajouté avec succès en tant qu'utilisateur premium.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'ajout de l'utilisateur en premium."
+  },
+  "sudolist": {
+    "desc": "Affiche la liste des utilisateurs premium.",
+    "vous_n_avez_pas": "Vous n'avez pas la permission d'exécuter cette commande.",
+    "aucun_utilisateur_premium_n": "Aucun utilisateur premium n'est actuellement enregistré.",
+    "liste_des_utilisateurs_premi": "✨ *Liste des utilisateurs Premium* ✨\n\n*Total*: {length}\n\n{userList}",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'affichage de la liste des utilisateurs premium."
+  },
+  "delsudo": {
+    "desc": "Supprime un utilisateur de la liste des utilisateurs premium.",
+    "veuillez_mentionner_un_utili": "Veuillez mentionner un utilisateur",
+    "l_utilisateur_n_est": "L'utilisateur @{v1} n'est pas un utilisateur premium.",
+    "utilisateur_supprime_avec_su": "Utilisateur @{v1} supprimé avec succès de la liste premium.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la suppression de l'utilisateur de la liste premium."
+  },
+  "tgs": {
+    "desc": "Importe des stickers Telegram sur WhatsApp",
+    "vous_n_avez_pas": "❌ Vous n'avez pas le droit d'exécuter cette commande.",
+    "merci_de_fournir_un": "Merci de fournir un lien de stickers Telegram valide.",
+    "lien_incorrect": "❌ Lien incorrect.",
+    "aucun_sticker_trouve_dans": "Aucun sticker trouvé dans cet ensemble.",
+    "animes": "animés",
+    "statiques": "statiques",
+    "nom_du_pack_type": "✅ Nom du pack: {name}\nType : {v2}\nTotal : {length} stickers\n",
+    "tous_les_stickers_ont": "✅ Tous les stickers ont été envoyés.",
+    "une_erreur_s_est": "❌ Une erreur s'est produite lors du téléchargement des stickers."
+  },
+  "fetch_sc": {
+    "desc": "Extrait les données d'une page web, y compris HTML, CSS, JavaScript et médias",
+    "veuillez_fournir_un_lien": "Veuillez fournir un lien valide. Le bot extraira le HTML, CSS, JavaScript, et les médias de la page web.",
+    "veuillez_fournir_une_url": "Veuillez fournir une URL valide commençant par http:// ou https://",
+    "contenu_html": "**Contenu HTML**:\n\n{html}",
+    "contenu_du_fichier_css": "**Contenu du fichier CSS**:\n\n{cssContent}",
+    "aucun_fichier_css_externe": "Aucun fichier CSS externe trouvé.",
+    "contenu_du_fichier_javascrip": "**Contenu du fichier JavaScript**:\n\n{jsContent}",
+    "aucun_fichier_javascript_ext": "Aucun fichier JavaScript externe trouvé.",
+    "fichiers_medias_trouves": "**Fichiers médias trouvés**:\n{v1}",
+    "aucun_fichier_media_images": "Aucun fichier média (images, vidéos, audios) trouvé.",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de l'extraction du contenu de la page web."
+  },
+  "antidelete": {
+    "desc": "Configure ou désactive l'Antidelete",
+    "cette_commande_est_reservee": "🔒 Cette commande est réservée aux utilisateurs premium.",
+    "l_antidelete_est_deja": "❌ L'antidelete est déjà désactivé.",
+    "antidelete_desactive_avec_su": "✅ Antidelete désactivé avec succès.",
+    "usage_invalide_utilisez_anti": "❌ Usage invalide.\nUtilisez : antidelete <numéro> [pv|org]\nExemple : antidelete 3 org",
+    "utilisation_de_la_commande": "📌 *Utilisation de la commande antidelete :*\n\n🔹 antidelete off : Désactiver l'antidelete\n\n🔹 antidelete 1 : Activer sur les messages privés (pm)\n🔹 antidelete 2 : Activer sur les messages de groupe (gc)\n🔹 antidelete 3 : Activer sur les statuts (status)\n🔹 antidelete 4 : Activer sur tous les types (all)\n🔹 antidelete 5 : Activer sur pm + gc\n🔹 antidelete 6 : Activer sur pm + status\n🔹 antidelete 7 : Activer sur gc + status\n\n➕ Vous pouvez ajouter `pv` ou `org` après le numéro pour choisir où renvoyer le message supprimé.\n   Exemple : `antidelete 3 org`\n\n✳️ Par défaut, si rien n’est précisé, c’est `pv` (inbox) qui est utilisé.",
+    "mode_invalide_utilisez_soit": "❌ Mode invalide. Utilisez soit 'pv' soit 'org' après le numéro.",
+    "pv": "-pv",
+    "l_antidelete_est_deja_2": "⚠️ L'antidelete est déjà configuré sur '{finalSetting}'.",
+    "antidelete_configure_sur": "✅ Antidelete configuré sur : *{finalSetting}*",
+    "une_erreur_s_est": "❌ Une erreur s'est produite lors de la configuration de l'antidelete.",
+    "groupe": "Groupe : {nom}",
+    "statut": "Statut",
+    "chat": "Discussion privée avec @{user}",
+    "entete": "✨ OVL-MD ANTI-DELETE MSG ✨\n\n👤 Envoyé par : @{sender}\n🗑️ Supprimé par : @{deleter}\n🕒 Heure : {heure} GMT\n📍 Provenance : {provenance}",
+    "vide": "(message vide)"
+  },
+  "jid": {
+    "desc": "Fournit le JID d'une personne ou d'un groupe"
+  },
+  "restart": {
+    "desc": "Redémarre le bot",
+    "redemarrage_du_bot_en": "♻️ Redémarrage du bot en cours..."
+  },
+  "connect": {
+    "desc": "Connexion d’un compte avec le bot via session_id",
+    "vous_n_avez_pas": "🚫 Vous n'avez pas le droit d'exécuter cette commande.",
+    "exemple_connect_session_id": "❗ Exemple : .connect SESSION_ID",
+    "la_session_est_invalide": "❌ La session est invalide ou n’a pas pu être enregistrée.",
+    "tentative_de_connexion_enreg": "✅ Tentative de connexion enregistrée pour la session : {session_id}"
+  },
+  "connect_session": {
+    "desc": "Affiche la liste des numéros connectés",
+    "aucune_session_secondaire_ac": "📭 Aucune session secondaire active pour le moment.",
+    "sessions_secondaires_connect": "📡 *Sessions secondaires connectées ({length})* :\n\n{texte}"
+  },
+  "disconnect": {
+    "desc": "Supprime une session connectée par session_id",
+    "usage_disconnect_numero_sans": "Usage : .disconnect numero(sans le + et collé)",
+    "aucune_session_trouvee_pour": "Aucune session trouvée pour le numéro : {numero}",
+    "session_pour_le_numero": "✅ Session pour le numéro: {numero} supprimée avec succès."
+  },
+  "setmention": {
+    "desc": "Configurer le message d'antimention global",
+    "seuls_les_utilisateurs_premi": "❌ Seuls les utilisateurs premium peuvent utiliser cette commande.",
+    "utilisation_de_la_commande": "🛠️ Utilisation de la commande *setmention* :\n\n1️⃣ Pour une image, vidéo, audio ou texte avec type spécifié :\n> *setmention type=audio url=https://exemple.com/fichier.opus*\n> *setmention type=video url=https://exemple.com/video.mp4 text=Votre_message_ici*\n> *setmention type=texte text=Votre_message_ici*\n> *setmention type=image url=https://exemple.com/image.jpg text=Votre_message_ici*\n\n📌 Les types valides sont : audio, video, texte, image.",
+    "vous_devez_preciser_le": "❌ Vous devez préciser le type avec 'type=audio', 'type=video', 'type=texte' ou 'type=image'.",
+    "mention_de_type_enregistree": "✅ Mention de type '{type}' enregistrée avec succès.",
+    "une_erreur_s_est": "Une erreur s'est produite lors de la configuration."
+  },
+  "delmention": {
+    "desc": "Désactiver le système d'antimention",
+    "mention_desactive": "✅ mention désactivé."
+  },
+  "getmention": {
+    "desc": "Afficher la configuration actuelle de l'antimention",
+    "antimention_desactive_ou_non": "ℹ️ Antimention désactivé ou non configuré.",
+    "antimention_active_mais_aucu": "ℹ️ Antimention activé mais aucun contenu défini.",
+    "le_type_de_media": "Le type de média est inconnu ou non pris en charge.",
+    "impossible_d_afficher_la": "Impossible d'afficher la configuration."
+  },
+  "addstickcmd": {
+    "desc": "Associer une commande à un sticker (réponds à un sticker)",
+    "tu_dois_donner_un": "Tu dois donner un nom à la commande.\nExemple : `addstickcmd test`",
+    "tu_dois_repondre_a": "Tu dois répondre à un *sticker* pour l'enregistrer.",
+    "le_sticker_a_ete": "✅ Le sticker a été associé à la commande *{name}*",
+    "erreur_lors_de_l": "Erreur lors de l'enregistrement."
+  },
+  "delstickcmd": {
+    "desc": "Supprimer une commande sticker",
+    "exemple_delstickcmd_test": "Exemple : `delstickcmd test`"
+  },
+  "getstickcmd": {
+    "desc": "Liste des commandes stickers",
+    "aucune_commande_sticker_trou": "Aucune commande sticker trouvée.",
+    "liste_des_commandes_stickers": "*📌 Liste des commandes stickers :*\n\n"
+  },
+  "setpublic_cmd": {
+    "desc": "Ajoute une commande publique utilisable par tout le monde quand le bot est en mode privé",
+    "utilisation_setpublic_cmd_no": "❌ Utilisation: setpublic_cmd nom_cmd",
+    "commande_publique_enregistre": "✅ Commande publique '{nom_cmd}' enregistrée."
+  },
+  "delpublic_cmd": {
+    "desc": "Supprime une commande des commandes publiques.",
+    "utilisation_delpublic_cmd_no": "❌ Utilisation: delpublic_cmd nom_cmd"
+  },
+  "listpublic_cmd": {
+    "desc": "Liste les commandes publiques utilisablent quand le bot est en mode privé",
+    "aucune_commande_publique_enr": "❌ Aucune commande publique enregistrée.",
+    "commandes_publiques_enregist": "📖 *Commandes publiques enregistrées :*\n\n{msg}"
+  },
+  "setprivate_cmd": {
+    "desc": "Ajoute une commande privée utilisable par les utilisateurs premiums quand le bot est en mode public",
+    "utilisation_setprivate_cmd_n": "❌ Utilisation: setprivate_cmd nom_cmd",
+    "commande_privee_enregistree": "🔐 Commande privée '{nom_cmd}' enregistrée."
+  },
+  "delprivate_cmd": {
+    "desc": "Supprime une commande des commandes privée",
+    "utilisation_delprivate_cmd_n": "❌ Utilisation: delprivate_cmd nom_cmd"
+  },
+  "listprivate_cmd": {
+    "desc": "Liste les commandes privées utilisablent par les utilisateurs premiums quand le bot est en mode public",
+    "aucune_commande_privee_enreg": "❌ Aucune commande privée enregistrée.",
+    "commandes_privees_enregistre": "🔒 *Commandes privées enregistrées :*\n\n{msg}"
+  },
+  "chatbot": {
+    "desc": "Active ou désactive le chatbot ici ou globalement.",
+    "pas_autorise": "❌ Pas autorisé.",
+    "le_chatbot_est_deja": "🔁 Le chatbot est *déjà activé ici*.",
+    "le_chatbot_est_maintenant": "✅ Le chatbot est maintenant activé *dans cette discussion*.",
+    "le_chatbot_est_maintenant_2": "⛔️ Le chatbot est maintenant désactivé *partout*.",
+    "gestion_du_chatbot_chatbot": "🤖 *Gestion du Chatbot*\n\n`chatbot on` - Active ici uniquement\n`chatbot off` - Désactive *partout*\n`chatbot pm` - Active dans *tous les chats privés*\n`chatbot gc` - Active dans *tous les groupes*\n`chatbot all` - Active *partout*"
+  },
+  "pglist": {
+    "desc": "Affiche la liste des plugins disponibles avec statut d'installation.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue lors du chargement des plugins."
+  },
+  "pgremove": {
+    "desc": "Supprime un plugin installé par nom ou tape `remove all` pour tous.",
+    "utilise_remove_nom_plugin": "❌ Utilise `remove nom_plugin` ou `remove all`.",
+    "tous_les_plugins_ont": "🗑️ Tous les plugins ont été supprimés.",
+    "plugin_non_trouve_dans": "❌ Plugin non trouvé dans la base.",
+    "plugin_supprime": "🗑️ Plugin *{input}* supprimé."
+  },
+  "pginstall": {
+    "desc": "Installe un plugin.",
+    "donne_un_lien_direct": "❌ Donne un lien direct vers un plugin ou tape `pginstall all` pour tout installer.",
+    "plugin_deja_installe_ignore": "⚠️ Plugin *{name}* déjà installé. Ignoré.",
+    "installation_des_dependances": "⚙️ Installation des dépendances npm : {v1}",
+    "plugin_installe_avec_succes": "✅ Plugin *{name}* installé avec succès.",
+    "erreur_installation": "❌ Erreur installation *{name}* : {message}",
+    "tous_les_plugins_sont": "✅ Tous les plugins sont déjà installés.",
+    "installation_terminee_pour_t": "✅ Installation terminée pour tous les plugins disponibles.",
+    "erreur_de_recuperation_des": "❌ Erreur de récupération des plugins : {message}"
+  },
+  "reaction": {
+    "mentionne_quelqu_un_ou": "Mentionne quelqu'un ou réponds à son message pour utiliser .{commandName}",
+    "une_erreur_est_survenue": "Une erreur est survenue pendant la récupération de l'animation."
+  },
+  "img": {
+    "desc": "Recherche d'images",
+    "exemple_img_luffy": "Exemple : img luffy",
+    "powered_by_ovl_md": "```Powered By OVL-MD-v3```",
+    "impossible_d_envoyer_les": "❌ Impossible d'envoyer les images.",
+    "erreur_lors_de_la": "Erreur lors de la recherche."
+  },
+  "google": {
+    "desc": "Recherche sur Google.",
+    "entrez_un_terme_a": "❗ Entrez un terme à rechercher sur Google.",
+    "aucun_resultat_trouve_pour": "❗ Aucun résultat trouvé pour cette recherche.",
+    "titre_description_lien": "{v1}.\n *📌Titre:* {title}\n*📃Description:* {snippet}\n*🌐Lien:* {link}\n\n",
+    "une_erreur_est_survenue": "❗ Une erreur est survenue lors de la recherche sur Google. Veuillez réessayer."
+  },
+  "wiki": {
+    "desc": "Recherche sur Wikipédia.",
+    "entrez_un_terme_a": "❗ Entrez un terme à rechercher sur Wikipédia.",
+    "une_erreur_est_survenue": "❗ Une erreur est survenue lors de la recherche sur Wikipédia. Veuillez réessayer."
+  },
+  "github": {
+    "desc": "Récupère les informations d'un utilisateur GitHub",
+    "veuillez_fournir_un_nom": "❗ Veuillez fournir un nom d'utilisateur GitHub à rechercher.",
+    "non_specifie": "Non spécifié",
+    "aucune_bio": "Aucune bio",
+    "non_specifiee": "Non spécifiée",
+    "nom_d_utilisateur_nom": "*👤 Nom d'utilisateur :* {login}\n*📛 Nom affiché :* {v2}\n*📝 Bio :* {v3}\n*🏢 Entreprise :* {v4}\n*📍 Localisation :* {v5}\n*🔗 Lien :* {html_url}\n*👥 Followers :* {followers}\n*👤 Following :* {following}\n*📦 Repos publics :* {public_repos}\n*🕰️ Créé le :* {v10}",
+    "impossible_de_recuperer_les": "❗ Impossible de récupérer les données GitHub.\n{message}"
+  },
+  "imdb": {
+    "desc": "Recherche des informations sur un film ou une série via IMDB",
+    "veuillez_fournir_un_nom": "❗ Veuillez fournir un nom de film ou de série à rechercher.",
+    "impossible_de_trouver_ce": "❗ Impossible de trouver ce film ou cette série.",
+    "une_erreur_s_est": "❗ Une erreur s'est produite lors de la recherche du film.\n{message}"
+  },
+  "stickersearch": {
+    "desc": "Recherche et envoie des stickers animés basés sur un mot-clé.",
+    "veuillez_fournir_un_terme": "Veuillez fournir un terme de recherche pour le sticker !",
+    "aucun_sticker_trouve_pour": "Aucun sticker trouvé pour cette recherche.",
+    "une_erreur_s_est": "Une erreur s'est produite lors de la récupération des stickers."
+  },
+  "meteo": {
+    "desc": "Affiche la météo d'une ville.",
+    "veuillez_fournir_un_nom": "❗ Veuillez fournir un nom de ville.",
+    "impossible_de_trouver_cette": "❗ Impossible de trouver cette ville. Vérifiez l'orthographe et réessayez !"
+  },
+  "anime": {
+    "desc": "Recherche un anime aléatoire avec un résumé et un lien vers MyAnimeList.",
+    "anime_aleatoire_titre_episod": "✨ *ANIME ALÉATOIRE* ✨\n\n📺 *Titre* : {title}\n🎬 *Épisodes* : {episodes}\n📡 *Statut* : {trt_status}\n🔗 *URL* : {url}\n📝 *Synopsis* : {trts}\n",
+    "une_erreur_est_survenue": "Une erreur est survenue lors de la récupération des informations de l'anime."
+  },
+  "lyrics": {
+    "desc": "Cherche les paroles d'une chanson",
+    "veuillez_fournir_un_nom": "❌ Veuillez fournir un nom de chanson.",
+    "paroles_introuvables_pour_ce": "❌ Paroles introuvables pour cette chanson.",
+    "ovl_md_lyrics_titre": "╭──〔 *🎵 OVL-MD-LYRICS* 〕──⬣\n⬡ 🎧 *Titre* : {title}\n⬡ 👤 *Artiste* : {artists}\n⬡ 💿 *Album* : {v3}\n⬡ ⏱️ *Durée* : {v4}\n╰───────────────────⬣\n\n🎼 *Paroles :*\n\n{lyrics}",
+    "une_erreur_s_est": "❌ Une erreur s'est produite lors de la récupération des paroles."
+  },
+  "shazam": {
+    "desc": "Identifier une musique depuis un audio/vidéo",
+    "repondez_a_un_audio": "Répondez à un audio ou une courte vidéo",
+    "impossible_d_identifier_la": "Impossible d’identifier la musique.",
+    "ovl_shazam_titre_artiste": "╭━━〔 🎧 *OVL • SHAZAM* 〕━━╮\n\n🎵 *Titre* : {title}\n👤 *Artiste* : {artist}\n💿 *Album* : {album}\n🎼 *Genre* : {genre}\n📅 *Sortie* : {release}\n\n🌐 *YouTube* :\n{ytUrl}\n\n╰━━━━━━━━━━━━━━━━━━╯",
+    "echec_de_la_reconnaissance": "Échec de la reconnaissance."
+  },
+  "save": {
+    "desc": "Télécharge un statut WhatsApp",
+    "merci_de_repondre_a": "Merci de répondre à un statut WhatsApp.",
+    "ce_type_de_statut": "Ce type de statut n'est pas pris en charge."
+  },
+  "sendme": {
+    "desc": "Renvoie un statut mentionné par l'utilisateur",
+    "reponds_a_un_statut": "❌ Réponds à un statut WhatsApp pour l'envoyer ici.",
+    "ce_type_de_statut": "❌ Ce type de statut n'est pas pris en charge.",
+    "une_erreur_est_survenue": "❌ Une erreur est survenue pendant le traitement."
+  },
+  "lecture_status": {
+    "desc": "Active ou désactive la lecture auto des status",
+    "la_lecture_du_statut": "La lecture du statut est maintenant désactivée.",
+    "la_lecture_du_statut_2": "La lecture du statut est maintenant activée.",
+    "utilisation_lecture_status_o": "Utilisation :\nlecture_status on: Activer la lecture du statut\nlecture_status off: Désactiver la lecture du statut"
+  },
+  "dl_status": {
+    "desc": "Active ou désactive le téléchargement auto des status",
+    "le_telechargement_du_statut": "Le téléchargement du statut est maintenant désactivé.",
+    "le_telechargement_du_statut_2": "Le téléchargement du statut est maintenant activé.",
+    "utilisation_dl_status_on": "Utilisation :\ndl_status on: Activer le téléchargement du statut\ndl_status off: Désactiver le téléchargement du statut"
+  },
+  "likestatus": {
+    "desc": "Active ou désactive les likes automatiques sur les statuts",
+    "seuls_les_utilisateurs_premi": "❌ Seuls les utilisateurs *premium* peuvent utiliser cette commande.",
+    "desactive": "Désactivé",
+    "parametres_des_likes_auto": "🔧 *Paramètres des Likes Auto sur Statuts :*\n\n• *{PREFIXE}likestatus <emojie>* : Active avec <emojie>\n• *{PREFIXE2}likestatus off* : Désactive les likes automatiques\n\n📌 *Exemple :* {PREFIXE3}likestatus 🤣\n📊 Statut actuel : *{v4}*",
+    "les_likes_automatiques_ont": "👍 Les likes automatiques ont été *désactivés*.",
+    "les_likes_automatiques_sont": "✅ Les likes automatiques sont maintenant activés avec l'emoji {sousCommande}",
+    "une_erreur_s_est": "❌ Une erreur s'est produite lors de la configuration."
+  },
+  "setvar": {
+    "desc": "Définit ou modifie une variable d'environnement. Usage: setvar KEY = value",
+    "usage": "Usage correct : setvar KEY = value\nExemple : setvar MODE = private",
+    "ok": "✅ Variable mise à jour : {key} = {value}",
+    "erreur": "Une erreur est survenue lors de la mise à jour de la variable.",
+    "non_modifiable": "Cette variable ne peut pas être modifiée sur une instance secondaire.",
+    "valeur_invalide": "Valeur invalide pour {key}.",
+    "protegee": "La variable {key} est protégée ou son nom est invalide."
+  },
+  "delvar": {
+    "desc": "Supprime une variable d'environnement. Usage: delvar KEY",
+    "usage": "Usage correct : delvar KEY\nExemple : delvar MODE",
+    "ok": "✅ Variable supprimée : {key}",
+    "erreur": "Une erreur est survenue lors de la suppression de la variable."
+  },
+  "getvar": {
+    "desc": "Affiche la valeur d'une variable ou toutes les variables. Usage: getvar KEY ou getvar all",
+    "usage": "Usage : getvar KEY ou getvar all",
+    "aucune": "Aucune variable définie.",
+    "liste": "Liste des variables :\n{liste}",
+    "inexistante": "La variable {key} n'existe pas.",
+    "erreur": "Une erreur est survenue lors de la récupération de la variable."
+  },
+  "checkupdate": {
+    "desc": "Vérifie les mises à jour disponibles du bot.",
+    "pas_git": "Mise à jour indisponible : ce déploiement n'est pas un dépôt Git (redéploie pour mettre à jour).",
+    "branche": "❌ Branche distante introuvable.",
+    "a_jour": "✅ Le bot est déjà à jour.",
+    "dispo": "✨🚀 *MISE À JOUR DISPONIBLE !* 🚀✨\n📣 *Détails des modifs :*\n{changelog}\n🔧 Pour appliquer la mise à jour, tape la commande :\n➡️ *{prefixe}update*",
+    "erreur": "❌ Erreur lors de la vérification des mises à jour."
+  },
+  "update": {
+    "desc": "Met à jour le bot automatiquement.",
+    "telechargement": "⏳ Téléchargement des dernières modifications...",
+    "ok": "✅ Mise à jour réussie. Redémarrage en cours...",
+    "erreur": "❌ Mise à jour échouée."
+  },
+  "song": {
+    "desc": "Télécharge une chanson depuis YouTube avec un terme de recherche",
+    "audio_titre_duree_vues": "*AUDIO* 𝙊𝙑𝙇-𝙈𝘿\n\n🎼 *Titre* : {title}\n🕐 *Durée* : {duration}\n👁️ *Vues* : {views}\n🔗 *Lien* : {url}\n\n🔊 *Powered by OVL-MD-V3*",
+    "erreur_lors_du_telechargemen": "❌ Erreur lors du téléchargement de la chanson."
+  },
+  "video": {
+    "desc": "Télécharge une vidéo depuis YouTube avec un terme de recherche",
+    "video_titre_duree_vues": "*VIDÉO* 𝙊𝙑𝙇-𝙈𝘿\n\n🎼 *Titre* : {title}\n🕐 *Durée* : {duration}\n👁️ *Vues* : {views}\n🔗 *Lien* : {url}\n\n🎬 *Powered by OVL-MD-V3*",
+    "erreur_lors_du_telechargemen": "❌ Erreur lors du téléchargement de la vidéo."
+  },
+  "yta": {
+    "desc": "Télécharge l'audio d'une vidéo YouTube à l'aide d'un lien",
+    "exemple_yta_https_youtube": "Exemple : *yta https://youtube.com/watch?v=xyz*",
+    "impossible_de_telecharger_l": "Impossible de télécharger l'audio."
+  },
+  "ytv": {
+    "desc": "Télécharge une vidéo YouTube à l'aide d'un lien",
+    "exemple_ytv_https_youtube": "Exemple : *ytv https://youtube.com/watch?v=xyz*",
+    "impossible_de_telecharger_la": "Impossible de télécharger la vidéo."
+  },
+  "fbdl": {
+    "desc": "Télécharger ou envoyer directement une vidéo depuis Facebook",
+    "veuillez_fournir_un_lien": "Veuillez fournir un lien vidéo, par exemple : fbdl https://www.facebook.com/video-link"
+  },
+  "tiktok": {
+    "desc": "Télécharger une vidéo TikTok sans filigrane",
+    "video_non_disponible": "Vidéo non disponible."
+  },
+  "tiktokaudio": {
+    "desc": "Télécharger l'audio TikTok en MP3",
+    "audio_non_disponible": "Audio non disponible."
+  },
+  "tiktokimage": {
+    "desc": "Télécharger les images (slides) TikTok"
+  },
+  "igdl": {
+    "desc": "Télécharger ou envoyer directement une vidéo depuis Instagram",
+    "veuillez_fournir_un_lien": "Veuillez fournir un lien vidéo Instagram, par exemple : igdl https://www.instagram.com/reel/..."
+  },
+  "twitterdl": {
+    "desc": "Télécharger ou envoyer directement une vidéo depuis Twitter",
+    "veuillez_fournir_un_lien": "Veuillez fournir un lien vidéo Twitter, par exemple : twitterdl https://twitter.com/..."
+  },
+  "app": {
+    "desc": "Télécharger une application depuis Aptoide",
+    "entrer_le_nom_de": "*Entrer le nom de l'application à rechercher*",
+    "application_non_existante_ve": "*Application non existante, veuillez entrer un autre nom*",
+    "erreur_dans_la_taille": "*Erreur dans la taille du fichier*",
+    "le_fichier_depasse_300": "Le fichier dépasse 300 Mo, impossible de le télécharger.",
+    "erreur_lors_du_traitement": "*Erreur lors du traitement de la commande apk*"
+  },
+  "anti": {
+    "link": {
+      "supp": "{user}, les liens ne sont pas autorisés ici.",
+      "kick": "{user} a été retiré pour avoir envoyé un lien.",
+      "warn": "{user}, avertissement {count}/{max} pour avoir envoyé un lien.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    },
+    "bot": {
+      "supp": "{user}, les bots ne sont pas autorisés ici.",
+      "kick": "{user} a été retiré : bot détecté.",
+      "warn": "{user}, avertissement {count}/{max} : les bots sont interdits.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    },
+    "mention": {
+      "supp": "{user}, la mention du groupe est interdite.",
+      "kick": "{user} a été retiré pour avoir mentionné tout le groupe.",
+      "warn": "{user}, avertissement {count}/{max} pour mention abusive.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    },
+    "tag": {
+      "supp": "{user}, l'envoi de tags multiples est interdit dans ce groupe.",
+      "kick": "{user} a été retiré du groupe pour avoir mentionné plus de 30 membres.",
+      "warn": "{user}, avertissement {count}/{max} pour tags multiples.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    },
+    "spam": {
+      "supp": "{user}, le spam est interdit ici.",
+      "kick": "{user} a été retiré pour spam.",
+      "warn": "{user}, avertissement {count}/{max} pour spam.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    }
+  },
+  "mention": {
+    "vide": "Aucun contenu configuré pour la mention du bot.",
+    "aucun_audio": "Aucun audio configuré.",
+    "aucune_image": "Aucune image configurée.",
+    "aucune_video": "Aucune vidéo configurée.",
+    "aucun_texte": "Aucun texte configuré.",
+    "type_inconnu": "Type de mention inconnu."
+  },
+  "dev": {
+    "commande_vide": "Commande shell vide.",
+    "erreur_exec": "❌ Erreur d'exécution :",
+    "erreur": "⚠️ Erreur :",
+    "sans_sortie": "(aucune sortie)",
+    "code_vide": "Code JavaScript vide.",
+    "erreur_js": "❌ Erreur JavaScript :"
+  },
+  "rang": {
+    "levelup": "🎉 Félicitations {user} ! Vous avez atteint le niveau {niveau} !"
+  },
+  "evenements": {
+    "aucune_description": "Aucune description",
+    "welcome_defaut": "🎉 Bienvenue @user\n👥 Groupe : #groupe\n🔆 Membres : #membre\n📃 Description : {desc}\n#pp",
+    "goodbye_defaut": "👋 Au revoir @user\n#pp",
+    "quelquun": "Quelqu'un",
+    "promotion_refusee": "🚫 *Promotion refusée !*\n{actor} n’a pas le droit de promouvoir {user}.",
+    "retrogradation_refusee": "🚫 *Rétrogradation refusée !*\n{actor} n’a pas le droit de rétrograder {user}.",
+    "promu": "🆙 {user} a été promu par {actor}.",
+    "retrograde": "⬇️ {user} a été rétrogradé par {actor}."
+  },
+  "connexion": {
+    "demarrage": "🤖 *OVL-MD V3 connecté !*\n\n📌 Instance : {instance}\n🔧 Préfixe : {prefixe}\n🌐 Mode : {mode}\n📦 Commandes : {commandes}\n🧩 Version : {version}",
+    "principale": "principale"
+  },
+  "lang": {
+    "desc": "Change la langue du bot pour cette instance. Usage : lang fr|en",
+    "usage": "🌐 Langue actuelle : *{courante}*\nLangues disponibles : {dispo}\nUsage : lang <code>",
+    "inconnue": "Langue inconnue. Disponibles : {dispo}",
+    "ok": "✅ Langue définie : *{lang}*"
+  },
+  "instances": {
+    "desc": "Liste les instances (comptes WhatsApp) hébergées par ce bot.",
+    "entete": "🤖 *Instances hébergées* ({n}/{max} secondaires)\n⏱️ Mémoire : {mem} Mo\n",
+    "ligne": "{icone} {nom} — {etat} — {duree}"
+  }
+}
