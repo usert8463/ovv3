@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.db
+auth/
+downloads/
+plugins/
+config_env.json
