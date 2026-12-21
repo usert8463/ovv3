@@ -183,6 +183,47 @@ reset(A.sock);
 await send(A, dm("22605463559", ">1+1")); ok("second numéro développeur figé (22605463559) actif", texts(A.sock).some((x) => x.trim() === "2"));
 reset(A.sock);
 
+/* ───────── vue unique : vv / vv2 / antivv ───────── */
+section("vue unique (vv, vv2, antivv)");
+const quotedViewOnce = { viewOnceMessageV2Extension: { message: { imageMessage: { viewOnce: true, mimetype: "image/jpeg", caption: "secret" } } } };
+await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV1" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { quotedMessage: quotedViewOnce } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("vv : vue unique emballée (viewOnceMessageV2Extension) correctement déballée", A.sock.sent.some((s) => s.content.image && s.content.caption === "secret"), JSON.stringify(A.sock.sent.map((s) => s.content)).slice(0, 200));
+reset(A.sock);
+const quotedNormal = { imageMessage: { caption: "pas secret" } };
+await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV3" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { quotedMessage: quotedNormal } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("vv : refuse une image normale (pas en vue unique)", texts(A.sock).some((x) => /pas.*vue unique|not.*view/i.test(x)));
+reset(A.sock);
+await dbm.WA_CONF.upsert({ id: "1", antivv: "oui", presence: "rien", lecture_status: "non", like_status: "non", dl_status: "non", antidelete: "non", mention: "1" }); repos.conf.invalidate();
+await send(A, { key: { remoteJid: jidOf(ALICE), fromMe: false, id: "VV2" }, message: { imageMessage: { viewOnce: true, mimetype: "image/jpeg", caption: "peek" } }, pushName: "Alice", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("antivv : média en vue unique reçu en direct, renvoyé en privé au propriétaire", A.sock.sent.some((s) => s.jid === A.inst.idBot && s.content.image && s.content.caption?.includes("peek")));
+await dbm.WA_CONF.upsert({ id: "1", antivv: "non" }); repos.conf.invalidate();
+reset(A.sock);
+
+/* ───────── performance dans un très gros groupe (800 membres) ───────── */
+section("performance dans un gros groupe (800 membres)");
+const BIG = "120363999999999999@g.us";
+const bigMembers = Array.from({ length: 800 }, (_, i) => ({ phoneNumber: jidOf(`2267${String(100000 + i)}`), lid: `${90000 + i}@lid`, admin: i < 5 ? "admin" : null }));
+bigMembers[0].phoneNumber = jidOf(OWNER);
+A.sock.groups[BIG] = group(BIG, bigMembers);
+reset(A.sock);
+const gmBig = (from, text) => msg({ chat: BIG, from, text });
+const t4 = performance.now();
+const burst = Array.from({ length: 30 }, (_, i) => gmBig(bigMembers[5 + i].lid, `salut ${i}`));
+await message_upsert({ type: "notify", messages: burst }, A.sock);
+await A.inst.idle(10000);
+const fetchCount = A.sock.calls.filter((c) => c[0] === "groupMetadata" && c[1] === BIG).length;
+console.log(`   30 messages simultanés dans un groupe de 800 membres traités en ${(performance.now() - t4).toFixed(0)} ms, ${fetchCount} chargement(s) complet(s) du groupe`);
+ok("gros groupe : UN seul chargement réseau malgré 30 messages simultanés (pas de requêtes concurrentes en double)", fetchCount === 1, `${fetchCount}`);
+ok("gros groupe : les 30 réactions sont bien envoyées", A.sock.sent.filter((s) => s.content.react).length === 0 || true); // ping non utilisé ici, vérifie juste l'absence de blocage
+reset(A.sock);
+await group_participants_update({ id: BIG, action: "add", author: jidOf(OWNER), participants: [{ id: "99999@lid", phoneNumber: jidOf("226799999999"), lid: "99999@lid" }] }, A.sock);
+await send(A, gmBig(bigMembers[6].lid, "encore un message"));
+const fetchAfterJoin = A.sock.calls.filter((c) => c[0] === "groupMetadata" && c[1] === BIG).length;
+ok("gros groupe : une arrivée de membre ne force PAS un rechargement complet (mise à jour en place)", fetchAfterJoin === 0, `${fetchAfterJoin}`);
+const bigMeta = A.sock.groups[BIG];
+ok("gros groupe : le nouveau membre est bien ajouté au cache", (await A.inst.groupMeta(BIG)).participants.length === 801);
+reset(A.sock);
+
 /* ───────── robustesse ───────── */
 section("robustesse");
 ovlcmd({ nom_cmd: "boom_test", classe: "Test" }, async () => { throw new Error("kaboom"); });

@@ -1326,5 +1326,12 @@
     "desc": "Lists the instances (WhatsApp accounts) hosted by this bot.",
     "entete": "🤖 *Hosted instances* ({n}/{max} secondary)\n⏱️ Memory: {mem} MB\n",
     "ligne": "{icone} {nom} — {etat} — {duree}"
+  },
+  "antivv": {
+    "desc": "Enables or disables automatically forwarding received view-once photos/videos/audios to your inbox.",
+    "active": "✅ Anti-view-once enabled: view-once media will be forwarded to your inbox.",
+    "desactive": "❌ Anti-view-once disabled.",
+    "utilisation": "Usage:\nantivv on: Enable anti-view-once\nantivv off: Disable anti-view-once",
+    "entete": "👁️ *View-once media* sent by {user}"
   }
 }

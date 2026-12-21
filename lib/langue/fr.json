@@ -1326,5 +1326,12 @@
     "desc": "Liste les instances (comptes WhatsApp) hébergées par ce bot.",
     "entete": "🤖 *Instances hébergées* ({n}/{max} secondaires)\n⏱️ Mémoire : {mem} Mo\n",
     "ligne": "{icone} {nom} — {etat} — {duree}"
+  },
+  "antivv": {
+    "desc": "Active ou désactive l'envoi automatique en privé des photos/vidéos/audios en vue unique reçus.",
+    "active": "✅ Anti-vue-unique activé : les médias en vue unique te seront renvoyés en privé.",
+    "desactive": "❌ Anti-vue-unique désactivé.",
+    "utilisation": "Utilisation :\nantivv on : Active l'anti-vue-unique\nantivv off : Désactive l'anti-vue-unique",
+    "entete": "👁️ *Média en vue unique* envoyé par {user}"
   }
 }

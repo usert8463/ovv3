@@ -16,7 +16,7 @@ export function fakeSock({ number = BOT_NUM, lid = "999999@lid", groups = {}, li
   const sock = {
     user: { id: `${number}:7@s.whatsapp.net`, lid: `${lid.split("@")[0]}:7@lid` },
     ev: new EventEmitter(),
-    sent, calls,
+    sent, calls, groups, // `groups` exposé tel quel : un test peut y ajouter un groupe après coup
     signalRepository: { lidMapping: { getPNForLID: async (l) => lidMap[l] || null } },
     sendMessage: async (jid, content, opts) => { sent.push({ jid, content, opts }); return { key: { id: crypto.randomUUID() } }; },
     groupMetadata: async (jid) => { calls.push(["groupMetadata", jid]); if (!groups[jid]) throw new Error("not found"); return structuredClone(groups[jid]); },

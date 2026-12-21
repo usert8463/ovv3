@@ -33,7 +33,10 @@ const config = {
   // attente avant la connexion (évite le conflit 440 pendant un déploiement « rolling » Koyeb/Render/Heroku)
   START_DELAY_MS: env.START_DELAY_MS !== undefined ? parseInt(env.START_DELAY_MS, 10) : (env.KOYEB_PUBLIC_DOMAIN || env.RENDER_EXTERNAL_URL || env.DYNO ? 45000 : 3000),
   UPDATE_REPO: env.UPDATE_REPO || "https://github.com/Ainz-devs/ovl.git",
-  MAX_CONCURRENT_CMDS: parseInt(env.MAX_CONCURRENT_CMDS, 10) || 16
+  MAX_CONCURRENT_CMDS: parseInt(env.MAX_CONCURRENT_CMDS, 10) || 16,
+  // Logs optionnels (silencieux par défaut) :
+  LOG_PING: /^(1|true|oui|on)$/i.test(env.LOG_PING || ""),       // affiche une ligne à chaque ping (30s)
+  LOG_MESSAGES: /^(1|true|oui|on)$/i.test(env.LOG_MESSAGES || "") // affiche un résumé de chaque message reçu
 };
 
 // Liste interprétée des préfixes (toujours dérivée de config.PREFIXE, y compris après un setvar).
