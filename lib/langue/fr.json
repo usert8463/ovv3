@@ -1272,6 +1272,12 @@
       "warn": "{user}, avertissement {count}/{max} pour mention abusive.",
       "warnkick": "{user} a été retiré après {max} avertissements."
     },
+    "groupstatus": {
+      "supp": "{user}, les status de groupe est interdite.",
+      "kick": "{user} a été retiré pour avoir envoyé un status de groupe.",
+      "warn": "{user}, avertissement {count}/{max} pour status de groupe.",
+      "warnkick": "{user} a été retiré après {max} avertissements."
+    },
     "tag": {
       "supp": "{user}, l'envoi de tags multiples est interdit dans ce groupe.",
       "kick": "{user} a été retiré du groupe pour avoir mentionné plus de 30 membres.",
