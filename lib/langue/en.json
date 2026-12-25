@@ -1272,6 +1272,12 @@
       "warn": "{user}, warning {count}/{max} for abusive mentions.",
       "warnkick": "{user} was removed after {max} warnings."
     },
+    "groupstatus": {
+    "supp": "{user}, sending group statuses is forbidden.",
+    "kick": "{user} was removed for sending a group status.",
+    "warn": "{user}, warning {count}/{max} for sending group statuses.",
+    "warnkick": "{user} was removed after {max} warnings."
+    },
     "tag": {
       "supp": "{user}, mass tagging is forbidden in this group.",
       "kick": "{user} was removed for tagging more than 30 members.",
