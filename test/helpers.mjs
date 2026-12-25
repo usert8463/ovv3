@@ -23,6 +23,9 @@ export function fakeSock({ number = BOT_NUM, lid = "999999@lid", groups = {}, li
     groupParticipantsUpdate: async (...a) => { calls.push(["groupParticipantsUpdate", ...a]); return []; },
     sendPresenceUpdate: async () => {}, readMessages: async (k) => { calls.push(["readMessages", k]); },
     profilePictureUrl: async () => "https://example.com/pp.jpg", rejectCall: async (...a) => { calls.push(["rejectCall", ...a]); },
+    newsletterMetadata: async (type, code) => { calls.push(["newsletterMetadata", type, code]); return code === "BADCODE" ? null : { id: `${code}@newsletter`, name: `Chaine ${code}` }; },
+    newsletterFollow: async (jid) => { calls.push(["newsletterFollow", jid]); },
+    newsletterUnfollow: async (jid) => { calls.push(["newsletterUnfollow", jid]); },
     end() {}
   };
   return sock;

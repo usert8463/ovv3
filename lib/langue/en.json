@@ -555,7 +555,8 @@
   },
   "vv": {
     "desc": "Shows a view-once message in the chat",
-    "ce_message_n_est": "This message is not a view-once message."
+    "ce_message_n_est": "This message is not a view-once message.",
+    "introuvable": "❌ This media is no longer available (too old, already expired on WhatsApp's side, or never captured)."
   },
   "vv2": {
     "desc": "Shows a view-once message in your inbox"
@@ -838,7 +839,8 @@
     "merci_d_utiliser_anticall": "Please use: anticall on or anticall off",
     "anticall_est_maintenant": "anticall is now {v1}.",
     "anticall_est_deja": "anticall is already {v1}.",
-    "refuse": "❌ Calls are not allowed on this number!"
+    "refuse": "❌ Calls are not allowed on this number!",
+    "refuse_groupe": "❌ Group calls are not allowed here!"
   },
   "lecture_msg": {
     "desc": "Enables or disables automatic message reading.",
@@ -1333,5 +1335,77 @@
     "desactive": "❌ Anti-view-once disabled.",
     "utilisation": "Usage:\nantivv on: Enable anti-view-once\nantivv off: Disable anti-view-once",
     "entete": "👁️ *View-once media* sent by {user}"
+  },
+  "antigroupstatus": {
+    "desc": "Enables or configures automatic deletion of GROUP statuses (native WhatsApp feature), distinct from antimentiongc.",
+    "deja": "Antigroupstatus is already {sousCommande}",
+    "avec_succes": "Antigroupstatus {v1} successfully!",
+    "veuillez_activer": "Enable antigroupstatus first with `antigroupstatus on`",
+    "action_est": "The antigroupstatus action is already set to {sousCommande}",
+    "action_definie": "Antigroupstatus action set to {sousCommande} successfully!",
+    "utilisation": "Usage:\nantigroupstatus on/off: Enable or disable\nantigroupstatus supp/warn/kick: Set the action"
+  },
+  "antigroupcall": {
+    "desc": "Blocks calls started INSIDE this group (distinct from the general anticall).",
+    "deja": "Antigroupcall is already {sousCommande}",
+    "avec_succes": "Antigroupcall {v1} successfully!",
+    "utilisation": "Usage:\nantigroupcall on: Blocks calls in this group\nantigroupcall off: Allows them again"
+  },
+  "follow": {
+    "desc": "Follows a WhatsApp channel from its link or invite code.",
+    "usage": "Give the channel link, e.g.: follow https://whatsapp.com/channel/XXXX",
+    "introuvable": "❌ Channel not found. Check the link.",
+    "ok": "✅ Channel followed: *{nom}*"
+  },
+  "unfollow": {
+    "desc": "Unfollows a WhatsApp channel.",
+    "ok": "✅ Channel unfollowed."
+  },
+  "postgroupstatus": {
+    "desc": "Posts a status visible only to this group's members (text, image or video).",
+    "usage": "Give a text, or reply to an image/video. Example: postgroupstatus Hello everyone!",
+    "ok": "✅ Group status posted."
+  },
+  "commentstatus": {
+    "desc": "Automatically comments on seen statuses with a real sentence (editable list), not just a like.",
+    "active": "✅ Automatic status commenting enabled.",
+    "desactive": "❌ Automatic status commenting disabled.",
+    "usage_add": "Usage: commentstatus add <text>",
+    "ajoute": "✅ Sentence added: \"{texte}\"",
+    "usage_del": "Usage: commentstatus del <number> (see the list with `commentstatus`)",
+    "supprime": "🗑️ Sentence removed: \"{texte}\"",
+    "reinitialise": "✅ List reset to the default sentences.",
+    "liste": "💬 *Automatic status comments*: {etat}\n\n{liste}\n\nCommands: commentstatus on/off, add <text>, del <number>, reset"
+  },
+  "nolike": {
+    "desc": "Excludes people from the automatic status like (and automatic comment).",
+    "usage": "Mention or reply to the person to exclude: nolike add @user / nolike del @user / nolike list",
+    "liste_vide": "No exclusion yet.",
+    "liste": "🚫 *Excluded from automatic likes:*\n{liste}",
+    "deja_exclu": "This person is already excluded.",
+    "ajoute": "✅ {user} will no longer get an automatic like/comment on their statuses.",
+    "pas_exclu": "This person is not excluded.",
+    "retire": "✅ {user} can now get automatic likes/comments again."
+  },
+  "as": {
+    "desc": "Creates a sound sticker: reply to a video with sound (direct), or reply to a sticker then an audio (or the other way around), then type `as result`.",
+    "video_sans_son": "❌ This video has no audio track.",
+    "sticker_ou_audio_manquant": "❌ The sticker or the audio is missing. Reply to a sticker with `as`, then to an audio with `as` (or the other way around), then type `as result`.",
+    "sticker_deja_enregistre": "⚠️ A sticker is already saved. Now reply to an audio with `as`, then type `as result`.",
+    "sticker_ajoute_tapez_result": "✅ Sticker added. Type `as result` to get the sound sticker.",
+    "sticker_enregistre_repondez_audio": "✅ Sticker saved. Now reply to an audio with `as`.",
+    "audio_deja_enregistre": "⚠️ An audio is already saved. Now reply to a sticker with `as`, then type `as result`.",
+    "audio_ajoute_tapez_result": "✅ Audio added. Type `as result` to get the sound sticker.",
+    "audio_enregistre_repondez_sticker": "✅ Audio saved. Now reply to a sticker with `as`.",
+    "usage": "Reply to a video with sound (direct sound sticker), or to a sticker then an audio (`as` on each), then type `as result`."
+  },
+  "schedulestatus": {
+    "desc": "Schedules sending a status (text, image or video) at a given time or in X minutes.",
+    "usage": "Usage:\nschedulestatus <minutes> <text>: in X minutes\nschedulestatus <HH:MM> (reply to an image/video, or with text): at a precise time\nschedulestatus list: see scheduled posts\nschedulestatus cancel <id>: cancel",
+    "liste_vide": "No scheduled status.",
+    "liste": "⏰ *Scheduled statuses:*\n{liste}",
+    "introuvable": "❌ ID not found.",
+    "annule": "✅ Scheduled status #{id} cancelled.",
+    "ok": "✅ Status scheduled for {quand} (#{id})."
   }
 }

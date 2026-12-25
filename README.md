@@ -82,5 +82,15 @@ ovlcmd({ nom_cmd: "hello", classe: "Fun", desc: trd("hello.desc") }, async (ms_o
 `t`, `cfg`, `db(Modèle)`, `fns.*` sont **propres à l'instance** qui exécute la commande. Drapeaux : `ownerOnly`, `hostOnly`.
 Les anciens plugins CommonJS (`require("../lib/ovlcmd")`, `require("../DataBase/...")`, `require("../set")`) fonctionnent sans modification.
 
+## Nouvelles commandes (cette session)
+
+- **Modération de groupe** : `antigroupstatus` (statut de GROUPE natif WhatsApp — distinct de `antimentiongc`, qui vise la mention du groupe dans un statut personnel), `antigroupcall` (bloque les appels lancés dans un groupe, par groupe, distinct de l'`anticall` général).
+- **Chaînes** : `follow <lien ou code>`, `unfollow <lien, code ou jid>`.
+- **Statut de groupe** : `postgroupstatus <texte>` (ou en réponse à une image/vidéo) — poste un statut visible uniquement par les membres du groupe.
+- **Statuts** : `commentstatus` (on/off, add/del/reset) commente automatiquement les statuts vus avec une vraie phrase, pas juste un like ; liste par défaut modifiable. `nolike add/del/list @user` exclut quelqu'un du like **et** du commentaire automatiques. `schedulestatus <minutes|HH:MM> <texte>` (ou en réponse à une image/vidéo), `schedulestatus list`, `schedulestatus cancel <id>` — programme l'envoi d'un statut.
+- **Stickers sonores** : `crop aud`, `circle aud`, `round aud` ajoutent le son de la vidéo source au sticker si elle en a un (sinon comportement inchangé). `take` garde automatiquement le son d'un sticker sonore cité. `as` crée un sticker sonore : en réponse directe à une vidéo avec son, ou en deux temps (`as` sur un sticker puis `as` sur un audio, dans n'importe quel ordre, puis `as result` — même principe que `fusion`).
+- **Vues uniques** : `vv`/`vv2` ne téléchargent plus rien au moment où on les tape — le média est capturé automatiquement dès sa réception (son contenu peut expirer côté serveur WhatsApp peu après) et gardé 1h en mémoire ; `vv`/`vv2` le retrouvent par ce biais. `antivv on/off` renvoie en plus, immédiatement, chaque vue unique reçue vers la messagerie privée du propriétaire.
+- **Navigateur** : le socket se présente maintenant comme `Browsers.macOS("Safari")`.
+
 ## Compatibilité avec l'ancien bot
 Mêmes tables et colonnes (une base existante est reprise telle quelle), même format de SESSION_ID et même serveur de sessions, mêmes variables d'environnement, mêmes commandes et alias.

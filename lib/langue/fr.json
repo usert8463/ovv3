@@ -555,7 +555,8 @@
   },
   "vv": {
     "desc": "Affiche un message envoyé en vue unique dans la discussion",
-    "ce_message_n_est": "Ce message n'est pas un message en vue unique."
+    "ce_message_n_est": "Ce message n'est pas un message en vue unique.",
+    "introuvable": "❌ Ce média n'est plus disponible (trop ancien, déjà expiré côté WhatsApp, ou jamais capturé)."
   },
   "vv2": {
     "desc": "Affiche un message envoyé en vue unique en inbox"
@@ -838,7 +839,8 @@
     "merci_d_utiliser_anticall": "Merci d'utiliser : anticall on ou anticall off",
     "anticall_est_maintenant": "anticall est maintenant {v1}.",
     "anticall_est_deja": "anticall est déjà {v1}.",
-    "refuse": "❌ Les appels ne sont pas autorisés sur ce numéro !"
+    "refuse": "❌ Les appels ne sont pas autorisés sur ce numéro !",
+    "refuse_groupe": "❌ Les appels de groupe ne sont pas autorisés ici !"
   },
   "lecture_msg": {
     "desc": "Active ou désactive la lecture automatique des messages.",
@@ -1333,5 +1335,77 @@
     "desactive": "❌ Anti-vue-unique désactivé.",
     "utilisation": "Utilisation :\nantivv on : Active l'anti-vue-unique\nantivv off : Désactive l'anti-vue-unique",
     "entete": "👁️ *Média en vue unique* envoyé par {user}"
+  },
+  "antigroupstatus": {
+    "desc": "Active ou configure la suppression automatique des statuts de GROUPE (fonctionnalité native WhatsApp), distinct d'antimentiongc.",
+    "deja": "Antigroupstatus est déjà {sousCommande}",
+    "avec_succes": "Antigroupstatus {v1} avec succès !",
+    "veuillez_activer": "Active d'abord antigroupstatus avec `antigroupstatus on`",
+    "action_est": "L'action antigroupstatus est déjà réglée sur {sousCommande}",
+    "action_definie": "Action antigroupstatus réglée sur {sousCommande} avec succès !",
+    "utilisation": "Utilisation :\nantigroupstatus on/off : Active ou désactive\nantigroupstatus supp/warn/kick : Règle l'action"
+  },
+  "antigroupcall": {
+    "desc": "Bloque les appels lancés DANS ce groupe (distinct de l'anticall général).",
+    "deja": "Antigroupcall est déjà {sousCommande}",
+    "avec_succes": "Antigroupcall {v1} avec succès !",
+    "utilisation": "Utilisation :\nantigroupcall on : Bloque les appels de ce groupe\nantigroupcall off : Les autorise à nouveau"
+  },
+  "follow": {
+    "desc": "Suit une chaîne WhatsApp à partir de son lien ou de son code d'invitation.",
+    "usage": "Donne le lien de la chaîne, par exemple : follow https://whatsapp.com/channel/XXXX",
+    "introuvable": "❌ Chaîne introuvable. Vérifie le lien.",
+    "ok": "✅ Chaîne suivie : *{nom}*"
+  },
+  "unfollow": {
+    "desc": "Ne plus suivre une chaîne WhatsApp.",
+    "ok": "✅ Chaîne quittée."
+  },
+  "postgroupstatus": {
+    "desc": "Poste un statut visible uniquement par les membres de ce groupe (texte, image ou vidéo).",
+    "usage": "Donne un texte, ou réponds à une image/vidéo. Exemple : postgroupstatus Bonjour à tous !",
+    "ok": "✅ Statut de groupe publié."
+  },
+  "commentstatus": {
+    "desc": "Commente automatiquement les statuts vus avec une vraie phrase (liste modifiable), pas juste un like.",
+    "active": "✅ Commentaire automatique des statuts activé.",
+    "desactive": "❌ Commentaire automatique des statuts désactivé.",
+    "usage_add": "Utilisation : commentstatus add <texte>",
+    "ajoute": "✅ Phrase ajoutée : « {texte} »",
+    "usage_del": "Utilisation : commentstatus del <numéro> (voir la liste avec `commentstatus`)",
+    "supprime": "🗑️ Phrase supprimée : « {texte} »",
+    "reinitialise": "✅ Liste réinitialisée aux phrases par défaut.",
+    "liste": "💬 *Commentaire automatique des statuts* : {etat}\n\n{liste}\n\nCommandes : commentstatus on/off, add <texte>, del <numéro>, reset"
+  },
+  "nolike": {
+    "desc": "Exclut des personnes du like automatique de statut (et du commentaire automatique).",
+    "usage": "Mentionne ou réponds à la personne à exclure : nolike add @user / nolike del @user / nolike list",
+    "liste_vide": "Aucune exclusion pour le moment.",
+    "liste": "🚫 *Exclus du like automatique :*\n{liste}",
+    "deja_exclu": "Cette personne est déjà exclue.",
+    "ajoute": "✅ {user} ne recevra plus de like/commentaire automatique sur ses statuts.",
+    "pas_exclu": "Cette personne n'est pas exclue.",
+    "retire": "✅ {user} peut de nouveau recevoir un like/commentaire automatique."
+  },
+  "as": {
+    "desc": "Crée un sticker sonore : réponds à une vidéo avec son (direct), ou réponds d'abord à un sticker puis à un audio (ou l'inverse), puis tape `as result`.",
+    "video_sans_son": "❌ Cette vidéo n'a pas de piste audio.",
+    "sticker_ou_audio_manquant": "❌ Il manque le sticker ou l'audio. Réponds à un sticker avec `as`, puis à un audio avec `as` (ou l'inverse), puis tape `as result`.",
+    "sticker_deja_enregistre": "⚠️ Un sticker est déjà enregistré. Réponds maintenant à un audio avec `as`, puis tape `as result`.",
+    "sticker_ajoute_tapez_result": "✅ Sticker ajouté. Tape `as result` pour obtenir le sticker sonore.",
+    "sticker_enregistre_repondez_audio": "✅ Sticker enregistré. Réponds maintenant à un audio avec `as`.",
+    "audio_deja_enregistre": "⚠️ Un audio est déjà enregistré. Réponds maintenant à un sticker avec `as`, puis tape `as result`.",
+    "audio_ajoute_tapez_result": "✅ Audio ajouté. Tape `as result` pour obtenir le sticker sonore.",
+    "audio_enregistre_repondez_sticker": "✅ Audio enregistré. Réponds maintenant à un sticker avec `as`.",
+    "usage": "Réponds à une vidéo avec son (sticker sonore direct), ou à un sticker puis à un audio (`as` sur chacun), puis tape `as result`."
+  },
+  "schedulestatus": {
+    "desc": "Programme l'envoi d'un statut (texte, image ou vidéo) à une heure donnée ou dans X minutes.",
+    "usage": "Utilisation :\nschedulestatus <minutes> <texte> : dans X minutes\nschedulestatus <HH:MM> (en réponse à une image/vidéo ou avec un texte) : à une heure précise\nschedulestatus list : voir les envois programmés\nschedulestatus cancel <id> : annuler",
+    "liste_vide": "Aucun statut programmé.",
+    "liste": "⏰ *Statuts programmés :*\n{liste}",
+    "introuvable": "❌ Identifiant introuvable.",
+    "annule": "✅ Statut programmé #{id} annulé.",
+    "ok": "✅ Statut programmé pour le {quand} (#{id})."
   }
 }

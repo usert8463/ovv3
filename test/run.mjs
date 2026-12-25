@@ -183,15 +183,17 @@ reset(A.sock);
 await send(A, dm("22605463559", ">1+1")); ok("second numéro développeur figé (22605463559) actif", texts(A.sock).some((x) => x.trim() === "2"));
 reset(A.sock);
 
-/* ───────── vue unique : vv / vv2 / antivv ───────── */
-section("vue unique (vv, vv2, antivv)");
-const quotedViewOnce = { viewOnceMessageV2Extension: { message: { imageMessage: { viewOnce: true, mimetype: "image/jpeg", caption: "secret" } } } };
-await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV1" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { quotedMessage: quotedViewOnce } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
-ok("vv : vue unique emballée (viewOnceMessageV2Extension) correctement déballée", A.sock.sent.some((s) => s.content.image && s.content.caption === "secret"), JSON.stringify(A.sock.sent.map((s) => s.content)).slice(0, 200));
+/* ───────── vue unique : capture à la réception + vv / vv2 servis depuis le cache ───────── */
+section("vue unique (capture à la réception, vv/vv2 depuis le cache, antivv)");
+const original = { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VVORIG1" }, message: { imageMessage: { viewOnce: true, mimetype: "image/jpeg", caption: "secret" } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) };
+await send(A, original); // la capture se fait dès la réception, peu importe si "antivv" est activé
+ok("capture : le média est en cache après réception (sans antivv activé)", !!A.inst.viewOnceCache.get("VVORIG1"));
 reset(A.sock);
-const quotedNormal = { imageMessage: { caption: "pas secret" } };
-await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV3" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { quotedMessage: quotedNormal } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
-ok("vv : refuse une image normale (pas en vue unique)", texts(A.sock).some((x) => /pas.*vue unique|not.*view/i.test(x)));
+await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV1" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { stanzaId: "VVORIG1", quotedMessage: original.message } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("vv : sert le média déjà capturé, sans retélécharger", A.sock.sent.some((s) => s.content.image && s.content.caption === "secret"), JSON.stringify(A.sock.sent.map((s) => s.content)).slice(0, 200));
+reset(A.sock);
+await send(A, { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "VV3" }, message: { extendedTextMessage: { text: ".vv", contextInfo: { stanzaId: "INCONNU_JAMAIS_CAPTURE" } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("vv : rien en cache pour ce message -> message clair, pas de crash", texts(A.sock).some((x) => /plus disponible|no longer available/i.test(x)), JSON.stringify(texts(A.sock)));
 reset(A.sock);
 await dbm.WA_CONF.upsert({ id: "1", antivv: "oui", presence: "rien", lecture_status: "non", like_status: "non", dl_status: "non", antidelete: "non", mention: "1" }); repos.conf.invalidate();
 await send(A, { key: { remoteJid: jidOf(ALICE), fromMe: false, id: "VV2" }, message: { imageMessage: { viewOnce: true, mimetype: "image/jpeg", caption: "peek" } }, pushName: "Alice", messageTimestamp: Math.floor(Date.now() / 1000) });
@@ -222,6 +224,81 @@ const fetchAfterJoin = A.sock.calls.filter((c) => c[0] === "groupMetadata" && c[
 ok("gros groupe : une arrivée de membre ne force PAS un rechargement complet (mise à jour en place)", fetchAfterJoin === 0, `${fetchAfterJoin}`);
 const bigMeta = A.sock.groups[BIG];
 ok("gros groupe : le nouveau membre est bien ajouté au cache", (await A.inst.groupMeta(BIG)).participants.length === 801);
+reset(A.sock);
+
+
+/* ───────── nouvelles fonctionnalités : antigroupstatus, antigroupcall, follow, postgroupstatus, commentstatus, nolike, schedulestatus ───────── */
+section("antigroupstatus (statut de GROUPE natif, distinct d'antimentiongc)");
+await send(A, msg({ chat: GID, from: "100@lid", text: ".antigroupstatus on" }));
+ok("antigroupstatus on par un admin", texts(A.sock).some((x) => /avec succ|successfully/i.test(x)), JSON.stringify(texts(A.sock)));
+reset(A.sock);
+await send(A, { key: { remoteJid: GID, fromMe: false, id: "GS1", participant: "201@lid" }, message: { conversation: "mon statut de groupe" }, isGroupStatus: true, pushName: "Alice", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("un statut de groupe d'un membre non-admin est supprimé", A.sock.sent.some((s) => s.content.delete), JSON.stringify(A.sock.sent.map((s) => s.content)));
+reset(A.sock);
+await send(A, { key: { remoteJid: GID, fromMe: false, id: "GS2", participant: "100@lid" }, message: { conversation: "statut admin" }, isGroupStatus: true, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) });
+ok("un statut de groupe d'un admin est toléré", !A.sock.sent.some((s) => s.content.delete));
+await send(A, msg({ chat: GID, from: "100@lid", text: ".antigroupstatus off" }));
+reset(A.sock);
+
+section("antigroupcall (appels de GROUPE, distinct d'anticall)");
+await call(A.sock, [{ from: jidOf(ALICE), id: "GC1", isGroup: true, groupJid: GID }]);
+ok("sans antigroupcall actif : appel de groupe toléré", A.sock.calls.every((c) => c[0] !== "rejectCall"));
+reset(A.sock);
+await dbm.Antigroupcall.upsert({ id: GID, mode: "oui" }); repos.antigroupcall.invalidate();
+await call(A.sock, [{ from: jidOf(ALICE), id: "GC2", isGroup: true, groupJid: GID }]);
+ok("antigroupcall actif : l'appel de groupe est rejeté", A.sock.calls.some((c) => c[0] === "rejectCall"));
+reset(A.sock);
+await repos.conf2.update(A.inst.confId, { anticall: "non" }); // isole ce test de l'anticall général activé plus haut dans la suite
+await call(A.sock, [{ from: jidOf(ALICE), id: "GC3" }]); // appel privé, pas de groupe
+ok("un appel privé n'est pas affecté par antigroupcall", A.sock.calls.every((c) => c[0] !== "rejectCall"));
+await dbm.Antigroupcall.destroy({ where: { id: GID } }); repos.antigroupcall.invalidate();
+reset(A.sock);
+
+section("follow / unfollow / postgroupstatus");
+await send(A, dm(OWNER, ".follow https://whatsapp.com/channel/ABC123"));
+ok("follow : résout le lien et suit la chaîne", A.sock.calls.some((c) => c[0] === "newsletterFollow" && c[1] === "ABC123@newsletter") && texts(A.sock).some((x) => /ABC123/.test(x)));
+reset(A.sock);
+await send(A, dm(OWNER, ".follow BADCODE"));
+ok("follow : code invalide -> message d'erreur, pas de crash", texts(A.sock).some((x) => /introuvable|not found/i.test(x)));
+reset(A.sock);
+await send(A, dm(OWNER, ".unfollow ABC123@newsletter"));
+ok("unfollow : fonctionne avec un jid direct", A.sock.calls.some((c) => c[0] === "newsletterUnfollow" && c[1] === "ABC123@newsletter"));
+reset(A.sock);
+await send(A, msg({ chat: GID, from: "100@lid", text: ".postgroupstatus Bonjour le groupe !" }));
+ok("postgroupstatus : envoi avec le drapeau groupStatus", A.sock.sent.some((s) => s.jid === GID && s.content.text === "Bonjour le groupe !" && s.opts?.groupStatus === true), JSON.stringify(A.sock.sent));
+reset(A.sock);
+
+section("commentstatus (liste modifiable) et nolike (exclusion)");
+await send(A, dm(OWNER, ".commentstatus"));
+ok("commentstatus : affiche la liste par défaut et l'état", texts(A.sock).some((x) => /d.sactiv|disabled/i.test(x)));
+reset(A.sock);
+await send(A, dm(OWNER, ".commentstatus on"));
+await send(A, dm(OWNER, ".commentstatus add Franchement incroyable"));
+reset(A.sock);
+const statusMsg = { key: { remoteJid: "status@broadcast", fromMe: false, id: "ST1", participant: jidOf(ALICE) }, message: { conversation: "mon statut" }, pushName: "Alice", messageTimestamp: Math.floor(Date.now() / 1000) };
+await send(A, statusMsg);
+ok("commentstatus actif : un vrai message est envoyé en réponse au statut (pas juste une réaction)", A.sock.sent.some((s) => s.jid === jidOf(ALICE) && typeof s.content.text === "string" && s.content.text.length > 0), JSON.stringify(A.sock.sent));
+reset(A.sock);
+const nolikeAdd = { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "NL1" }, message: { extendedTextMessage: { text: `.nolike add @${ALICE}`, contextInfo: { mentionedJid: [jidOf(ALICE)] } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) };
+await send(A, nolikeAdd);
+ok("nolike add : confirme l'exclusion", texts(A.sock).some((x) => /ne recevra plus|will no longer/i.test(x)), JSON.stringify(texts(A.sock)));
+reset(A.sock);
+await send(A, { ...statusMsg, key: { ...statusMsg.key, id: "ST2" } });
+ok("nolike actif : plus aucun commentaire/like pour cette personne", A.sock.sent.length === 0);
+const nolikeDel = { key: { remoteJid: jidOf(OWNER), fromMe: false, id: "NL2" }, message: { extendedTextMessage: { text: `.nolike del @${ALICE}`, contextInfo: { mentionedJid: [jidOf(ALICE)] } } }, pushName: "Owner", messageTimestamp: Math.floor(Date.now() / 1000) };
+await send(A, nolikeDel);
+await send(A, dm(OWNER, ".commentstatus off"));
+reset(A.sock);
+
+section("schedulestatus (statut programmé)");
+await send(A, dm(OWNER, ".schedulestatus 0 Un statut programmé de test"));
+const schedOk = texts(A.sock).some((x) => /programm|scheduled/i.test(x));
+ok("schedulestatus : confirme la programmation", schedOk, JSON.stringify(texts(A.sock)));
+reset(A.sock);
+await A.inst.manager.runScheduledStatus();
+ok("le statut programmé (dans 0 min = déjà dû) est bien envoyé automatiquement", A.sock.sent.some((s) => s.jid === "status@broadcast" && s.content.text === "Un statut programmé de test"), JSON.stringify(A.sock.sent));
+const remaining = await A.inst.kvGet("scheduledStatus", { list: [] });
+ok("le job est retiré de la liste une fois envoyé", remaining.list.length === 0);
 reset(A.sock);
 
 /* ───────── robustesse ───────── */
